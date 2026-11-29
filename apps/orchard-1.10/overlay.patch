@@ -62,7 +62,7 @@ index 4cf5ab96d..02446dfbc 100644
 -    <Compile Include="WarmupHttpModule.cs" />
 -    <Compile Include="WarmupUtility.cs" />
 +    <!-- webForCore 0.8.0 packages (GitHub release): "webForCore" is the "Always" set. -->
-+    <PackageReference Include="webForCore" Version="0.10.0" />
++    <PackageReference Include="webForCore" Version="0.10.2" />
    </ItemGroup>
 -  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
 -  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
@@ -800,9 +800,9 @@ index 4bbad852e..2e455becf 100644
    <ItemGroup>
 -    <Content Include="Navigation\Views\MenuItemLink-ShapeMenuItem.cshtml" />
 +    <!-- webForCore 0.8.0 packages (GitHub release): "webForCore" is the "Always" set. -->
-+    <PackageReference Include="webForCore" Version="0.10.0" />
-+    <PackageReference Include="webForCore.Web.Mvc" Version="0.10.0" />
-+    <PackageReference Include="webForCore.Web.WebPages.Deployment" Version="0.10.0" />
++    <PackageReference Include="webForCore" Version="0.10.2" />
++    <PackageReference Include="webForCore.Web.Mvc" Version="0.10.2" />
++    <PackageReference Include="webForCore.Web.WebPages.Deployment" Version="0.10.2" />
    </ItemGroup>
 +
    <ItemGroup>
@@ -1760,9 +1760,9 @@ index 2cb6301e8..c60b4a414 100644
 -      <SubType>Designer</SubType>
 -    </Content>
 +    <!-- webForCore 0.8.0 packages (GitHub release): "webForCore" is the "Always" set. -->
-+    <PackageReference Include="webForCore" Version="0.10.0" />
-+    <PackageReference Include="webForCore.Web.Mvc" Version="0.10.0" />
-+    <PackageReference Include="webForCore.Web.WebPages.Deployment" Version="0.10.0" />
++    <PackageReference Include="webForCore" Version="0.10.2" />
++    <PackageReference Include="webForCore.Web.Mvc" Version="0.10.2" />
++    <PackageReference Include="webForCore.Web.WebPages.Deployment" Version="0.10.2" />
    </ItemGroup>
 +
    <ItemGroup>
@@ -2215,9 +2215,9 @@ index d5a4305cc..505ac94d2 100644
 -      <SubType>Designer</SubType>
 -    </Content>
 +    <!-- webForCore 0.8.0 packages (GitHub release): "webForCore" is the "Always" set. -->
-+    <PackageReference Include="webForCore" Version="0.10.0" />
-+    <PackageReference Include="webForCore.Web.Mvc" Version="0.10.0" />
-+    <PackageReference Include="webForCore.Web.WebPages.Deployment" Version="0.10.0" />
++    <PackageReference Include="webForCore" Version="0.10.2" />
++    <PackageReference Include="webForCore.Web.Mvc" Version="0.10.2" />
++    <PackageReference Include="webForCore.Web.WebPages.Deployment" Version="0.10.2" />
    </ItemGroup>
 +
    <ItemGroup>
@@ -2696,9 +2696,9 @@ index a6c2a950e..eddf0df1d 100644
 -      <Private>$(MvcBuildViews)</Private>
 -    </ProjectReference>
 +    <!-- webForCore 0.8.0 packages (GitHub release): "webForCore" is the "Always" set. -->
-+    <PackageReference Include="webForCore" Version="0.10.0" />
-+    <PackageReference Include="webForCore.Web.Mvc" Version="0.10.0" />
-+    <PackageReference Include="webForCore.Web.WebPages.Deployment" Version="0.10.0" />
++    <PackageReference Include="webForCore" Version="0.10.2" />
++    <PackageReference Include="webForCore.Web.Mvc" Version="0.10.2" />
++    <PackageReference Include="webForCore.Web.WebPages.Deployment" Version="0.10.2" />
    </ItemGroup>
 +
    <ItemGroup>
@@ -3201,9 +3201,9 @@ index 56a43eda4..2ddefe556 100644
    <ItemGroup>
 -    <Content Include="Views\DefinitionTemplates\SpamFilterPartSettings.cshtml" />
 +    <!-- webForCore 0.8.0 packages (GitHub release): "webForCore" is the "Always" set. -->
-+    <PackageReference Include="webForCore" Version="0.10.0" />
-+    <PackageReference Include="webForCore.Web.Mvc" Version="0.10.0" />
-+    <PackageReference Include="webForCore.Web.WebPages.Deployment" Version="0.10.0" />
++    <PackageReference Include="webForCore" Version="0.10.2" />
++    <PackageReference Include="webForCore.Web.Mvc" Version="0.10.2" />
++    <PackageReference Include="webForCore.Web.WebPages.Deployment" Version="0.10.2" />
    </ItemGroup>
 +
    <ItemGroup>
@@ -3724,9 +3724,9 @@ index 0e65319c7..df300ec5c 100644
 -      <SubType>Designer</SubType>
 -    </Content>
 +    <!-- webForCore 0.8.0 packages (GitHub release): "webForCore" is the "Always" set. -->
-+    <PackageReference Include="webForCore" Version="0.10.0" />
-+    <PackageReference Include="webForCore.Web.Mvc" Version="0.10.0" />
-+    <PackageReference Include="webForCore.Web.WebPages.Deployment" Version="0.10.0" />
++    <PackageReference Include="webForCore" Version="0.10.2" />
++    <PackageReference Include="webForCore.Web.Mvc" Version="0.10.2" />
++    <PackageReference Include="webForCore.Web.WebPages.Deployment" Version="0.10.2" />
    </ItemGroup>
 +
    <ItemGroup>
@@ -4332,9 +4332,9 @@ index e0098aa0e..fea8e0b0e 100644
    <ItemGroup>
 -    <Content Include="Views\AuditTrailEventActions.cshtml" />
 +    <!-- webForCore 0.8.0 packages (GitHub release): "webForCore" is the "Always" set. -->
-+    <PackageReference Include="webForCore" Version="0.10.0" />
-+    <PackageReference Include="webForCore.Web.Mvc" Version="0.10.0" />
-+    <PackageReference Include="webForCore.Web.WebPages.Deployment" Version="0.10.0" />
++    <PackageReference Include="webForCore" Version="0.10.2" />
++    <PackageReference Include="webForCore.Web.Mvc" Version="0.10.2" />
++    <PackageReference Include="webForCore.Web.WebPages.Deployment" Version="0.10.2" />
    </ItemGroup>
 +
    <ItemGroup>
@@ -5029,9 +5029,9 @@ index 236d79d72..557042483 100644
 -      <SubType>Designer</SubType>
 -    </Content>
 +    <!-- webForCore 0.8.0 packages (GitHub release): "webForCore" is the "Always" set. -->
-+    <PackageReference Include="webForCore" Version="0.10.0" />
-+    <PackageReference Include="webForCore.Web.Mvc" Version="0.10.0" />
-+    <PackageReference Include="webForCore.Web.WebPages.Deployment" Version="0.10.0" />
++    <PackageReference Include="webForCore" Version="0.10.2" />
++    <PackageReference Include="webForCore.Web.Mvc" Version="0.10.2" />
++    <PackageReference Include="webForCore.Web.WebPages.Deployment" Version="0.10.2" />
    </ItemGroup>
 +
    <ItemGroup>
@@ -5961,9 +5961,9 @@ index 822f95b4f..30d3c9781 100644
 +
 +  <ItemGroup>
 +    <!-- webForCore 0.8.0 packages (GitHub release): "webForCore" is the "Always" set. -->
-+    <PackageReference Include="webForCore" Version="0.10.0" />
-+    <PackageReference Include="webForCore.Web.Mvc" Version="0.10.0" />
-+    <PackageReference Include="webForCore.Web.WebPages.Deployment" Version="0.10.0" />
++    <PackageReference Include="webForCore" Version="0.10.2" />
++    <PackageReference Include="webForCore.Web.Mvc" Version="0.10.2" />
++    <PackageReference Include="webForCore.Web.WebPages.Deployment" Version="0.10.2" />
 +  </ItemGroup>
 +
 +  <ItemGroup>
@@ -6788,9 +6788,9 @@ index ed3b9bcf0..73a00be52 100644
 -    <Compile Include="Properties\AssemblyInfo.cs" />
 -    <Content Include="Module.txt" />
 +    <!-- webForCore 0.8.0 packages (GitHub release): "webForCore" is the "Always" set. -->
-+    <PackageReference Include="webForCore" Version="0.10.0" />
-+    <PackageReference Include="webForCore.Web.Mvc" Version="0.10.0" />
-+    <PackageReference Include="webForCore.Web.WebPages.Deployment" Version="0.10.0" />
++    <PackageReference Include="webForCore" Version="0.10.2" />
++    <PackageReference Include="webForCore.Web.Mvc" Version="0.10.2" />
++    <PackageReference Include="webForCore.Web.WebPages.Deployment" Version="0.10.2" />
    </ItemGroup>
 +
    <ItemGroup>
@@ -7417,9 +7417,9 @@ index 393b7e099..c2ee338fb 100644
 -      <SubType>Designer</SubType>
 -    </Content>
 +    <!-- webForCore 0.8.0 packages (GitHub release): "webForCore" is the "Always" set. -->
-+    <PackageReference Include="webForCore" Version="0.10.0" />
-+    <PackageReference Include="webForCore.Web.Mvc" Version="0.10.0" />
-+    <PackageReference Include="webForCore.Web.WebPages.Deployment" Version="0.10.0" />
++    <PackageReference Include="webForCore" Version="0.10.2" />
++    <PackageReference Include="webForCore.Web.Mvc" Version="0.10.2" />
++    <PackageReference Include="webForCore.Web.WebPages.Deployment" Version="0.10.2" />
    </ItemGroup>
 +
    <ItemGroup>
@@ -7908,9 +7908,9 @@ index 5ba73e1ec..f98164e7f 100644
 -    <Compile Include="Services\ICacheService.cs" />
 -    <Compile Include="Services\ICacheStorageProvider.cs" />
 +    <!-- webForCore 0.8.0 packages (GitHub release): "webForCore" is the "Always" set. -->
-+    <PackageReference Include="webForCore" Version="0.10.0" />
-+    <PackageReference Include="webForCore.Web.Mvc" Version="0.10.0" />
-+    <PackageReference Include="webForCore.Web.WebPages.Deployment" Version="0.10.0" />
++    <PackageReference Include="webForCore" Version="0.10.2" />
++    <PackageReference Include="webForCore.Web.Mvc" Version="0.10.2" />
++    <PackageReference Include="webForCore.Web.WebPages.Deployment" Version="0.10.2" />
    </ItemGroup>
 +
    <ItemGroup>
@@ -8263,9 +8263,9 @@ index 6565c15f6..02ac8b696 100644
 -    <Content Include="CodeGenerationTemplates\ModuleAssetsJson.txt" />
 -    <Content Include="CodeGenerationTemplates\ModulePackagesConfig.txt" />
 +    <!-- webForCore 0.8.0 packages (GitHub release): "webForCore" is the "Always" set. -->
-+    <PackageReference Include="webForCore" Version="0.10.0" />
-+    <PackageReference Include="webForCore.Web.Mvc" Version="0.10.0" />
-+    <PackageReference Include="webForCore.Web.WebPages.Deployment" Version="0.10.0" />
++    <PackageReference Include="webForCore" Version="0.10.2" />
++    <PackageReference Include="webForCore.Web.Mvc" Version="0.10.2" />
++    <PackageReference Include="webForCore.Web.WebPages.Deployment" Version="0.10.2" />
    </ItemGroup>
 +
    <ItemGroup>
@@ -8716,9 +8716,9 @@ index e0302d375..160bc51b6 100644
    <ItemGroup>
 -    <Content Include="Web.config" />
 +    <!-- webForCore 0.8.0 packages (GitHub release): "webForCore" is the "Always" set. -->
-+    <PackageReference Include="webForCore" Version="0.10.0" />
-+    <PackageReference Include="webForCore.Web.Mvc" Version="0.10.0" />
-+    <PackageReference Include="webForCore.Web.WebPages.Deployment" Version="0.10.0" />
++    <PackageReference Include="webForCore" Version="0.10.2" />
++    <PackageReference Include="webForCore.Web.Mvc" Version="0.10.2" />
++    <PackageReference Include="webForCore.Web.WebPages.Deployment" Version="0.10.2" />
    </ItemGroup>
 +
    <ItemGroup>
@@ -9223,9 +9223,9 @@ index 12f420c38..b804920c6 100644
 -    <Compile Include="Services\IConditionProvider.cs" />
 -    <Compile Include="Services\ConditionEvaluationContext.cs" />
 +    <!-- webForCore 0.8.0 packages (GitHub release): "webForCore" is the "Always" set. -->
-+    <PackageReference Include="webForCore" Version="0.10.0" />
-+    <PackageReference Include="webForCore.Web.Mvc" Version="0.10.0" />
-+    <PackageReference Include="webForCore.Web.WebPages.Deployment" Version="0.10.0" />
++    <PackageReference Include="webForCore" Version="0.10.2" />
++    <PackageReference Include="webForCore.Web.Mvc" Version="0.10.2" />
++    <PackageReference Include="webForCore.Web.WebPages.Deployment" Version="0.10.2" />
    </ItemGroup>
 +
    <ItemGroup>
@@ -9627,9 +9627,9 @@ index aec275035..7f6c52a24 100644
 -      <SubType>Designer</SubType>
 -    </Content>
 +    <!-- webForCore 0.8.0 packages (GitHub release): "webForCore" is the "Always" set. -->
-+    <PackageReference Include="webForCore" Version="0.10.0" />
-+    <PackageReference Include="webForCore.Web.Mvc" Version="0.10.0" />
-+    <PackageReference Include="webForCore.Web.WebPages.Deployment" Version="0.10.0" />
++    <PackageReference Include="webForCore" Version="0.10.2" />
++    <PackageReference Include="webForCore.Web.Mvc" Version="0.10.2" />
++    <PackageReference Include="webForCore.Web.WebPages.Deployment" Version="0.10.2" />
    </ItemGroup>
 +
    <ItemGroup>
@@ -10119,9 +10119,9 @@ index 4cfff7dac..c91a7b8fc 100644
 -      <SubType>Designer</SubType>
 -    </Content>
 +    <!-- webForCore 0.8.0 packages (GitHub release): "webForCore" is the "Always" set. -->
-+    <PackageReference Include="webForCore" Version="0.10.0" />
-+    <PackageReference Include="webForCore.Web.Mvc" Version="0.10.0" />
-+    <PackageReference Include="webForCore.Web.WebPages.Deployment" Version="0.10.0" />
++    <PackageReference Include="webForCore" Version="0.10.2" />
++    <PackageReference Include="webForCore.Web.Mvc" Version="0.10.2" />
++    <PackageReference Include="webForCore.Web.WebPages.Deployment" Version="0.10.2" />
    </ItemGroup>
 +
    <ItemGroup>
@@ -10719,9 +10719,9 @@ index de1ea2388..528a28a38 100644
    <ItemGroup>
 -    <Content Include="Web.config" />
 +    <!-- webForCore 0.8.0 packages (GitHub release): "webForCore" is the "Always" set. -->
-+    <PackageReference Include="webForCore" Version="0.10.0" />
-+    <PackageReference Include="webForCore.Web.Mvc" Version="0.10.0" />
-+    <PackageReference Include="webForCore.Web.WebPages.Deployment" Version="0.10.0" />
++    <PackageReference Include="webForCore" Version="0.10.2" />
++    <PackageReference Include="webForCore.Web.Mvc" Version="0.10.2" />
++    <PackageReference Include="webForCore.Web.WebPages.Deployment" Version="0.10.2" />
    </ItemGroup>
 +
    <ItemGroup>
@@ -11237,9 +11237,9 @@ index 9e86b52fc..8df844179 100644
    <ItemGroup>
 -    <Content Include="Views\EditorTemplates\Parts.CustomForm.Fields.cshtml" />
 +    <!-- webForCore 0.8.0 packages (GitHub release): "webForCore" is the "Always" set. -->
-+    <PackageReference Include="webForCore" Version="0.10.0" />
-+    <PackageReference Include="webForCore.Web.Mvc" Version="0.10.0" />
-+    <PackageReference Include="webForCore.Web.WebPages.Deployment" Version="0.10.0" />
++    <PackageReference Include="webForCore" Version="0.10.2" />
++    <PackageReference Include="webForCore.Web.Mvc" Version="0.10.2" />
++    <PackageReference Include="webForCore.Web.WebPages.Deployment" Version="0.10.2" />
    </ItemGroup>
 +
    <ItemGroup>
@@ -11735,9 +11735,9 @@ index 7f1905ca2..c3ef55979 100644
 -    <Compile Include="Services\DefaultDashboardSelector.cs" />
 -    <Compile Include="Services\IDashboardSelector.cs" />
 +    <!-- webForCore 0.8.0 packages (GitHub release): "webForCore" is the "Always" set. -->
-+    <PackageReference Include="webForCore" Version="0.10.0" />
-+    <PackageReference Include="webForCore.Web.Mvc" Version="0.10.0" />
-+    <PackageReference Include="webForCore.Web.WebPages.Deployment" Version="0.10.0" />
++    <PackageReference Include="webForCore" Version="0.10.2" />
++    <PackageReference Include="webForCore.Web.Mvc" Version="0.10.2" />
++    <PackageReference Include="webForCore.Web.WebPages.Deployment" Version="0.10.2" />
    </ItemGroup>
 +
    <ItemGroup>
@@ -12179,9 +12179,9 @@ index 1ee8d67a4..776cdb5e8 100644
 -      <Name>Orchard.Widgets</Name>
 -    </ProjectReference>
 +    <!-- webForCore 0.8.0 packages (GitHub release): "webForCore" is the "Always" set. -->
-+    <PackageReference Include="webForCore" Version="0.10.0" />
-+    <PackageReference Include="webForCore.Web.Mvc" Version="0.10.0" />
-+    <PackageReference Include="webForCore.Web.WebPages.Deployment" Version="0.10.0" />
++    <PackageReference Include="webForCore" Version="0.10.2" />
++    <PackageReference Include="webForCore.Web.Mvc" Version="0.10.2" />
++    <PackageReference Include="webForCore.Web.WebPages.Deployment" Version="0.10.2" />
    </ItemGroup>
 +
    <ItemGroup>
@@ -13094,9 +13094,9 @@ index df2c9dd01..0c6ac3e91 100644
 +
 +  <ItemGroup>
 +    <!-- webForCore 0.8.0 packages (GitHub release): "webForCore" is the "Always" set. -->
-+    <PackageReference Include="webForCore" Version="0.10.0" />
-+    <PackageReference Include="webForCore.Web.Mvc" Version="0.10.0" />
-+    <PackageReference Include="webForCore.Web.WebPages.Deployment" Version="0.10.0" />
++    <PackageReference Include="webForCore" Version="0.10.2" />
++    <PackageReference Include="webForCore.Web.Mvc" Version="0.10.2" />
++    <PackageReference Include="webForCore.Web.WebPages.Deployment" Version="0.10.2" />
 +  </ItemGroup>
 +
 +  <ItemGroup>
@@ -13968,9 +13968,9 @@ index 7c9775b1e..4afd35d96 100644
    <ItemGroup>
 -    <Content Include="Web.config" />
 +    <!-- webForCore 0.8.0 packages (GitHub release): "webForCore" is the "Always" set. -->
-+    <PackageReference Include="webForCore" Version="0.10.0" />
-+    <PackageReference Include="webForCore.Web.Mvc" Version="0.10.0" />
-+    <PackageReference Include="webForCore.Web.WebPages.Deployment" Version="0.10.0" />
++    <PackageReference Include="webForCore" Version="0.10.2" />
++    <PackageReference Include="webForCore.Web.Mvc" Version="0.10.2" />
++    <PackageReference Include="webForCore.Web.WebPages.Deployment" Version="0.10.2" />
    </ItemGroup>
 +
    <ItemGroup>
@@ -14525,9 +14525,9 @@ index 239ad497d..08e9f07b9 100644
 -    <Compile Include="ViewModels\NumericFieldViewModel.cs" />
 -    <Compile Include="ViewModels\DateTimeFieldViewModel.cs" />
 +    <!-- webForCore 0.8.0 packages (GitHub release): "webForCore" is the "Always" set. -->
-+    <PackageReference Include="webForCore" Version="0.10.0" />
-+    <PackageReference Include="webForCore.Web.Mvc" Version="0.10.0" />
-+    <PackageReference Include="webForCore.Web.WebPages.Deployment" Version="0.10.0" />
++    <PackageReference Include="webForCore" Version="0.10.2" />
++    <PackageReference Include="webForCore.Web.Mvc" Version="0.10.2" />
++    <PackageReference Include="webForCore.Web.WebPages.Deployment" Version="0.10.2" />
    </ItemGroup>
 +
    <ItemGroup>
@@ -14985,9 +14985,9 @@ index 17d3fa58b..400573b69 100644
 -    <Compile Include="Services\IFormManager.cs" />
 -    <Compile Include="Shapes\PropertyItemsBehavior.cs" />
 +    <!-- webForCore 0.8.0 packages (GitHub release): "webForCore" is the "Always" set. -->
-+    <PackageReference Include="webForCore" Version="0.10.0" />
-+    <PackageReference Include="webForCore.Web.Mvc" Version="0.10.0" />
-+    <PackageReference Include="webForCore.Web.WebPages.Deployment" Version="0.10.0" />
++    <PackageReference Include="webForCore" Version="0.10.2" />
++    <PackageReference Include="webForCore.Web.Mvc" Version="0.10.2" />
++    <PackageReference Include="webForCore.Web.WebPages.Deployment" Version="0.10.2" />
    </ItemGroup>
 +
    <ItemGroup>
@@ -15432,9 +15432,9 @@ index 709c424ca..fc7d69603 100644
    <ItemGroup>
 -    <Content Include="Views\Parts\Image.Editor.Filter.cshtml" />
 +    <!-- webForCore 0.8.0 packages (GitHub release): "webForCore" is the "Always" set. -->
-+    <PackageReference Include="webForCore" Version="0.10.0" />
-+    <PackageReference Include="webForCore.Web.Mvc" Version="0.10.0" />
-+    <PackageReference Include="webForCore.Web.WebPages.Deployment" Version="0.10.0" />
++    <PackageReference Include="webForCore" Version="0.10.2" />
++    <PackageReference Include="webForCore.Web.Mvc" Version="0.10.2" />
++    <PackageReference Include="webForCore.Web.WebPages.Deployment" Version="0.10.2" />
    </ItemGroup>
 +
    <ItemGroup>
@@ -15961,9 +15961,9 @@ index c602370ee..3f6be36f2 100644
 -      <SubType>Designer</SubType>
 -    </Content>
 +    <!-- webForCore 0.8.0 packages (GitHub release): "webForCore" is the "Always" set. -->
-+    <PackageReference Include="webForCore" Version="0.10.0" />
-+    <PackageReference Include="webForCore.Web.Mvc" Version="0.10.0" />
-+    <PackageReference Include="webForCore.Web.WebPages.Deployment" Version="0.10.0" />
++    <PackageReference Include="webForCore" Version="0.10.2" />
++    <PackageReference Include="webForCore.Web.Mvc" Version="0.10.2" />
++    <PackageReference Include="webForCore.Web.WebPages.Deployment" Version="0.10.2" />
    </ItemGroup>
 +
    <ItemGroup>
@@ -16451,9 +16451,9 @@ index c78226286..2554bda1d 100644
 -      <Private>$(MvcBuildViews)</Private>
 -    </ProjectReference>
 +    <!-- webForCore 0.8.0 packages (GitHub release): "webForCore" is the "Always" set. -->
-+    <PackageReference Include="webForCore" Version="0.10.0" />
-+    <PackageReference Include="webForCore.Web.Mvc" Version="0.10.0" />
-+    <PackageReference Include="webForCore.Web.WebPages.Deployment" Version="0.10.0" />
++    <PackageReference Include="webForCore" Version="0.10.2" />
++    <PackageReference Include="webForCore.Web.Mvc" Version="0.10.2" />
++    <PackageReference Include="webForCore.Web.WebPages.Deployment" Version="0.10.2" />
    </ItemGroup>
 +
    <ItemGroup>
@@ -16897,9 +16897,9 @@ index 7d665223d..aad431ca7 100644
 -      <Name>Orchard.Workflows</Name>
 -    </ProjectReference>
 +    <!-- webForCore 0.8.0 packages (GitHub release): "webForCore" is the "Always" set. -->
-+    <PackageReference Include="webForCore" Version="0.10.0" />
-+    <PackageReference Include="webForCore.Web.Mvc" Version="0.10.0" />
-+    <PackageReference Include="webForCore.Web.WebPages.Deployment" Version="0.10.0" />
++    <PackageReference Include="webForCore" Version="0.10.2" />
++    <PackageReference Include="webForCore.Web.Mvc" Version="0.10.2" />
++    <PackageReference Include="webForCore.Web.WebPages.Deployment" Version="0.10.2" />
    </ItemGroup>
 +
    <ItemGroup>
@@ -17750,9 +17750,9 @@ index aeaf2d938..b241d11b7 100644
    <ItemGroup>
 -    <Content Include="Views\Elements\Shape.Design.cshtml" />
 +    <!-- webForCore 0.8.0 packages (GitHub release): "webForCore" is the "Always" set. -->
-+    <PackageReference Include="webForCore" Version="0.10.0" />
-+    <PackageReference Include="webForCore.Web.Mvc" Version="0.10.0" />
-+    <PackageReference Include="webForCore.Web.WebPages.Deployment" Version="0.10.0" />
++    <PackageReference Include="webForCore" Version="0.10.2" />
++    <PackageReference Include="webForCore.Web.Mvc" Version="0.10.2" />
++    <PackageReference Include="webForCore.Web.WebPages.Deployment" Version="0.10.2" />
    </ItemGroup>
 +
    <ItemGroup>
@@ -18753,9 +18753,9 @@ index f8b3eb32f..e6dee3d6c 100644
    <ItemGroup>
 -    <Content Include="Views\Breadcrumbs.ContentItem.cshtml" />
 +    <!-- webForCore 0.8.0 packages (GitHub release): "webForCore" is the "Always" set. -->
-+    <PackageReference Include="webForCore" Version="0.10.0" />
-+    <PackageReference Include="webForCore.Web.Mvc" Version="0.10.0" />
-+    <PackageReference Include="webForCore.Web.WebPages.Deployment" Version="0.10.0" />
++    <PackageReference Include="webForCore" Version="0.10.2" />
++    <PackageReference Include="webForCore.Web.Mvc" Version="0.10.2" />
++    <PackageReference Include="webForCore.Web.WebPages.Deployment" Version="0.10.2" />
    </ItemGroup>
 +
    <ItemGroup>
@@ -19316,9 +19316,9 @@ index 771a933d6..0bb13bb48 100644
    <ItemGroup>
 -    <Content Include="Views\Parts\Localization.ContentTranslations.SummaryAdmin.cshtml" />
 +    <!-- webForCore 0.8.0 packages (GitHub release): "webForCore" is the "Always" set. -->
-+    <PackageReference Include="webForCore" Version="0.10.0" />
-+    <PackageReference Include="webForCore.Web.Mvc" Version="0.10.0" />
-+    <PackageReference Include="webForCore.Web.WebPages.Deployment" Version="0.10.0" />
++    <PackageReference Include="webForCore" Version="0.10.2" />
++    <PackageReference Include="webForCore.Web.Mvc" Version="0.10.2" />
++    <PackageReference Include="webForCore.Web.WebPages.Deployment" Version="0.10.2" />
    </ItemGroup>
 +
    <ItemGroup>
@@ -19869,9 +19869,9 @@ index c4a391378..3f2562f9a 100644
 -      <SubType>Designer</SubType>
 -    </Content>
 +    <!-- webForCore 0.8.0 packages (GitHub release): "webForCore" is the "Always" set. -->
-+    <PackageReference Include="webForCore" Version="0.10.0" />
-+    <PackageReference Include="webForCore.Web.Mvc" Version="0.10.0" />
-+    <PackageReference Include="webForCore.Web.WebPages.Deployment" Version="0.10.0" />
++    <PackageReference Include="webForCore" Version="0.10.2" />
++    <PackageReference Include="webForCore.Web.Mvc" Version="0.10.2" />
++    <PackageReference Include="webForCore.Web.WebPages.Deployment" Version="0.10.2" />
    </ItemGroup>
 +
    <ItemGroup>
@@ -20496,9 +20496,9 @@ index bf6e595e4..d36b7b5c4 100644
    <ItemGroup>
 -    <Content Include="Views\EditorTemplates\Fields\MediaLibraryPicker.Edit.cshtml" />
 +    <!-- webForCore 0.8.0 packages (GitHub release): "webForCore" is the "Always" set. -->
-+    <PackageReference Include="webForCore" Version="0.10.0" />
-+    <PackageReference Include="webForCore.Web.Mvc" Version="0.10.0" />
-+    <PackageReference Include="webForCore.Web.WebPages.Deployment" Version="0.10.0" />
++    <PackageReference Include="webForCore" Version="0.10.2" />
++    <PackageReference Include="webForCore.Web.Mvc" Version="0.10.2" />
++    <PackageReference Include="webForCore.Web.WebPages.Deployment" Version="0.10.2" />
    </ItemGroup>
 +
    <ItemGroup>
@@ -21329,9 +21329,9 @@ index 39fa5efa6..2e611d10f 100644
    <ItemGroup>
 -    <Content Include="Views\DefinitionTemplates\MediaPickerFieldSettings.cshtml" />
 +    <!-- webForCore 0.8.0 packages (GitHub release): "webForCore" is the "Always" set. -->
-+    <PackageReference Include="webForCore" Version="0.10.0" />
-+    <PackageReference Include="webForCore.Web.Mvc" Version="0.10.0" />
-+    <PackageReference Include="webForCore.Web.WebPages.Deployment" Version="0.10.0" />
++    <PackageReference Include="webForCore" Version="0.10.2" />
++    <PackageReference Include="webForCore.Web.Mvc" Version="0.10.2" />
++    <PackageReference Include="webForCore.Web.WebPages.Deployment" Version="0.10.2" />
    </ItemGroup>
 +
    <ItemGroup>
@@ -21862,9 +21862,9 @@ index 64566bec4..a78849851 100644
    <ItemGroup>
 -    <Content Include="Views\Admin\Index.cshtml" />
 +    <!-- webForCore 0.8.0 packages (GitHub release): "webForCore" is the "Always" set. -->
-+    <PackageReference Include="webForCore" Version="0.10.0" />
-+    <PackageReference Include="webForCore.Web.Mvc" Version="0.10.0" />
-+    <PackageReference Include="webForCore.Web.WebPages.Deployment" Version="0.10.0" />
++    <PackageReference Include="webForCore" Version="0.10.2" />
++    <PackageReference Include="webForCore.Web.Mvc" Version="0.10.2" />
++    <PackageReference Include="webForCore.Web.WebPages.Deployment" Version="0.10.2" />
    </ItemGroup>
 +
    <ItemGroup>
@@ -22335,9 +22335,9 @@ index 8883e76b8..4bb23cd81 100644
 -    <Compile Include="Properties\AssemblyInfo.cs" />
 -    <Content Include="Module.txt" />
 +    <!-- webForCore 0.8.0 packages (GitHub release): "webForCore" is the "Always" set. -->
-+    <PackageReference Include="webForCore" Version="0.10.0" />
-+    <PackageReference Include="webForCore.Web.Mvc" Version="0.10.0" />
-+    <PackageReference Include="webForCore.Web.WebPages.Deployment" Version="0.10.0" />
++    <PackageReference Include="webForCore" Version="0.10.2" />
++    <PackageReference Include="webForCore.Web.Mvc" Version="0.10.2" />
++    <PackageReference Include="webForCore.Web.WebPages.Deployment" Version="0.10.2" />
    </ItemGroup>
 +
    <ItemGroup>
@@ -22731,9 +22731,9 @@ index 27fe5c561..ac1d896ea 100644
    <ItemGroup>
 -    <Content Include="Module.txt" />
 +    <!-- webForCore 0.8.0 packages (GitHub release): "webForCore" is the "Always" set. -->
-+    <PackageReference Include="webForCore" Version="0.10.0" />
-+    <PackageReference Include="webForCore.Web.Mvc" Version="0.10.0" />
-+    <PackageReference Include="webForCore.Web.WebPages.Deployment" Version="0.10.0" />
++    <PackageReference Include="webForCore" Version="0.10.2" />
++    <PackageReference Include="webForCore.Web.Mvc" Version="0.10.2" />
++    <PackageReference Include="webForCore.Web.WebPages.Deployment" Version="0.10.2" />
    </ItemGroup>
 +
    <ItemGroup>
@@ -23130,9 +23130,9 @@ index dcbb62eae..e6b6a5b5a 100644
    <ItemGroup>
 -    <Content Include="Views\Admin\Recipes.cshtml" />
 +    <!-- webForCore 0.8.0 packages (GitHub release): "webForCore" is the "Always" set. -->
-+    <PackageReference Include="webForCore" Version="0.10.0" />
-+    <PackageReference Include="webForCore.Web.Mvc" Version="0.10.0" />
-+    <PackageReference Include="webForCore.Web.WebPages.Deployment" Version="0.10.0" />
++    <PackageReference Include="webForCore" Version="0.10.2" />
++    <PackageReference Include="webForCore.Web.Mvc" Version="0.10.2" />
++    <PackageReference Include="webForCore.Web.WebPages.Deployment" Version="0.10.2" />
    </ItemGroup>
 +
    <ItemGroup>
@@ -23596,9 +23596,9 @@ index 1c4f0616d..30eaedb82 100644
    <ItemGroup>
 -    <Content Include="Web.config" />
 +    <!-- webForCore 0.8.0 packages (GitHub release): "webForCore" is the "Always" set. -->
-+    <PackageReference Include="webForCore" Version="0.10.0" />
-+    <PackageReference Include="webForCore.Web.Mvc" Version="0.10.0" />
-+    <PackageReference Include="webForCore.Web.WebPages.Deployment" Version="0.10.0" />
++    <PackageReference Include="webForCore" Version="0.10.2" />
++    <PackageReference Include="webForCore.Web.Mvc" Version="0.10.2" />
++    <PackageReference Include="webForCore.Web.WebPages.Deployment" Version="0.10.2" />
    </ItemGroup>
 +
    <ItemGroup>
@@ -24025,9 +24025,9 @@ index 9bc851d6b..a8f34f446 100644
 -      <Private>$(MvcBuildViews)</Private>
 -    </ProjectReference>
 +    <!-- webForCore 0.8.0 packages (GitHub release): "webForCore" is the "Always" set. -->
-+    <PackageReference Include="webForCore" Version="0.10.0" />
-+    <PackageReference Include="webForCore.Web.Mvc" Version="0.10.0" />
-+    <PackageReference Include="webForCore.Web.WebPages.Deployment" Version="0.10.0" />
++    <PackageReference Include="webForCore" Version="0.10.2" />
++    <PackageReference Include="webForCore.Web.Mvc" Version="0.10.2" />
++    <PackageReference Include="webForCore.Web.WebPages.Deployment" Version="0.10.2" />
    </ItemGroup>
 +
    <ItemGroup>
@@ -24607,9 +24607,9 @@ index fcfebca6c..3562f1eb2 100644
    <ItemGroup>
 -    <Content Include="Views\PackagingServices\InstallModuleDetails.cshtml" />
 +    <!-- webForCore 0.8.0 packages (GitHub release): "webForCore" is the "Always" set. -->
-+    <PackageReference Include="webForCore" Version="0.10.0" />
-+    <PackageReference Include="webForCore.Web.Mvc" Version="0.10.0" />
-+    <PackageReference Include="webForCore.Web.WebPages.Deployment" Version="0.10.0" />
++    <PackageReference Include="webForCore" Version="0.10.2" />
++    <PackageReference Include="webForCore.Web.Mvc" Version="0.10.2" />
++    <PackageReference Include="webForCore.Web.WebPages.Deployment" Version="0.10.2" />
    </ItemGroup>
 +
    <ItemGroup>
@@ -25046,7 +25046,7 @@ index 82716ffd4..19152880f 100644
    <ItemGroup>
 -    <Content Include="Module.txt" />
 +    <!-- webForCore 0.8.0 packages (GitHub release): "webForCore" is the "Always" set. -->
-+    <PackageReference Include="webForCore" Version="0.10.0" />
++    <PackageReference Include="webForCore" Version="0.10.2" />
    </ItemGroup>
 +
    <ItemGroup>
@@ -25608,9 +25608,9 @@ index 4e302c2aa..b761f2ead 100644
    <ItemGroup>
 -    <Content Include="Views\SortCriterion\Edit.cshtml" />
 +    <!-- webForCore 0.8.0 packages (GitHub release): "webForCore" is the "Always" set. -->
-+    <PackageReference Include="webForCore" Version="0.10.0" />
-+    <PackageReference Include="webForCore.Web.Mvc" Version="0.10.0" />
-+    <PackageReference Include="webForCore.Web.WebPages.Deployment" Version="0.10.0" />
++    <PackageReference Include="webForCore" Version="0.10.2" />
++    <PackageReference Include="webForCore.Web.Mvc" Version="0.10.2" />
++    <PackageReference Include="webForCore.Web.WebPages.Deployment" Version="0.10.2" />
    </ItemGroup>
 +
    <ItemGroup>
@@ -26256,9 +26256,9 @@ index 3c58eeb12..d588b45d9 100644
    <ItemGroup>
 -    <Content Include="Views\EditorTemplates\Parts\PublishLater.cshtml" />
 +    <!-- webForCore 0.8.0 packages (GitHub release): "webForCore" is the "Always" set. -->
-+    <PackageReference Include="webForCore" Version="0.10.0" />
-+    <PackageReference Include="webForCore.Web.Mvc" Version="0.10.0" />
-+    <PackageReference Include="webForCore.Web.WebPages.Deployment" Version="0.10.0" />
++    <PackageReference Include="webForCore" Version="0.10.2" />
++    <PackageReference Include="webForCore.Web.Mvc" Version="0.10.2" />
++    <PackageReference Include="webForCore.Web.WebPages.Deployment" Version="0.10.2" />
    </ItemGroup>
 +
    <ItemGroup>
@@ -26726,9 +26726,9 @@ index 9566c46f8..d8ee4f010 100644
    <ItemGroup>
 -    <Content Include="Views\EditorTemplates\BuilderSteps\Content.cshtml" />
 +    <!-- webForCore 0.8.0 packages (GitHub release): "webForCore" is the "Always" set. -->
-+    <PackageReference Include="webForCore" Version="0.10.0" />
-+    <PackageReference Include="webForCore.Web.Mvc" Version="0.10.0" />
-+    <PackageReference Include="webForCore.Web.WebPages.Deployment" Version="0.10.0" />
++    <PackageReference Include="webForCore" Version="0.10.2" />
++    <PackageReference Include="webForCore.Web.Mvc" Version="0.10.2" />
++    <PackageReference Include="webForCore.Web.WebPages.Deployment" Version="0.10.2" />
    </ItemGroup>
 +
    <ItemGroup>
@@ -27131,7 +27131,7 @@ index 766beb457..73cd9668e 100644
 -    <Compile Include="Properties\AssemblyInfo.cs" />
 -    <Content Include="Module.txt" />
 +    <!-- webForCore 0.8.0 packages (GitHub release): "webForCore" is the "Always" set. -->
-+    <PackageReference Include="webForCore" Version="0.10.0" />
++    <PackageReference Include="webForCore" Version="0.10.2" />
    </ItemGroup>
 +
    <ItemGroup>
@@ -28376,9 +28376,9 @@ index 8bc825b35..50ea34fd0 100644
    <ItemGroup>
 -    <Content Include="Assets\Less\Bootstrap\mixins\hide-text.less" />
 +    <!-- webForCore 0.8.0 packages (GitHub release): "webForCore" is the "Always" set. -->
-+    <PackageReference Include="webForCore" Version="0.10.0" />
-+    <PackageReference Include="webForCore.Web.Mvc" Version="0.10.0" />
-+    <PackageReference Include="webForCore.Web.WebPages.Deployment" Version="0.10.0" />
++    <PackageReference Include="webForCore" Version="0.10.2" />
++    <PackageReference Include="webForCore.Web.Mvc" Version="0.10.2" />
++    <PackageReference Include="webForCore.Web.WebPages.Deployment" Version="0.10.2" />
    </ItemGroup>
 +
    <ItemGroup>
@@ -29899,9 +29899,9 @@ index 7009ca63a..8d4ec32c9 100644
    <ItemGroup>
 -    <Content Include="Web.config" />
 +    <!-- webForCore 0.8.0 packages (GitHub release): "webForCore" is the "Always" set. -->
-+    <PackageReference Include="webForCore" Version="0.10.0" />
-+    <PackageReference Include="webForCore.Web.Mvc" Version="0.10.0" />
-+    <PackageReference Include="webForCore.Web.WebPages.Deployment" Version="0.10.0" />
++    <PackageReference Include="webForCore" Version="0.10.2" />
++    <PackageReference Include="webForCore.Web.Mvc" Version="0.10.2" />
++    <PackageReference Include="webForCore.Web.WebPages.Deployment" Version="0.10.2" />
    </ItemGroup>
 +
    <ItemGroup>
@@ -30425,9 +30425,9 @@ index bcfb65dde..05e0ae07d 100644
 -      <Name>Orchard.Tokens</Name>
 -    </ProjectReference>
 +    <!-- webForCore 0.8.0 packages (GitHub release): "webForCore" is the "Always" set. -->
-+    <PackageReference Include="webForCore" Version="0.10.0" />
-+    <PackageReference Include="webForCore.Web.Mvc" Version="0.10.0" />
-+    <PackageReference Include="webForCore.Web.WebPages.Deployment" Version="0.10.0" />
++    <PackageReference Include="webForCore" Version="0.10.2" />
++    <PackageReference Include="webForCore.Web.Mvc" Version="0.10.2" />
++    <PackageReference Include="webForCore.Web.WebPages.Deployment" Version="0.10.2" />
    </ItemGroup>
 +
    <ItemGroup>
@@ -30951,9 +30951,9 @@ index c43d66d0e..0d2e45027 100644
    <ItemGroup>
 -    <Content Include="Views\DefinitionTemplates\ScriptValidationPartSettings.cshtml" />
 +    <!-- webForCore 0.8.0 packages (GitHub release): "webForCore" is the "Always" set. -->
-+    <PackageReference Include="webForCore" Version="0.10.0" />
-+    <PackageReference Include="webForCore.Web.Mvc" Version="0.10.0" />
-+    <PackageReference Include="webForCore.Web.WebPages.Deployment" Version="0.10.0" />
++    <PackageReference Include="webForCore" Version="0.10.2" />
++    <PackageReference Include="webForCore.Web.Mvc" Version="0.10.2" />
++    <PackageReference Include="webForCore.Web.WebPages.Deployment" Version="0.10.2" />
    </ItemGroup>
 +
    <ItemGroup>
@@ -31384,7 +31384,7 @@ index 0cba61bc4..96047f02b 100644
    <ItemGroup>
 -    <Content Include="Module.txt" />
 +    <!-- webForCore 0.8.0 packages (GitHub release): "webForCore" is the "Always" set. -->
-+    <PackageReference Include="webForCore" Version="0.10.0" />
++    <PackageReference Include="webForCore" Version="0.10.2" />
    </ItemGroup>
 +
    <ItemGroup>
@@ -31710,7 +31710,7 @@ index ce3ec11cf..24b51da18 100644
    <ItemGroup>
 -    <Content Include="Module.txt" />
 +    <!-- webForCore 0.8.0 packages (GitHub release): "webForCore" is the "Always" set. -->
-+    <PackageReference Include="webForCore" Version="0.10.0" />
++    <PackageReference Include="webForCore" Version="0.10.2" />
    </ItemGroup>
 +
    <ItemGroup>
@@ -32117,9 +32117,9 @@ index ac22e2c9c..721547fee 100644
    <ItemGroup>
 -    <Content Include="Views\Media\MediaItems.cshtml" />
 +    <!-- webForCore 0.8.0 packages (GitHub release): "webForCore" is the "Always" set. -->
-+    <PackageReference Include="webForCore" Version="0.10.0" />
-+    <PackageReference Include="webForCore.Web.Mvc" Version="0.10.0" />
-+    <PackageReference Include="webForCore.Web.WebPages.Deployment" Version="0.10.0" />
++    <PackageReference Include="webForCore" Version="0.10.2" />
++    <PackageReference Include="webForCore.Web.Mvc" Version="0.10.2" />
++    <PackageReference Include="webForCore.Web.WebPages.Deployment" Version="0.10.2" />
    </ItemGroup>
 +
    <ItemGroup>
@@ -32610,9 +32610,9 @@ index d2cc69fb5..564659acc 100644
 -    <Compile Include="Services\ISecureSocketsLayerService.cs" />
 -    <Compile Include="Services\SecureSocketsLayerService.cs" />
 +    <!-- webForCore 0.8.0 packages (GitHub release): "webForCore" is the "Always" set. -->
-+    <PackageReference Include="webForCore" Version="0.10.0" />
-+    <PackageReference Include="webForCore.Web.Mvc" Version="0.10.0" />
-+    <PackageReference Include="webForCore.Web.WebPages.Deployment" Version="0.10.0" />
++    <PackageReference Include="webForCore" Version="0.10.2" />
++    <PackageReference Include="webForCore.Web.Mvc" Version="0.10.2" />
++    <PackageReference Include="webForCore.Web.WebPages.Deployment" Version="0.10.2" />
    </ItemGroup>
 +
    <ItemGroup>
@@ -33069,9 +33069,9 @@ index adb4bd108..ff7e4bd5d 100644
 -      <SubType>Designer</SubType>
 -    </Content>
 +    <!-- webForCore 0.8.0 packages (GitHub release): "webForCore" is the "Always" set. -->
-+    <PackageReference Include="webForCore" Version="0.10.0" />
-+    <PackageReference Include="webForCore.Web.Mvc" Version="0.10.0" />
-+    <PackageReference Include="webForCore.Web.WebPages.Deployment" Version="0.10.0" />
++    <PackageReference Include="webForCore" Version="0.10.2" />
++    <PackageReference Include="webForCore.Web.Mvc" Version="0.10.2" />
++    <PackageReference Include="webForCore.Web.WebPages.Deployment" Version="0.10.2" />
    </ItemGroup>
 +
    <ItemGroup>
@@ -33569,9 +33569,9 @@ index f298088e4..964126ca5 100644
 -      <SubType>Designer</SubType>
 -    </Content>
 +    <!-- webForCore 0.8.0 packages (GitHub release): "webForCore" is the "Always" set. -->
-+    <PackageReference Include="webForCore" Version="0.10.0" />
-+    <PackageReference Include="webForCore.Web.Mvc" Version="0.10.0" />
-+    <PackageReference Include="webForCore.Web.WebPages.Deployment" Version="0.10.0" />
++    <PackageReference Include="webForCore" Version="0.10.2" />
++    <PackageReference Include="webForCore.Web.Mvc" Version="0.10.2" />
++    <PackageReference Include="webForCore.Web.WebPages.Deployment" Version="0.10.2" />
    </ItemGroup>
 +
    <ItemGroup>
@@ -34034,7 +34034,7 @@ index 17d228fe2..99337aeef 100644
 -      <Private>$(MvcBuildViews)</Private>
 -    </ProjectReference>
 +    <!-- webForCore 0.8.0 packages (GitHub release): "webForCore" is the "Always" set. -->
-+    <PackageReference Include="webForCore" Version="0.10.0" />
++    <PackageReference Include="webForCore" Version="0.10.2" />
    </ItemGroup>
 +
    <ItemGroup>
@@ -34511,9 +34511,9 @@ index eeceab2c3..ab15cb01a 100644
 -    <Content Include="Views\EditorTemplates\Fields\TaxonomyField.Autocomplete.cshtml" />
 -    <Content Include="Views\EditorTemplates\Fields\TaxonomyField.cshtml" />
 +    <!-- webForCore 0.8.0 packages (GitHub release): "webForCore" is the "Always" set. -->
-+    <PackageReference Include="webForCore" Version="0.10.0" />
-+    <PackageReference Include="webForCore.Web.Mvc" Version="0.10.0" />
-+    <PackageReference Include="webForCore.Web.WebPages.Deployment" Version="0.10.0" />
++    <PackageReference Include="webForCore" Version="0.10.2" />
++    <PackageReference Include="webForCore.Web.Mvc" Version="0.10.2" />
++    <PackageReference Include="webForCore.Web.WebPages.Deployment" Version="0.10.2" />
    </ItemGroup>
 +
    <ItemGroup>
@@ -35148,9 +35148,9 @@ index ef210ae27..1e3aabb26 100644
    <ItemGroup>
 -    <Content Include="Views\DefinitionTemplates\Parts.Shape.cshtml" />
 +    <!-- webForCore 0.8.0 packages (GitHub release): "webForCore" is the "Always" set. -->
-+    <PackageReference Include="webForCore" Version="0.10.0" />
-+    <PackageReference Include="webForCore.Web.Mvc" Version="0.10.0" />
-+    <PackageReference Include="webForCore.Web.WebPages.Deployment" Version="0.10.0" />
++    <PackageReference Include="webForCore" Version="0.10.2" />
++    <PackageReference Include="webForCore.Web.Mvc" Version="0.10.2" />
++    <PackageReference Include="webForCore.Web.WebPages.Deployment" Version="0.10.2" />
    </ItemGroup>
 +
    <ItemGroup>
@@ -35690,9 +35690,9 @@ index 1da62dff2..4019705b8 100644
 -      <SubType>Designer</SubType>
 -    </Content>
 +    <!-- webForCore 0.8.0 packages (GitHub release): "webForCore" is the "Always" set. -->
-+    <PackageReference Include="webForCore" Version="0.10.0" />
-+    <PackageReference Include="webForCore.Web.Mvc" Version="0.10.0" />
-+    <PackageReference Include="webForCore.Web.WebPages.Deployment" Version="0.10.0" />
++    <PackageReference Include="webForCore" Version="0.10.2" />
++    <PackageReference Include="webForCore.Web.Mvc" Version="0.10.2" />
++    <PackageReference Include="webForCore.Web.WebPages.Deployment" Version="0.10.2" />
    </ItemGroup>
 +
    <ItemGroup>
@@ -36230,9 +36230,9 @@ index 017a01e38..1ab10af3e 100644
 +
 +  <ItemGroup>
 +    <!-- webForCore 0.8.0 packages (GitHub release): "webForCore" is the "Always" set. -->
-+    <PackageReference Include="webForCore" Version="0.10.0" />
-+    <PackageReference Include="webForCore.Web.Mvc" Version="0.10.0" />
-+    <PackageReference Include="webForCore.Web.WebPages.Deployment" Version="0.10.0" />
++    <PackageReference Include="webForCore" Version="0.10.2" />
++    <PackageReference Include="webForCore.Web.Mvc" Version="0.10.2" />
++    <PackageReference Include="webForCore.Web.WebPages.Deployment" Version="0.10.2" />
 +  </ItemGroup>
 +
 +  <ItemGroup>
@@ -36707,9 +36707,9 @@ index b7abb99be..3121ab5a0 100644
    <ItemGroup>
 -    <Content Include="Views\Account\LostPassword.cshtml" />
 +    <!-- webForCore 0.8.0 packages (GitHub release): "webForCore" is the "Always" set. -->
-+    <PackageReference Include="webForCore" Version="0.10.0" />
-+    <PackageReference Include="webForCore.Web.Mvc" Version="0.10.0" />
-+    <PackageReference Include="webForCore.Web.WebPages.Deployment" Version="0.10.0" />
++    <PackageReference Include="webForCore" Version="0.10.2" />
++    <PackageReference Include="webForCore.Web.Mvc" Version="0.10.2" />
++    <PackageReference Include="webForCore.Web.WebPages.Deployment" Version="0.10.2" />
    </ItemGroup>
 +
    <ItemGroup>
@@ -37267,9 +37267,9 @@ index ac1bc7551..b91c10263 100644
 -      <SubType>Designer</SubType>
 -    </Content>
 +    <!-- webForCore 0.8.0 packages (GitHub release): "webForCore" is the "Always" set. -->
-+    <PackageReference Include="webForCore" Version="0.10.0" />
-+    <PackageReference Include="webForCore.Web.Mvc" Version="0.10.0" />
-+    <PackageReference Include="webForCore.Web.WebPages.Deployment" Version="0.10.0" />
++    <PackageReference Include="webForCore" Version="0.10.2" />
++    <PackageReference Include="webForCore.Web.Mvc" Version="0.10.2" />
++    <PackageReference Include="webForCore.Web.WebPages.Deployment" Version="0.10.2" />
    </ItemGroup>
 +
    <ItemGroup>
@@ -37789,9 +37789,9 @@ index 508576b18..666bd0041 100644
    <ItemGroup>
 -    <Content Include="Views\Admin\ChooseWidget.cshtml" />
 +    <!-- webForCore 0.8.0 packages (GitHub release): "webForCore" is the "Always" set. -->
-+    <PackageReference Include="webForCore" Version="0.10.0" />
-+    <PackageReference Include="webForCore.Web.Mvc" Version="0.10.0" />
-+    <PackageReference Include="webForCore.Web.WebPages.Deployment" Version="0.10.0" />
++    <PackageReference Include="webForCore" Version="0.10.2" />
++    <PackageReference Include="webForCore.Web.Mvc" Version="0.10.2" />
++    <PackageReference Include="webForCore.Web.WebPages.Deployment" Version="0.10.2" />
    </ItemGroup>
 +
    <ItemGroup>
@@ -38433,9 +38433,9 @@ index 3e85f4f0b..6715bef7f 100644
    <ItemGroup>
 -    <Content Include="Views\ActivityToolbox.cshtml" />
 +    <!-- webForCore 0.8.0 packages (GitHub release): "webForCore" is the "Always" set. -->
-+    <PackageReference Include="webForCore" Version="0.10.0" />
-+    <PackageReference Include="webForCore.Web.Mvc" Version="0.10.0" />
-+    <PackageReference Include="webForCore.Web.WebPages.Deployment" Version="0.10.0" />
++    <PackageReference Include="webForCore" Version="0.10.2" />
++    <PackageReference Include="webForCore.Web.Mvc" Version="0.10.2" />
++    <PackageReference Include="webForCore.Web.WebPages.Deployment" Version="0.10.2" />
    </ItemGroup>
 +
    <ItemGroup>
@@ -39484,9 +39484,9 @@ index baf14676b..8890778ac 100644
 -      <SubType>Designer</SubType>
 -    </Content>
 +    <!-- webForCore 0.8.0 packages (GitHub release): "webForCore" is the "Always" set. -->
-+    <PackageReference Include="webForCore" Version="0.10.0" />
-+    <PackageReference Include="webForCore.Web.Mvc" Version="0.10.0" />
-+    <PackageReference Include="webForCore.Web.WebPages.Deployment" Version="0.10.0" />
++    <PackageReference Include="webForCore" Version="0.10.2" />
++    <PackageReference Include="webForCore.Web.Mvc" Version="0.10.2" />
++    <PackageReference Include="webForCore.Web.WebPages.Deployment" Version="0.10.2" />
    </ItemGroup>
 +
    <ItemGroup>
@@ -40362,7 +40362,7 @@ index 810b978fe..ea1157991 100644
 -    <Compile Include="Models\SysCacheRecord.cs" />
 -    <Compile Include="Services\SysCacheDatabaseCacheConfiguration.cs" />
 +    <!-- webForCore 0.8.0 packages (GitHub release): "webForCore" is the "Always" set. -->
-+    <PackageReference Include="webForCore" Version="0.10.0" />
++    <PackageReference Include="webForCore" Version="0.10.2" />
    </ItemGroup>
 +
    <ItemGroup>
@@ -40959,9 +40959,9 @@ index 9e02b2dc0..902207872 100644
    <ItemGroup>
 -    <Content Include="Scripts\skins\orchardlightgray\fonts\tinymce-small.eot" />
 +    <!-- webForCore 0.8.0 packages (GitHub release): "webForCore" is the "Always" set. -->
-+    <PackageReference Include="webForCore" Version="0.10.0" />
-+    <PackageReference Include="webForCore.Web.Mvc" Version="0.10.0" />
-+    <PackageReference Include="webForCore.Web.WebPages.Deployment" Version="0.10.0" />
++    <PackageReference Include="webForCore" Version="0.10.2" />
++    <PackageReference Include="webForCore.Web.Mvc" Version="0.10.2" />
++    <PackageReference Include="webForCore.Web.WebPages.Deployment" Version="0.10.2" />
    </ItemGroup>
 +
    <ItemGroup>
@@ -41680,9 +41680,9 @@ index 002f58771..80337fe5b 100644
 -      <Name>Orchard.Workflows</Name>
 -    </ProjectReference>
 +    <!-- webForCore 0.8.0 packages (GitHub release): "webForCore" is the "Always" set. -->
-+    <PackageReference Include="webForCore" Version="0.10.0" />
-+    <PackageReference Include="webForCore.Web.Mvc" Version="0.10.0" />
-+    <PackageReference Include="webForCore.Web.WebPages.Deployment" Version="0.10.0" />
++    <PackageReference Include="webForCore" Version="0.10.2" />
++    <PackageReference Include="webForCore.Web.Mvc" Version="0.10.2" />
++    <PackageReference Include="webForCore.Web.WebPages.Deployment" Version="0.10.2" />
    </ItemGroup>
 +
    <ItemGroup>
@@ -42376,10 +42376,10 @@ index 0707cfd68..e6d9722ab 100644
 +
 +  <ItemGroup>
 +    <!-- webForCore 0.8.0 packages (GitHub release): "webForCore" is the "Always" set. -->
-+    <PackageReference Include="webForCore" Version="0.10.0" />
-+    <PackageReference Include="webForCore.Web.Mvc" Version="0.10.0" />
-+    <PackageReference Include="webForCore.Web.WebPages.Deployment" Version="0.10.0" />
-+    <PackageReference Include="webForCore.Microsoft.Owin.Host.SystemWeb" Version="0.10.0" />
++    <PackageReference Include="webForCore" Version="0.10.2" />
++    <PackageReference Include="webForCore.Web.Mvc" Version="0.10.2" />
++    <PackageReference Include="webForCore.Web.WebPages.Deployment" Version="0.10.2" />
++    <PackageReference Include="webForCore.Microsoft.Owin.Host.SystemWeb" Version="0.10.2" />
 +  </ItemGroup>
 +
 +  <ItemGroup>
@@ -44176,12 +44176,12 @@ index e15e2689f..8edae842b 100644
 -    <None Include="app.config" />
 -    <None Include="packages.config" />
 +    <!-- webForCore 0.8.0 packages (GitHub release): "webForCore" is the "Always" set. -->
-+    <PackageReference Include="webForCore" Version="0.10.0" />
-+    <PackageReference Include="webForCore.Web.Mvc" Version="0.10.0" />
++    <PackageReference Include="webForCore" Version="0.10.2" />
++    <PackageReference Include="webForCore.Web.Mvc" Version="0.10.2" />
 +    <!-- Katana (Microsoft.Owin, Owin): convert.py only maps Microsoft.Owin.Host.SystemWeb and the security packages. -->
-+    <PackageReference Include="webForCore.Microsoft.Owin" Version="0.10.0" />
-+    <PackageReference Include="webForCore.Web.Http.WebHost" Version="0.10.0" />
-+    <PackageReference Include="webForCore.Web.WebPages.Deployment" Version="0.10.0" />
++    <PackageReference Include="webForCore.Microsoft.Owin" Version="0.10.2" />
++    <PackageReference Include="webForCore.Web.Http.WebHost" Version="0.10.2" />
++    <PackageReference Include="webForCore.Web.WebPages.Deployment" Version="0.10.2" />
    </ItemGroup>
 +
    <ItemGroup>

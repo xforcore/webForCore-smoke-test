@@ -86,27 +86,27 @@
       ]
     },
     "build": {
-      "at": "2026-11-06T07:59:11+00:00",
+      "at": "2026-11-29T16:42:18+00:00",
       "error_count": 0,
       "errors": [],
       "log": "apps/orchard-1.10/logs/build.log",
-      "seconds": 193,
+      "seconds": 125,
       "status": "pass",
       "summary": null,
-      "webforcore": "packages 0.10.0"
+      "webforcore": "packages 0.10.2"
     },
     "fetch": {
-      "at": "2026-11-06T07:55:58+00:00",
+      "at": "2026-11-29T16:40:13+00:00",
       "commit": "78ee4efb4f37b3ce75abd65692f64a7ea17e72e6",
       "overlay": true,
       "status": "pass"
     },
     "setup": {
-      "at": "2026-11-06T08:02:28+00:00",
+      "at": "2026-11-29T16:45:32+00:00",
       "created": [
         "orchard110"
       ],
-      "date": "2026-11-06",
+      "date": "2026-11-29",
       "status": "fail",
       "steps": [
         {
@@ -132,11 +132,11 @@
       "summary": "1/3 steps, 1 allowed to fail"
     },
     "smoke": {
-      "at": "2026-11-06T08:04:31+00:00",
+      "at": "2026-11-29T16:47:35+00:00",
       "checks": [
         {
           "expected_text": "Welcome to Orchard!",
-          "ms": 6,
+          "ms": 5,
           "ok": false,
           "path": "/",
           "status": 503,
@@ -159,7 +159,7 @@
           "title": "This tenant is currently initializing. Please try again later."
         },
         {
-          "ms": 2,
+          "ms": 1,
           "ok": false,
           "path": "/Admin",
           "status": 503,
@@ -174,13 +174,13 @@
           "title": "This tenant is currently initializing. Please try again later."
         },
         {
-          "ms": 4,
+          "ms": 3,
           "ok": true,
           "path": "/Modules/Orchard.Users/bin/Orchard.Users.dll",
           "status": 404
         },
         {
-          "ms": 3,
+          "ms": 2,
           "ok": false,
           "path": "/Modules/Orchard.Users/Module.txt",
           "status": 503,
@@ -193,7 +193,7 @@
           "status": 404
         },
         {
-          "ms": 2,
+          "ms": 3,
           "ok": true,
           "path": "/web.config",
           "status": 404

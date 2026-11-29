@@ -2,27 +2,27 @@
   "id": "dnn-platform-9",
   "stages": {
     "build": {
-      "at": "2026-11-06T07:59:45+00:00",
+      "at": "2026-11-29T16:41:08+00:00",
       "error_count": 0,
       "errors": [],
       "log": "apps\\dnn-platform-9\\logs.windows\\build.log",
-      "seconds": 116,
+      "seconds": 108,
       "status": "pass",
       "summary": null,
-      "webforcore": "packages 0.10.0"
+      "webforcore": "packages 0.10.2"
     },
     "fetch": {
-      "at": "2026-11-06T07:57:48+00:00",
+      "at": "2026-11-29T16:39:19+00:00",
       "commit": "53cdf4750477293b4e6316b4d91e1d5e43610127",
       "overlay": true,
       "status": "pass"
     },
     "setup": {
-      "at": "2026-11-06T08:00:59+00:00",
+      "at": "2026-11-29T16:42:14+00:00",
       "created": [
         "dnn9"
       ],
-      "date": "2026-11-06",
+      "date": "2026-11-29",
       "status": "pass",
       "steps": [
         {
@@ -34,11 +34,11 @@
       "summary": "1/1 steps"
     },
     "smoke": {
-      "at": "2026-11-06T08:01:31+00:00",
+      "at": "2026-11-29T16:42:39+00:00",
       "checks": [
         {
           "expected_text": "Xcillion",
-          "ms": 6724,
+          "ms": 5103,
           "ok": false,
           "path": "/",
           "stack": [
@@ -49,7 +49,7 @@
         },
         {
           "expected_text": "dnn_ctr_Login",
-          "ms": 6751,
+          "ms": 4909,
           "ok": false,
           "path": "/Login.aspx",
           "status": 404,
@@ -57,20 +57,20 @@
         },
         {
           "expected_text": "Canada",
-          "ms": 6266,
+          "ms": 5327,
           "ok": false,
           "path": "/API/InternalServices/CountryRegion/Countries",
           "status": 404,
           "title": "{0}"
         },
         {
-          "ms": 3714,
+          "ms": 2789,
           "ok": true,
           "path": "/js/dnn.js",
           "status": 200
         },
         {
-          "ms": 694,
+          "ms": 62,
           "ok": true,
           "path": "/web.config",
           "status": 404
@@ -82,7 +82,7 @@
           "status": 404
         },
         {
-          "ms": 2,
+          "ms": 3,
           "ok": true,
           "path": "/Global.asax.cs",
           "status": 404

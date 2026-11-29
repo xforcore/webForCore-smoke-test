@@ -515,9 +515,9 @@ index 4d34a93..e9bfc22 100644
 -      <DependentUpon>Web.config</DependentUpon>
 -    </None>
 +    <!-- webForCore 0.4.0 packages (GitHub release): "webForCore" is the "Always" set; then bundling with its Web Forms controls. -->
-+    <PackageReference Include="webForCore" Version="0.10.0" />
-+    <PackageReference Include="webForCore.Web.Optimization" Version="0.10.0" />
-+    <PackageReference Include="webForCore.Web.Optimization.WebForms" Version="0.10.0" />
++    <PackageReference Include="webForCore" Version="0.10.2" />
++    <PackageReference Include="webForCore.Web.Optimization" Version="0.10.2" />
++    <PackageReference Include="webForCore.Web.Optimization.WebForms" Version="0.10.2" />
    </ItemGroup>
 +
    <ItemGroup>

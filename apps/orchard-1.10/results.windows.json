@@ -2,27 +2,27 @@
   "id": "orchard-1.10",
   "stages": {
     "build": {
-      "at": "2026-11-06T08:07:03+00:00",
+      "at": "2026-11-29T16:45:01+00:00",
       "error_count": 0,
       "errors": [],
       "log": "apps\\orchard-1.10\\logs.windows\\build.log",
-      "seconds": 261,
+      "seconds": 228,
       "status": "pass",
       "summary": null,
-      "webforcore": "packages 0.10.0"
+      "webforcore": "packages 0.10.2"
     },
     "fetch": {
-      "at": "2026-11-06T08:02:41+00:00",
+      "at": "2026-11-29T16:41:13+00:00",
       "commit": "78ee4efb4f37b3ce75abd65692f64a7ea17e72e6",
       "overlay": true,
       "status": "pass"
     },
     "setup": {
-      "at": "2026-11-06T08:10:20+00:00",
+      "at": "2026-11-29T16:48:19+00:00",
       "created": [
         "orchard110"
       ],
-      "date": "2026-11-06",
+      "date": "2026-11-29",
       "status": "fail",
       "steps": [
         {
@@ -48,11 +48,11 @@
       "summary": "1/3 steps, 1 allowed to fail"
     },
     "smoke": {
-      "at": "2026-11-06T08:12:23+00:00",
+      "at": "2026-11-29T16:50:22+00:00",
       "checks": [
         {
           "expected_text": "Welcome to Orchard!",
-          "ms": 8,
+          "ms": 7,
           "ok": false,
           "path": "/",
           "status": 503,
@@ -60,7 +60,7 @@
         },
         {
           "expected_text": "Welcome To Orchard!",
-          "ms": 4,
+          "ms": 3,
           "ok": false,
           "path": "/welcome-to-orchard",
           "status": 503,
@@ -68,7 +68,7 @@
         },
         {
           "expected_text": "name=\"userNameOrEmail\"",
-          "ms": 3,
+          "ms": 2,
           "ok": false,
           "path": "/Users/Account/LogOn",
           "status": 503,
@@ -83,14 +83,14 @@
         },
         {
           "expected_text": "html, body, div, span",
-          "ms": 6,
+          "ms": 5,
           "ok": false,
           "path": "/Themes/SafeMode/Styles/site.css",
           "status": 503,
           "title": "This tenant is currently initializing. Please try again later."
         },
         {
-          "ms": 8,
+          "ms": 9,
           "ok": true,
           "path": "/Modules/Orchard.Users/bin/Orchard.Users.dll",
           "status": 404
@@ -103,7 +103,7 @@
           "title": "This tenant is currently initializing. Please try again later."
         },
         {
-          "ms": 2,
+          "ms": 1,
           "ok": true,
           "path": "/App_Data/Sites/Default/Settings.txt",
           "status": 404
@@ -115,7 +115,7 @@
           "status": 404
         },
         {
-          "ms": 2,
+          "ms": 1,
           "ok": true,
           "path": "/App_Data/",
           "status": 404

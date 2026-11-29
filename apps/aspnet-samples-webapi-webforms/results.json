@@ -18,25 +18,25 @@
       ]
     },
     "build": {
-      "at": "2026-11-06T07:53:34+00:00",
+      "at": "2026-11-29T16:30:16+00:00",
       "error_count": 0,
       "errors": [],
       "log": "apps/aspnet-samples-webapi-webforms/logs/build.log",
-      "seconds": 8,
+      "seconds": 11,
       "status": "pass",
       "summary": null,
-      "webforcore": "packages 0.10.0"
+      "webforcore": "packages 0.10.2"
     },
     "fetch": {
-      "at": "2026-11-06T07:53:26+00:00",
+      "at": "2026-11-29T16:30:05+00:00",
       "commit": "f7d4a776327df09c13b39489b122209c5d04693b",
       "overlay": true,
       "status": "pass"
     },
     "setup": {
-      "at": "2026-11-06T07:53:52+00:00",
+      "at": "2026-11-29T16:30:37+00:00",
       "created": [],
-      "date": "2026-11-06",
+      "date": "2026-11-29",
       "status": "pass",
       "steps": [
         {
@@ -48,10 +48,10 @@
       "summary": "1/1 steps"
     },
     "smoke": {
-      "at": "2026-11-06T07:53:58+00:00",
+      "at": "2026-11-29T16:30:42+00:00",
       "checks": [
         {
-          "ms": 13,
+          "ms": 15,
           "ok": true,
           "path": "/",
           "status": 200
@@ -69,14 +69,14 @@
           "status": 302
         },
         {
-          "ms": 939,
+          "ms": 902,
           "ok": true,
           "path": "/api/values",
           "status": 200
         },
         {
           "method": "POST",
-          "ms": 34,
+          "ms": 41,
           "ok": true,
           "path": "/api/values",
           "status": 204
@@ -96,26 +96,26 @@
           "status": 204
         },
         {
-          "ms": 4,
+          "ms": 5,
           "ok": true,
           "path": "/api/values/5",
           "status": 200
         },
         {
-          "ms": 63,
+          "ms": 62,
           "ok": true,
           "path": "/Account/Register.aspx",
           "status": 200
         },
         {
           "method": "POST",
-          "ms": 1238,
+          "ms": 1282,
           "ok": true,
           "path": "/Account/Register.aspx",
           "status": 200
         },
         {
-          "ms": 18,
+          "ms": 20,
           "ok": true,
           "path": "/Account/Login.aspx",
           "status": 200
@@ -129,7 +129,7 @@
         },
         {
           "method": "POST",
-          "ms": 14,
+          "ms": 15,
           "ok": true,
           "path": "/Account/Login.aspx",
           "status": 302
@@ -148,7 +148,7 @@
         },
         {
           "method": "POST",
-          "ms": 48,
+          "ms": 63,
           "ok": true,
           "path": "/Account/ChangePassword.aspx",
           "status": 302
@@ -161,7 +161,7 @@
         },
         {
           "method": "POST",
-          "ms": 18,
+          "ms": 30,
           "ok": true,
           "path": "/Account/LoginAjax.aspx",
           "status": 200
@@ -174,21 +174,21 @@
           "status": 200
         },
         {
-          "ms": 3,
+          "ms": 4,
           "ok": true,
           "path": "/Account/ChangePassword.aspx",
           "status": 200
         },
         {
           "method": "POST",
-          "ms": 12,
+          "ms": 11,
           "ok": true,
           "path": "/Account/ChangePassword.aspx",
           "status": 302
         },
         {
           "method": "POST",
-          "ms": 9,
+          "ms": 8,
           "ok": true,
           "path": "/Account/LoginAjax.aspx",
           "status": 200

@@ -76,8 +76,8 @@ index 5e6e195f..b22bb3c2 100644
 -    <Reference Include="System.Data" />
 -    <Reference Include="System.Xml" />
 +    <!-- webForCore 0.8.0 packages (GitHub release): "webForCore" is the "Always" set. -->
-+    <PackageReference Include="webForCore" Version="0.10.0" />
-+    <PackageReference Include="webForCore.Web.Mvc" Version="0.10.0" />
++    <PackageReference Include="webForCore" Version="0.10.2" />
++    <PackageReference Include="webForCore.Web.Mvc" Version="0.10.2" />
    </ItemGroup>
 +
    <ItemGroup>
@@ -330,7 +330,7 @@ index 0b81b035..f66709fc 100644
 -    <Reference Include="System.Data" />
 -    <Reference Include="System.Xml" />
 +    <!-- webForCore 0.8.0 packages (GitHub release): "webForCore" is the "Always" set. -->
-+    <PackageReference Include="webForCore" Version="0.10.0" />
++    <PackageReference Include="webForCore" Version="0.10.2" />
    </ItemGroup>
 +
    <ItemGroup>
@@ -525,7 +525,7 @@ index bd64b133..0e61672a 100644
 -    <Compile Include="NinjectWebCommonStartupTask.cs" />
 -    <Compile Include="Properties\AssemblyInfo.cs" />
 +    <!-- webForCore 0.8.0 packages (GitHub release): "webForCore" is the "Always" set. -->
-+    <PackageReference Include="webForCore" Version="0.10.0" />
++    <PackageReference Include="webForCore" Version="0.10.2" />
    </ItemGroup>
 +
    <ItemGroup>
@@ -744,8 +744,8 @@ index b402983c..06d9a75e 100644
 -    <Reference Include="System.Data" />
 -    <Reference Include="System.Xml" />
 +    <!-- webForCore 0.8.0 packages (GitHub release): "webForCore" is the "Always" set. -->
-+    <PackageReference Include="webForCore" Version="0.10.0" />
-+    <PackageReference Include="webForCore.Web.Mvc" Version="0.10.0" />
++    <PackageReference Include="webForCore" Version="0.10.2" />
++    <PackageReference Include="webForCore.Web.Mvc" Version="0.10.2" />
    </ItemGroup>
 +
    <ItemGroup>
@@ -1015,8 +1015,8 @@ index 530bfa52..cc508721 100644
 +
 +  <ItemGroup>
 +    <!-- webForCore 0.8.0 packages (GitHub release): "webForCore" is the "Always" set. -->
-+    <PackageReference Include="webForCore" Version="0.10.0" />
-+    <PackageReference Include="webForCore.Web.Mvc" Version="0.10.0" />
++    <PackageReference Include="webForCore" Version="0.10.2" />
++    <PackageReference Include="webForCore.Web.Mvc" Version="0.10.2" />
 +  </ItemGroup>
 +
    <ItemGroup>
@@ -1650,8 +1650,8 @@ index 17d25c38..1a05e3d2 100644
 +
 +  <ItemGroup>
 +    <!-- webForCore 0.8.0 packages (GitHub release): "webForCore" is the "Always" set. -->
-+    <PackageReference Include="webForCore" Version="0.10.0" />
-+    <PackageReference Include="webForCore.Web.Mvc" Version="0.10.0" />
++    <PackageReference Include="webForCore" Version="0.10.2" />
++    <PackageReference Include="webForCore.Web.Mvc" Version="0.10.2" />
 +  </ItemGroup>
 +
    <ItemGroup>
@@ -1932,7 +1932,7 @@ index 49761d23..a8a78f63 100644
 +
 +  <ItemGroup>
 +    <!-- webForCore 0.8.0 packages (GitHub release): "webForCore" is the "Always" set. -->
-+    <PackageReference Include="webForCore" Version="0.10.0" />
++    <PackageReference Include="webForCore" Version="0.10.2" />
 +  </ItemGroup>
 +
    <ItemGroup>
@@ -2236,7 +2236,7 @@ index 130c81ce..aa8adf55 100644
 +
 +  <ItemGroup>
 +    <!-- webForCore 0.8.0 packages (GitHub release): "webForCore" is the "Always" set. -->
-+    <PackageReference Include="webForCore" Version="0.10.0" />
++    <PackageReference Include="webForCore" Version="0.10.2" />
 +  </ItemGroup>
 +
    <ItemGroup>
@@ -2529,10 +2529,10 @@ index b362caf6..12204194 100644
 +
 +  <ItemGroup>
 +    <!-- webForCore 0.8.0 packages (GitHub release): "webForCore" is the "Always" set. -->
-+    <PackageReference Include="webForCore" Version="0.10.0" />
-+    <PackageReference Include="webForCore.Web.Mvc" Version="0.10.0" />
++    <PackageReference Include="webForCore" Version="0.10.2" />
++    <PackageReference Include="webForCore.Web.Mvc" Version="0.10.2" />
 +    <!-- System.Web.ApplicationServices wasn't referenced on .NET Framework: its MembershipUser is ambiguous with the app's (docs/MIGRATING.md section 3). -->
-+    <PackageReference Include="webForCore.Web.ApplicationServices" Version="0.10.0" ExcludeAssets="compile" />
++    <PackageReference Include="webForCore.Web.ApplicationServices" Version="0.10.2" ExcludeAssets="compile" />
 +  </ItemGroup>
 +
    <ItemGroup>
@@ -3852,8 +3852,8 @@ index 86fe948e..77ce87a6 100644
 -    <Compile Include="RazorListCodeSnippet.cs" />
 -    <Compile Include="RazorTemplateEngine.cs" />
 +    <!-- webForCore 0.8.0 packages (GitHub release): "webForCore" is the "Always" set. -->
-+    <PackageReference Include="webForCore" Version="0.10.0" />
-+    <PackageReference Include="webForCore.Web.Mvc" Version="0.10.0" />
++    <PackageReference Include="webForCore" Version="0.10.2" />
++    <PackageReference Include="webForCore.Web.Mvc" Version="0.10.2" />
    </ItemGroup>
 +
    <ItemGroup>
@@ -6737,8 +6737,8 @@ index 12706921..4e798e89 100644
 +
 +  <ItemGroup>
 +    <!-- webForCore 0.8.0 packages (GitHub release): "webForCore" is the "Always" set. -->
-+    <PackageReference Include="webForCore" Version="0.10.0" />
-+    <PackageReference Include="webForCore.Web.Mvc" Version="0.10.0" />
++    <PackageReference Include="webForCore" Version="0.10.2" />
++    <PackageReference Include="webForCore.Web.Mvc" Version="0.10.2" />
 +  </ItemGroup>
 +
 +  <ItemGroup>
@@ -9577,8 +9577,8 @@ index 2a4d78b1..512e9221 100644
 -    <Reference Include="System.Data" />
 -    <Reference Include="System.Xml" />
 +    <!-- webForCore 0.8.0 packages (GitHub release): "webForCore" is the "Always" set. -->
-+    <PackageReference Include="webForCore" Version="0.10.0" />
-+    <PackageReference Include="webForCore.Web.Mvc" Version="0.10.0" />
++    <PackageReference Include="webForCore" Version="0.10.2" />
++    <PackageReference Include="webForCore.Web.Mvc" Version="0.10.2" />
    </ItemGroup>
 +
    <ItemGroup>

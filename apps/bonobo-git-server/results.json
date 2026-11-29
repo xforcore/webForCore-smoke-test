@@ -26,91 +26,91 @@
       ]
     },
     "build": {
-      "at": "2026-11-06T07:49:40+00:00",
+      "at": "2026-11-29T16:30:00+00:00",
       "error_count": 0,
       "errors": [],
       "log": "apps/bonobo-git-server/logs/build.log",
-      "seconds": 19,
+      "seconds": 21,
       "status": "pass",
       "summary": null,
-      "webforcore": "packages 0.10.0, webForCore-thirdparty 0.7.0"
+      "webforcore": "packages 0.10.2, webForCore-thirdparty 0.7.0"
     },
     "fetch": {
-      "at": "2026-11-06T07:49:21+00:00",
+      "at": "2026-11-29T16:29:39+00:00",
       "commit": "6277ecfe1015b4612795bf8bb0f03ae2dd25b1ad",
       "overlay": true,
       "status": "pass"
     },
     "smoke": {
-      "at": "2026-11-06T07:49:56+00:00",
+      "at": "2026-11-29T16:30:17+00:00",
       "checks": [
         {
-          "ms": 2487,
+          "ms": 2529,
           "ok": true,
           "path": "/Home/LogOn",
           "status": 200
         },
         {
           "method": "POST",
-          "ms": 89,
+          "ms": 94,
           "ok": true,
           "path": "/Home/LogOn",
           "status": 200
         },
         {
           "method": "POST",
-          "ms": 35,
+          "ms": 52,
           "ok": true,
           "path": "/Home/LogOn",
           "status": 302
         },
         {
-          "ms": 522,
+          "ms": 437,
           "ok": true,
           "path": "/Account/Create",
           "status": 200
         },
         {
           "method": "POST",
-          "ms": 109,
+          "ms": 113,
           "ok": true,
           "path": "/Account/Create",
           "status": 302
         },
         {
-          "ms": 99,
+          "ms": 98,
           "ok": true,
           "path": "/Account/Index",
           "status": 200
         },
         {
-          "ms": 52,
+          "ms": 51,
           "ok": true,
           "path": "/Account/Edit/{user}",
           "status": 200
         },
         {
           "method": "POST",
-          "ms": 87,
+          "ms": 97,
           "ok": true,
           "path": "/Account/Edit/{user}",
           "status": 200
         },
         {
-          "ms": 32,
+          "ms": 31,
           "ok": true,
           "path": "/Account/Detail/{user}",
           "status": 200
         },
         {
-          "ms": 28,
+          "ms": 36,
           "ok": true,
           "path": "/Account/Delete/{user}",
           "status": 200
         },
         {
           "method": "POST",
-          "ms": 58,
+          "ms": 92,
           "ok": true,
           "path": "/Account/Delete/{user}",
           "status": 302
@@ -122,33 +122,33 @@
           "status": 200
         },
         {
-          "ms": 352,
+          "ms": 347,
           "ok": true,
           "path": "/Team/Create",
           "status": 200
         },
         {
           "method": "POST",
-          "ms": 37,
+          "ms": 38,
           "ok": true,
           "path": "/Team/Create",
           "status": 302
         },
         {
-          "ms": 52,
+          "ms": 49,
           "ok": true,
           "path": "/Team/Index",
           "status": 200
         },
         {
-          "ms": 37,
+          "ms": 39,
           "ok": true,
           "path": "/Team/Delete/{team}",
           "status": 200
         },
         {
           "method": "POST",
-          "ms": 35,
+          "ms": 37,
           "ok": true,
           "path": "/Team/Delete/{team}",
           "status": 302
@@ -160,70 +160,70 @@
           "status": 200
         },
         {
-          "ms": 791,
+          "ms": 844,
           "ok": true,
           "path": "/Repository/Create",
           "status": 200
         },
         {
           "method": "POST",
-          "ms": 76,
+          "ms": 58,
           "ok": true,
           "path": "/Repository/Create",
           "status": 302
         },
         {
-          "ms": 71,
+          "ms": 70,
           "ok": true,
           "path": "/Repository/Index",
           "status": 200
         },
         {
-          "ms": 86,
+          "ms": 82,
           "ok": true,
           "path": "/Repository/Detail/{repo}",
           "status": 200
         },
         {
-          "ms": 69,
+          "ms": 70,
           "ok": true,
           "path": "/smoke-repo.git/info/refs?service=git-upload-pack",
           "status": 200
         },
         {
           "method": "POST",
-          "ms": 51,
+          "ms": 52,
           "ok": true,
           "path": "/smoke-repo.git/git-upload-pack",
           "status": 200
         },
         {
-          "ms": 39,
+          "ms": 71,
           "ok": true,
           "path": "/Repository/Delete/{repo}",
           "status": 200
         },
         {
           "method": "POST",
-          "ms": 50,
+          "ms": 57,
           "ok": true,
           "path": "/Repository/Delete/{repo}",
           "status": 302
         },
         {
-          "ms": 31,
+          "ms": 27,
           "ok": true,
           "path": "/Repository/Index",
           "status": 200
         },
         {
-          "ms": 6,
+          "ms": 7,
           "ok": true,
           "path": "/web.config",
           "status": 404
         },
         {
-          "ms": 3,
+          "ms": 7,
           "ok": true,
           "path": "/App_Data/",
           "status": 404
@@ -241,7 +241,7 @@
           "status": 404
         },
         {
-          "ms": 25,
+          "ms": 24,
           "ok": true,
           "path": "/packages.config",
           "status": 200

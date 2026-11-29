@@ -2,44 +2,44 @@
   "id": "applicant-tracking",
   "stages": {
     "build": {
-      "at": "2026-11-06T07:51:53+00:00",
+      "at": "2026-11-29T16:34:35+00:00",
       "error_count": 0,
       "errors": [],
       "log": "apps\\applicant-tracking\\logs.windows\\build.log",
-      "seconds": 36,
+      "seconds": 38,
       "status": "pass",
       "summary": null,
-      "webforcore": "packages 0.10.0, webForCore-thirdparty 0.7.0"
+      "webforcore": "packages 0.10.2, webForCore-thirdparty 0.7.0"
     },
     "fetch": {
-      "at": "2026-11-06T07:51:17+00:00",
+      "at": "2026-11-29T16:33:56+00:00",
       "commit": "ff9a2eb4b4f8fcf68efbab3b2f7857bb33ac307e",
       "overlay": true,
       "status": "pass"
     },
     "smoke": {
-      "at": "2026-11-06T07:52:02+00:00",
+      "at": "2026-11-29T16:34:49+00:00",
       "checks": [
         {
-          "ms": 18,
+          "ms": 19,
           "ok": true,
           "path": "/",
           "status": 200
         },
         {
-          "ms": 444,
+          "ms": 630,
           "ok": true,
           "path": "/Applicant/Create",
           "status": 200
         },
         {
-          "ms": 259,
+          "ms": 453,
           "ok": true,
           "path": "/Account/Login",
           "status": 200
         },
         {
-          "ms": 30,
+          "ms": 39,
           "ok": true,
           "path": "/Content/bootstrap.css",
           "status": 200
@@ -52,46 +52,46 @@
         },
         {
           "method": "POST",
-          "ms": 36,
+          "ms": 49,
           "ok": true,
           "path": "/Applicant/Create",
           "status": 200
         },
         {
           "method": "POST",
-          "ms": 22,
+          "ms": 35,
           "ok": true,
           "path": "/Applicant/Create",
           "status": 500
         },
         {
-          "ms": 17,
+          "ms": 18,
           "ok": true,
           "path": "/Account/Register",
           "status": 200
         },
         {
           "method": "POST",
-          "ms": 14,
+          "ms": 15,
           "ok": true,
           "path": "/Account/Register",
           "status": 200
         },
         {
-          "ms": 9,
+          "ms": 8,
           "ok": true,
           "path": "/Account/Login",
           "status": 200
         },
         {
           "method": "POST",
-          "ms": 10,
+          "ms": 9,
           "ok": true,
           "path": "/Account/Login",
           "status": 200
         },
         {
-          "ms": 9,
+          "ms": 11,
           "ok": true,
           "path": "/web.config",
           "status": 404
@@ -103,7 +103,7 @@
           "status": 404
         },
         {
-          "ms": 4,
+          "ms": 5,
           "ok": true,
           "path": "/Global.asax.cs",
           "status": 404
@@ -115,19 +115,19 @@
           "status": 404
         },
         {
-          "ms": 4,
+          "ms": 5,
           "ok": true,
           "path": "/packages.config",
           "status": 404
         },
         {
-          "ms": 4,
+          "ms": 5,
           "ok": true,
           "path": "/bin_dotnet/ApplicantTracking.Web.dll",
           "status": 404
         },
         {
-          "ms": 4,
+          "ms": 5,
           "ok": true,
           "path": "/bin_dotnet/webforcore-host/webforcore-host.dll",
           "status": 404

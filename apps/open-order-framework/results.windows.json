@@ -2,25 +2,25 @@
   "id": "open-order-framework",
   "stages": {
     "build": {
-      "at": "2026-11-06T07:57:24+00:00",
+      "at": "2026-11-29T16:40:24+00:00",
       "error_count": 0,
       "errors": [],
       "log": "apps\\open-order-framework\\logs.windows\\build.log",
-      "seconds": 29,
+      "seconds": 33,
       "status": "pass",
       "summary": null,
-      "webforcore": "packages 0.10.0"
+      "webforcore": "packages 0.10.2"
     },
     "fetch": {
-      "at": "2026-11-06T07:56:54+00:00",
+      "at": "2026-11-29T16:39:50+00:00",
       "commit": "a6e2573643507b83db3c4b5921153737229b0200",
       "overlay": true,
       "status": "pass"
     },
     "setup": {
-      "at": "2026-11-06T08:02:38+00:00",
+      "at": "2026-11-29T16:45:38+00:00",
       "created": [],
-      "date": "2026-11-06",
+      "date": "2026-11-29",
       "status": "pass",
       "steps": [
         {
@@ -47,111 +47,111 @@
       "summary": "3/4 steps, 1 allowed to fail"
     },
     "smoke": {
-      "at": "2026-11-06T08:02:49+00:00",
+      "at": "2026-11-29T16:45:51+00:00",
       "checks": [
         {
-          "ms": 20,
+          "ms": 19,
           "ok": true,
           "path": "/",
           "status": 200
         },
         {
-          "ms": 908,
+          "ms": 1131,
           "ok": true,
           "path": "/Store",
           "status": 200
         },
         {
-          "ms": 84,
+          "ms": 93,
           "ok": true,
           "path": "/ShoppingCart",
           "status": 200
         },
         {
-          "ms": 1269,
+          "ms": 2150,
           "ok": true,
           "path": "/Account/Login",
           "status": 200
         },
         {
-          "ms": 23,
+          "ms": 25,
           "ok": true,
           "path": "/Account/Register",
           "status": 200
         },
         {
-          "ms": 27,
+          "ms": 30,
           "ok": true,
           "path": "/Content/Site.css",
           "status": 200
         },
         {
-          "ms": 16,
+          "ms": 14,
           "ok": true,
           "path": "/Account/Login",
           "status": 200
         },
         {
           "method": "POST",
-          "ms": 306,
+          "ms": 343,
           "ok": true,
           "path": "/Account/Login",
           "status": 200
         },
         {
           "method": "POST",
-          "ms": 136,
+          "ms": 91,
           "ok": true,
           "path": "/Account/Login",
           "status": 302
         },
         {
-          "ms": 543,
+          "ms": 621,
           "ok": true,
           "path": "/Manage/ChangePassword",
           "status": 200
         },
         {
           "method": "POST",
-          "ms": 232,
+          "ms": 215,
           "ok": true,
           "path": "/Manage/ChangePassword",
           "status": 302
         },
         {
-          "ms": 35,
+          "ms": 36,
           "ok": true,
           "path": "/Manage?Message=ChangePasswordSuccess",
           "status": 200
         },
         {
           "method": "POST",
-          "ms": 21,
+          "ms": 24,
           "ok": true,
           "path": "/Manage/ChangePassword",
           "status": 302
         },
         {
-          "ms": 507,
+          "ms": 460,
           "ok": true,
           "path": "/Checkout/AddressAndPayment",
           "status": 200
         },
         {
           "method": "POST",
-          "ms": 8,
+          "ms": 7,
           "ok": true,
           "path": "/Account/LogOff",
           "status": 302
         },
         {
-          "ms": 15,
+          "ms": 16,
           "ok": true,
           "path": "/Checkout/AddressAndPayment",
           "status": 302
         },
         {
-          "ms": 7,
+          "ms": 8,
           "ok": true,
           "path": "/web.config",
           "status": 404
@@ -169,7 +169,7 @@
           "status": 404
         },
         {
-          "ms": 2,
+          "ms": 3,
           "ok": true,
           "path": "/obj/",
           "status": 404
@@ -181,7 +181,7 @@
           "status": 404
         },
         {
-          "ms": 2,
+          "ms": 3,
           "ok": true,
           "path": "/bin_dotnet/OpenOrderFramework.dll",
           "status": 404
