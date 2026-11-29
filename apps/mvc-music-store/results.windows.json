@@ -2,23 +2,23 @@
   "id": "mvc-music-store",
   "stages": {
     "build": {
-      "at": "2026-11-29T16:40:10+00:00",
+      "at": "2026-11-29T19:59:59+00:00",
       "error_count": 0,
       "errors": [],
       "log": "apps\\mvc-music-store\\logs.windows\\build.log",
-      "seconds": 26,
+      "seconds": 23,
       "status": "pass",
       "summary": null,
       "webforcore": "packages 0.10.2"
     },
     "fetch": {
-      "at": "2026-11-29T16:39:44+00:00",
+      "at": "2026-11-29T19:59:36+00:00",
       "commit": "ea2552d6eda7c20e9477a512e5c615665618cf35",
       "overlay": true,
       "status": "pass"
     },
     "setup": {
-      "at": "2026-11-29T16:40:36+00:00",
+      "at": "2026-11-29T20:00:24+00:00",
       "created": [
         "MvcMusicStoreMembership"
       ],
@@ -34,64 +34,64 @@
       "summary": "1/1 steps"
     },
     "smoke": {
-      "at": "2026-11-29T16:40:44+00:00",
+      "at": "2026-11-29T20:00:32+00:00",
       "checks": [
         {
-          "ms": 28,
+          "ms": 23,
           "ok": true,
           "path": "/",
           "status": 200
         },
         {
-          "ms": 16,
+          "ms": 13,
           "ok": true,
           "path": "/Store",
           "status": 200
         },
         {
-          "ms": 141,
+          "ms": 134,
           "ok": true,
           "path": "/Store/Browse?genre=Jazz",
           "status": 200
         },
         {
-          "ms": 59,
+          "ms": 55,
           "ok": true,
           "path": "/Store/Details/1",
           "status": 200
         },
         {
-          "ms": 10,
+          "ms": 9,
           "ok": true,
           "path": "/Store/Details/1",
           "status": 200
         },
         {
-          "ms": 8,
+          "ms": 7,
           "ok": true,
           "path": "/Store/Details/1",
           "status": 200
         },
         {
-          "ms": 66,
+          "ms": 64,
           "ok": true,
           "path": "/ShoppingCart",
           "status": 200
         },
         {
-          "ms": 927,
+          "ms": 909,
           "ok": true,
           "path": "/Account/LogOn",
           "status": 200
         },
         {
-          "ms": 21,
+          "ms": 19,
           "ok": true,
           "path": "/Account/Register",
           "status": 200
         },
         {
-          "ms": 14,
+          "ms": 13,
           "ok": true,
           "path": "/StoreManager",
           "status": 302
@@ -103,45 +103,45 @@
           "status": 302
         },
         {
-          "ms": 29,
+          "ms": 27,
           "ok": true,
           "path": "/Store/GenreMenu",
           "status": 500
         },
         {
-          "ms": 25,
+          "ms": 23,
           "ok": true,
           "path": "/Content/Site.css",
           "status": 200
         },
         {
-          "ms": 7,
+          "ms": 8,
           "ok": true,
           "path": "/Scripts/jquery-1.5.1.min.js",
           "status": 200
         },
         {
-          "ms": 8,
+          "ms": 4,
           "ok": true,
           "path": "/no-such-controller",
           "status": 404
         },
         {
           "method": "POST",
-          "ms": 165,
+          "ms": 150,
           "ok": true,
           "path": "/Account/LogOn",
           "status": 200
         },
         {
           "method": "POST",
-          "ms": 39,
+          "ms": 33,
           "ok": true,
           "path": "/Account/LogOn",
           "status": 302
         },
         {
-          "ms": 164,
+          "ms": 143,
           "ok": true,
           "path": "/ShoppingCart/AddToCart/1",
           "status": 302
@@ -153,52 +153,52 @@
           "status": 302
         },
         {
-          "ms": 19,
+          "ms": 18,
           "ok": true,
           "path": "/ShoppingCart",
           "status": 200
         },
         {
           "method": "POST",
-          "ms": 41,
+          "ms": 38,
           "ok": true,
           "path": "/ShoppingCart/RemoveFromCart/{record}",
           "status": 200
         },
         {
-          "ms": 252,
+          "ms": 182,
           "ok": true,
           "path": "/Checkout/AddressAndPayment",
           "status": 200
         },
         {
           "method": "POST",
-          "ms": 16,
+          "ms": 38,
           "ok": true,
           "path": "/Checkout/AddressAndPayment",
           "status": 200
         },
         {
           "method": "POST",
-          "ms": 59,
+          "ms": 54,
           "ok": true,
           "path": "/Checkout/AddressAndPayment",
           "status": 302
         },
         {
-          "ms": 39,
+          "ms": 35,
           "ok": true,
           "path": "/Checkout/Complete/{order}",
           "status": 200
         },
         {
-          "ms": 9,
+          "ms": 7,
           "ok": true,
           "path": "/ShoppingCart",
           "status": 200
         },
         {
-          "ms": 509,
+          "ms": 499,
           "ok": true,
           "path": "/StoreManager",
           "status": 200
@@ -211,27 +211,27 @@
           "status": 302
         },
         {
-          "ms": 90,
+          "ms": 86,
           "ok": true,
           "path": "/StoreManager",
           "status": 200
         },
         {
           "method": "POST",
-          "ms": 26,
+          "ms": 25,
           "ok": true,
           "path": "/StoreManager/Edit/{album}",
           "status": 500
         },
         {
-          "ms": 15,
+          "ms": 13,
           "ok": true,
           "path": "/StoreManager/Details/{album}",
           "status": 200
         },
         {
           "method": "POST",
-          "ms": 18,
+          "ms": 15,
           "ok": true,
           "path": "/StoreManager/Delete/{album}",
           "status": 302
@@ -244,7 +244,7 @@
         },
         {
           "method": "POST",
-          "ms": 33,
+          "ms": 36,
           "ok": true,
           "path": "/Account/ChangePassword",
           "status": 302
@@ -257,7 +257,7 @@
           "status": 302
         },
         {
-          "ms": 15,
+          "ms": 19,
           "ok": true,
           "path": "/Account/LogOff",
           "status": 302
@@ -269,7 +269,7 @@
           "status": 302
         },
         {
-          "ms": 7,
+          "ms": 8,
           "ok": true,
           "path": "/web.config",
           "status": 404

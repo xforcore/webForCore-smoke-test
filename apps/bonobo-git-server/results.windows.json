@@ -2,72 +2,72 @@
   "id": "bonobo-git-server",
   "stages": {
     "build": {
-      "at": "2026-11-29T16:32:09+00:00",
+      "at": "2026-11-29T19:52:20+00:00",
       "error_count": 0,
       "errors": [],
       "log": "apps\\bonobo-git-server\\logs.windows\\build.log",
-      "seconds": 45,
+      "seconds": 41,
       "status": "pass",
       "summary": null,
-      "webforcore": "packages 0.10.2, webForCore-thirdparty 0.7.0"
+      "webforcore": "packages 0.10.2, webForCore-thirdparty 0.8.0"
     },
     "fetch": {
-      "at": "2026-11-29T16:31:24+00:00",
+      "at": "2026-11-29T19:51:39+00:00",
       "commit": "6277ecfe1015b4612795bf8bb0f03ae2dd25b1ad",
       "overlay": true,
       "status": "pass"
     },
     "smoke": {
-      "at": "2026-11-29T16:32:31+00:00",
+      "at": "2026-11-29T19:52:41+00:00",
       "checks": [
         {
-          "ms": 3002,
+          "ms": 3037,
           "ok": true,
           "path": "/Home/LogOn",
           "status": 200
         },
         {
           "method": "POST",
-          "ms": 115,
+          "ms": 116,
           "ok": true,
           "path": "/Home/LogOn",
           "status": 200
         },
         {
           "method": "POST",
-          "ms": 59,
+          "ms": 58,
           "ok": true,
           "path": "/Home/LogOn",
           "status": 302
         },
         {
-          "ms": 472,
+          "ms": 452,
           "ok": true,
           "path": "/Account/Create",
           "status": 200
         },
         {
           "method": "POST",
-          "ms": 132,
+          "ms": 131,
           "ok": true,
           "path": "/Account/Create",
           "status": 302
         },
         {
-          "ms": 137,
+          "ms": 111,
           "ok": true,
           "path": "/Account/Index",
           "status": 200
         },
         {
-          "ms": 48,
+          "ms": 51,
           "ok": true,
           "path": "/Account/Edit/{user}",
           "status": 200
         },
         {
           "method": "POST",
-          "ms": 91,
+          "ms": 99,
           "ok": true,
           "path": "/Account/Edit/{user}",
           "status": 200
@@ -79,26 +79,26 @@
           "status": 200
         },
         {
-          "ms": 22,
+          "ms": 21,
           "ok": true,
           "path": "/Account/Delete/{user}",
           "status": 200
         },
         {
           "method": "POST",
-          "ms": 82,
+          "ms": 100,
           "ok": true,
           "path": "/Account/Delete/{user}",
           "status": 302
         },
         {
-          "ms": 19,
+          "ms": 23,
           "ok": true,
           "path": "/Account/Index",
           "status": 200
         },
         {
-          "ms": 363,
+          "ms": 349,
           "ok": true,
           "path": "/Team/Create",
           "status": 200
@@ -111,39 +111,39 @@
           "status": 302
         },
         {
-          "ms": 45,
+          "ms": 44,
           "ok": true,
           "path": "/Team/Index",
           "status": 200
         },
         {
-          "ms": 30,
+          "ms": 28,
           "ok": true,
           "path": "/Team/Delete/{team}",
           "status": 200
         },
         {
           "method": "POST",
-          "ms": 29,
+          "ms": 28,
           "ok": true,
           "path": "/Team/Delete/{team}",
           "status": 302
         },
         {
-          "ms": 18,
+          "ms": 16,
           "ok": true,
           "path": "/Team/Index",
           "status": 200
         },
         {
-          "ms": 981,
+          "ms": 879,
           "ok": true,
           "path": "/Repository/Create",
           "status": 200
         },
         {
           "method": "POST",
-          "ms": 71,
+          "ms": 70,
           "ok": true,
           "path": "/Repository/Create",
           "status": 302
@@ -155,14 +155,14 @@
           "status": 200
         },
         {
-          "ms": 80,
+          "ms": 93,
           "ok": true,
           "path": "/Repository/Detail/{repo}",
           "status": 200
         },
         {
           "expected_text": "# service=git-upload-pack",
-          "ms": 80,
+          "ms": 60,
           "ok": false,
           "path": "/smoke-repo.git/info/refs?service=git-upload-pack",
           "status": 500,
@@ -178,38 +178,38 @@
           "title": "System.ComponentModel.Win32Exception (2): An error occurred trying to start process '/usr/bin/git' with working directory 'D:\\w\\bonobo-git-server\\Bonobo.Git.Server\\App_Data'. The system cannot find the file specified.\r\n   at System.Diagnostics.Process.StartWithCreateProcess(ProcessStartInfo startInf"
         },
         {
-          "ms": 31,
+          "ms": 29,
           "ok": true,
           "path": "/Repository/Delete/{repo}",
           "status": 200
         },
         {
           "method": "POST",
-          "ms": 41,
+          "ms": 38,
           "ok": true,
           "path": "/Repository/Delete/{repo}",
           "status": 302
         },
         {
-          "ms": 19,
+          "ms": 18,
           "ok": true,
           "path": "/Repository/Index",
           "status": 200
         },
         {
-          "ms": 7,
+          "ms": 6,
           "ok": true,
           "path": "/web.config",
           "status": 404
         },
         {
-          "ms": 4,
+          "ms": 3,
           "ok": true,
           "path": "/App_Data/",
           "status": 404
         },
         {
-          "ms": 3,
+          "ms": 2,
           "ok": true,
           "path": "/Global.asax.cs",
           "status": 404
@@ -221,7 +221,7 @@
           "status": 404
         },
         {
-          "ms": 22,
+          "ms": 19,
           "ok": true,
           "path": "/packages.config",
           "status": 200

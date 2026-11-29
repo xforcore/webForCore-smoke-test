@@ -26,23 +26,23 @@
       ]
     },
     "build": {
-      "at": "2026-11-29T16:42:11+00:00",
+      "at": "2026-11-29T20:08:42+00:00",
       "error_count": 0,
       "errors": [],
       "log": "apps/socialgoal/logs/build.log",
-      "seconds": 17,
+      "seconds": 22,
       "status": "pass",
       "summary": null,
       "webforcore": "packages 0.10.2"
     },
     "fetch": {
-      "at": "2026-11-29T16:41:54+00:00",
+      "at": "2026-11-29T20:08:20+00:00",
       "commit": "42cfdb48c5a450793c19c0503ea0ce786eb8e46a",
       "overlay": true,
       "status": "pass"
     },
     "setup": {
-      "at": "2026-11-29T16:42:25+00:00",
+      "at": "2026-11-29T20:08:55+00:00",
       "created": [
         "SocialGoal"
       ],
@@ -63,22 +63,22 @@
       "summary": "2/2 steps"
     },
     "smoke": {
-      "at": "2026-11-29T16:42:35+00:00",
+      "at": "2026-11-29T20:09:05+00:00",
       "checks": [
         {
-          "ms": 15,
+          "ms": 17,
           "ok": true,
           "path": "/",
           "status": 302
         },
         {
-          "ms": 877,
+          "ms": 1010,
           "ok": true,
           "path": "/Account/Login",
           "status": 200
         },
         {
-          "ms": 23,
+          "ms": 24,
           "ok": true,
           "path": "/Content/bootstrap.css",
           "status": 200
@@ -91,52 +91,52 @@
         },
         {
           "method": "POST",
-          "ms": 931,
+          "ms": 1079,
           "ok": true,
           "path": "/Account/Login",
           "status": 200
         },
         {
           "method": "POST",
-          "ms": 64,
+          "ms": 67,
           "ok": true,
           "path": "/Account/Login",
           "status": 302
         },
         {
-          "ms": 850,
+          "ms": 935,
           "ok": true,
           "path": "/",
           "status": 200
         },
         {
-          "ms": 892,
+          "ms": 991,
           "ok": true,
           "path": "/Goal/Create",
           "status": 200
         },
         {
           "method": "POST",
-          "ms": 98,
+          "ms": 105,
           "ok": true,
           "path": "/Goal/Create",
           "status": 302
         },
         {
-          "ms": 1855,
+          "ms": 1674,
           "ok": true,
           "path": "/Goal/Index/{goal}",
           "status": 200
         },
         {
-          "ms": 1050,
+          "ms": 941,
           "ok": true,
           "path": "/Goal/Edit/{goal}",
           "status": 200
         },
         {
           "method": "POST",
-          "ms": 31,
+          "ms": 42,
           "ok": true,
           "path": "/Goal/Edit",
           "status": 302
@@ -149,14 +149,14 @@
         },
         {
           "method": "POST",
-          "ms": 259,
+          "ms": 270,
           "ok": true,
           "path": "/Search/SearchAll",
           "status": 200
         },
         {
           "method": "POST",
-          "ms": 22,
+          "ms": 21,
           "ok": true,
           "path": "/Goal/Delete/{goal}",
           "status": 302
@@ -168,13 +168,13 @@
           "status": 404
         },
         {
-          "ms": 12,
+          "ms": 11,
           "ok": true,
           "path": "/Account/LogOff",
           "status": 302
         },
         {
-          "ms": 6,
+          "ms": 5,
           "ok": true,
           "path": "/web.config",
           "status": 404
@@ -186,19 +186,19 @@
           "status": 404
         },
         {
-          "ms": 2,
+          "ms": 1,
           "ok": true,
           "path": "/Global.asax.cs",
           "status": 404
         },
         {
-          "ms": 2,
+          "ms": 1,
           "ok": true,
           "path": "/obj/",
           "status": 404
         },
         {
-          "ms": 2,
+          "ms": 1,
           "ok": true,
           "path": "/packages.config",
           "status": 404
@@ -210,7 +210,7 @@
           "status": 404
         },
         {
-          "ms": 2,
+          "ms": 1,
           "ok": true,
           "path": "/bin_dotnet/webforcore-host/webforcore-host.dll",
           "status": 404

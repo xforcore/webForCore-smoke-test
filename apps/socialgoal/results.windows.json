@@ -2,23 +2,23 @@
   "id": "socialgoal",
   "stages": {
     "build": {
-      "at": "2026-11-29T16:47:04+00:00",
+      "at": "2026-11-29T20:17:08+00:00",
       "error_count": 0,
       "errors": [],
       "log": "apps\\socialgoal\\logs.windows\\build.log",
-      "seconds": 42,
+      "seconds": 87,
       "status": "pass",
       "summary": null,
       "webforcore": "packages 0.10.2"
     },
     "fetch": {
-      "at": "2026-11-29T16:46:22+00:00",
+      "at": "2026-11-29T20:15:41+00:00",
       "commit": "42cfdb48c5a450793c19c0503ea0ce786eb8e46a",
       "overlay": true,
       "status": "pass"
     },
     "setup": {
-      "at": "2026-11-29T16:47:19+00:00",
+      "at": "2026-11-29T20:17:26+00:00",
       "created": [
         "SocialGoal"
       ],
@@ -39,7 +39,7 @@
       "summary": "2/2 steps"
     },
     "smoke": {
-      "at": "2026-11-29T16:47:30+00:00",
+      "at": "2026-11-29T20:17:38+00:00",
       "checks": [
         {
           "ms": 15,
@@ -48,13 +48,13 @@
           "status": 302
         },
         {
-          "ms": 869,
+          "ms": 1046,
           "ok": true,
           "path": "/Account/Login",
           "status": 200
         },
         {
-          "ms": 22,
+          "ms": 25,
           "ok": true,
           "path": "/Content/bootstrap.css",
           "status": 200
@@ -67,52 +67,52 @@
         },
         {
           "method": "POST",
-          "ms": 889,
+          "ms": 1192,
           "ok": true,
           "path": "/Account/Login",
           "status": 200
         },
         {
           "method": "POST",
-          "ms": 60,
+          "ms": 73,
           "ok": true,
           "path": "/Account/Login",
           "status": 302
         },
         {
-          "ms": 795,
+          "ms": 996,
           "ok": true,
           "path": "/",
           "status": 200
         },
         {
-          "ms": 1587,
+          "ms": 2125,
           "ok": true,
           "path": "/Goal/Create",
           "status": 200
         },
         {
           "method": "POST",
-          "ms": 97,
+          "ms": 133,
           "ok": true,
           "path": "/Goal/Create",
           "status": 302
         },
         {
-          "ms": 1625,
+          "ms": 1949,
           "ok": true,
           "path": "/Goal/Index/{goal}",
           "status": 200
         },
         {
-          "ms": 1048,
+          "ms": 1001,
           "ok": true,
           "path": "/Goal/Edit/{goal}",
           "status": 200
         },
         {
           "method": "POST",
-          "ms": 33,
+          "ms": 38,
           "ok": true,
           "path": "/Goal/Edit",
           "status": 302
@@ -125,32 +125,32 @@
         },
         {
           "method": "POST",
-          "ms": 214,
+          "ms": 251,
           "ok": true,
           "path": "/Search/SearchAll",
           "status": 200
         },
         {
           "method": "POST",
-          "ms": 24,
+          "ms": 23,
           "ok": true,
           "path": "/Goal/Delete/{goal}",
           "status": 302
         },
         {
-          "ms": 6,
+          "ms": 7,
           "ok": true,
           "path": "/Goal/Index/{goal}",
           "status": 404
         },
         {
-          "ms": 10,
+          "ms": 14,
           "ok": true,
           "path": "/Account/LogOff",
           "status": 302
         },
         {
-          "ms": 6,
+          "ms": 5,
           "ok": true,
           "path": "/web.config",
           "status": 404
@@ -162,7 +162,7 @@
           "status": 404
         },
         {
-          "ms": 1,
+          "ms": 2,
           "ok": true,
           "path": "/Global.asax.cs",
           "status": 404
@@ -180,7 +180,7 @@
           "status": 404
         },
         {
-          "ms": 1,
+          "ms": 2,
           "ok": true,
           "path": "/bin_dotnet/SocialGoal.dll",
           "status": 404

@@ -2,7 +2,7 @@
   "id": "orchard-1.10",
   "stages": {
     "build": {
-      "at": "2026-11-29T16:45:01+00:00",
+      "at": "2026-11-29T20:14:23+00:00",
       "error_count": 0,
       "errors": [],
       "log": "apps\\orchard-1.10\\logs.windows\\build.log",
@@ -12,13 +12,13 @@
       "webforcore": "packages 0.10.2"
     },
     "fetch": {
-      "at": "2026-11-29T16:41:13+00:00",
+      "at": "2026-11-29T20:10:34+00:00",
       "commit": "78ee4efb4f37b3ce75abd65692f64a7ea17e72e6",
       "overlay": true,
       "status": "pass"
     },
     "setup": {
-      "at": "2026-11-29T16:48:19+00:00",
+      "at": "2026-11-29T20:17:41+00:00",
       "created": [
         "orchard110"
       ],
@@ -48,7 +48,7 @@
       "summary": "1/3 steps, 1 allowed to fail"
     },
     "smoke": {
-      "at": "2026-11-29T16:50:22+00:00",
+      "at": "2026-11-29T20:19:44+00:00",
       "checks": [
         {
           "expected_text": "Welcome to Orchard!",
@@ -90,20 +90,20 @@
           "title": "This tenant is currently initializing. Please try again later."
         },
         {
-          "ms": 9,
+          "ms": 5,
           "ok": true,
           "path": "/Modules/Orchard.Users/bin/Orchard.Users.dll",
           "status": 404
         },
         {
-          "ms": 3,
+          "ms": 6,
           "ok": false,
           "path": "/Modules/Orchard.Users/Module.txt",
           "status": 503,
           "title": "This tenant is currently initializing. Please try again later."
         },
         {
-          "ms": 1,
+          "ms": 2,
           "ok": true,
           "path": "/App_Data/Sites/Default/Settings.txt",
           "status": 404
@@ -115,7 +115,7 @@
           "status": 404
         },
         {
-          "ms": 1,
+          "ms": 2,
           "ok": true,
           "path": "/App_Data/",
           "status": 404

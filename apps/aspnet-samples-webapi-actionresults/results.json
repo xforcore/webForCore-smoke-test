@@ -16,38 +16,38 @@
       ]
     },
     "build": {
-      "at": "2026-11-29T16:30:06+00:00",
+      "at": "2026-11-29T19:47:39+00:00",
       "error_count": 0,
       "errors": [],
       "log": "apps/aspnet-samples-webapi-actionresults/logs/build.log",
-      "seconds": 8,
+      "seconds": 9,
       "status": "pass",
       "summary": null,
       "webforcore": "packages 0.10.2"
     },
     "fetch": {
-      "at": "2026-11-29T16:29:58+00:00",
+      "at": "2026-11-29T19:47:30+00:00",
       "commit": "f7d4a776327df09c13b39489b122209c5d04693b",
       "overlay": true,
       "status": "pass"
     },
     "smoke": {
-      "at": "2026-11-29T16:30:14+00:00",
+      "at": "2026-11-29T19:47:48+00:00",
       "checks": [
         {
-          "ms": 44,
+          "ms": 61,
           "ok": true,
           "path": "/text",
           "status": 200
         },
         {
-          "ms": 9,
+          "ms": 10,
           "ok": true,
           "path": "/file",
           "status": 200
         },
         {
-          "ms": 39,
+          "ms": 58,
           "ok": true,
           "path": "/product/2",
           "status": 200
@@ -60,14 +60,14 @@
         },
         {
           "method": "DELETE",
-          "ms": 16,
+          "ms": 22,
           "ok": true,
           "path": "/product/2",
           "status": 405
         },
         {
           "method": "POST",
-          "ms": 9,
+          "ms": 11,
           "ok": true,
           "path": "/text",
           "status": 405
