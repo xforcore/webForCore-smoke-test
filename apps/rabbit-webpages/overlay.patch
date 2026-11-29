@@ -82,10 +82,10 @@ index 0000000..1c5cafa
 +
 +  <ItemGroup>
 +    <!-- webForCore packages: the "Always" set, Web Pages and Helpers (WebSecurity, WebMail, Json). -->
-+    <PackageReference Include="webForCore" Version="0.10.0" />
-+    <PackageReference Include="webForCore.Web.WebPages.Razor" Version="0.10.0" />
-+    <PackageReference Include="webForCore.Web.WebPages.Deployment" Version="0.10.0" />
-+    <PackageReference Include="webForCore.Web.Helpers" Version="0.10.0" />
++    <PackageReference Include="webForCore" Version="0.10.2" />
++    <PackageReference Include="webForCore.Web.WebPages.Razor" Version="0.10.2" />
++    <PackageReference Include="webForCore.Web.WebPages.Deployment" Version="0.10.2" />
++    <PackageReference Include="webForCore.Web.Helpers" Version="0.10.2" />
 +  </ItemGroup>
 +
 +  <ItemGroup>
