@@ -2,27 +2,27 @@
   "id": "nopcommerce-3.90",
   "stages": {
     "build": {
-      "at": "2026-11-06T08:01:33+00:00",
+      "at": "2026-11-29T16:38:56+00:00",
       "error_count": 0,
       "errors": [],
       "log": "apps\\nopcommerce-3.90\\logs.windows\\build.log",
-      "seconds": 229,
+      "seconds": 125,
       "status": "pass",
       "summary": null,
-      "webforcore": "packages 0.10.0"
+      "webforcore": "packages 0.10.2"
     },
     "fetch": {
-      "at": "2026-11-06T07:57:44+00:00",
+      "at": "2026-11-29T16:36:51+00:00",
       "commit": "12d1f0139149a9d6e84964d325d62bae6ac748f6",
       "overlay": true,
       "status": "pass"
     },
     "setup": {
-      "at": "2026-11-06T08:02:48+00:00",
+      "at": "2026-11-29T16:39:38+00:00",
       "created": [
         "nop390"
       ],
-      "date": "2026-11-06",
+      "date": "2026-11-29",
       "status": "pass",
       "steps": [
         {
@@ -45,545 +45,241 @@
       "summary": "3/3 steps"
     },
     "smoke": {
-      "at": "2026-11-06T08:02:52+00:00",
+      "at": "2026-11-29T16:39:52+00:00",
       "checks": [
         {
-          "expected_text": "nivoSlider",
-          "ms": 46,
-          "ok": false,
+          "ms": 75,
+          "ok": true,
           "path": "/",
-          "stack": [
-            "[IOException: The process cannot access the file because it is being used by another process.]",
-            "[IOException: ~\\AppData\\Local\\Temp\\Temporary_ASP.NET_Files\\root\\baf62fbd\\Nop.Plugin.Tax.FixedOrByCountryStateZip.dll rename failed, cannot initialize plugin]",
-            "[Exception: Plugin 'Manual (Fixed or By Country/State/Zip)'. ~\\AppData\\Local\\Temp\\Temporary_ASP.NET_Files\\root\\baf62fbd\\Nop.Plugin.Tax.FixedOrByCountryStateZip.dll rename failed, cannot initialize plu",
-            "[Exception: Plugin 'Manual (Fixed or By Country/State/Zip)'. ~\\AppData\\Local\\Temp\\Temporary_ASP.NET_Files\\root\\baf62fbd\\Nop.Plugin.Tax.FixedOrByCountryStateZip.dll rename failed, cannot initialize plu",
-            "[InvalidOperationException: The pre-application start initialization method Initialize on type Nop.Core.Plugins.PluginManager threw an exception with the following error message: Plugin 'Manual (Fixed",
-            "[HttpException (0x80004005): The pre-application start initialization method Initialize on type Nop.Core.Plugins.PluginManager threw an exception with the following error message: Plugin 'Manual (Fixe"
-          ],
-          "status": 500,
-          "title": "The process cannot access the file because it is being used by another process."
+          "status": 200
         },
         {
-          "expected_text": "Your store. Computers",
-          "ms": 8,
-          "ok": false,
+          "ms": 484,
+          "ok": true,
           "path": "/computers",
-          "stack": [
-            "[IOException: The process cannot access the file because it is being used by another process.]",
-            "[IOException: ~\\AppData\\Local\\Temp\\Temporary_ASP.NET_Files\\root\\baf62fbd\\Nop.Plugin.Tax.FixedOrByCountryStateZip.dll rename failed, cannot initialize plugin]",
-            "[Exception: Plugin 'Manual (Fixed or By Country/State/Zip)'. ~\\AppData\\Local\\Temp\\Temporary_ASP.NET_Files\\root\\baf62fbd\\Nop.Plugin.Tax.FixedOrByCountryStateZip.dll rename failed, cannot initialize plu",
-            "[Exception: Plugin 'Manual (Fixed or By Country/State/Zip)'. ~\\AppData\\Local\\Temp\\Temporary_ASP.NET_Files\\root\\baf62fbd\\Nop.Plugin.Tax.FixedOrByCountryStateZip.dll rename failed, cannot initialize plu",
-            "[InvalidOperationException: The pre-application start initialization method Initialize on type Nop.Core.Plugins.PluginManager threw an exception with the following error message: Plugin 'Manual (Fixed",
-            "[HttpException (0x80004005): The pre-application start initialization method Initialize on type Nop.Core.Plugins.PluginManager threw an exception with the following error message: Plugin 'Manual (Fixe"
-          ],
-          "status": 500,
-          "title": "The process cannot access the file because it is being used by another process."
+          "status": 200
         },
         {
-          "expected_text": "Apple MacBook Pro 13-inch",
-          "ms": 5,
-          "ok": false,
+          "ms": 490,
+          "ok": true,
           "path": "/apple-macbook-pro-13-inch",
-          "stack": [
-            "[IOException: The process cannot access the file because it is being used by another process.]",
-            "[IOException: ~\\AppData\\Local\\Temp\\Temporary_ASP.NET_Files\\root\\baf62fbd\\Nop.Plugin.Tax.FixedOrByCountryStateZip.dll rename failed, cannot initialize plugin]",
-            "[Exception: Plugin 'Manual (Fixed or By Country/State/Zip)'. ~\\AppData\\Local\\Temp\\Temporary_ASP.NET_Files\\root\\baf62fbd\\Nop.Plugin.Tax.FixedOrByCountryStateZip.dll rename failed, cannot initialize plu",
-            "[Exception: Plugin 'Manual (Fixed or By Country/State/Zip)'. ~\\AppData\\Local\\Temp\\Temporary_ASP.NET_Files\\root\\baf62fbd\\Nop.Plugin.Tax.FixedOrByCountryStateZip.dll rename failed, cannot initialize plu",
-            "[InvalidOperationException: The pre-application start initialization method Initialize on type Nop.Core.Plugins.PluginManager threw an exception with the following error message: Plugin 'Manual (Fixed",
-            "[HttpException (0x80004005): The pre-application start initialization method Initialize on type Nop.Core.Plugins.PluginManager threw an exception with the following error message: Plugin 'Manual (Fixe"
-          ],
-          "status": 500,
-          "title": "The process cannot access the file because it is being used by another process."
+          "status": 200
         },
         {
-          "expected_text": "Apple MacBook Pro 13-inch",
-          "ms": 13,
-          "ok": false,
+          "ms": 133,
+          "ok": true,
           "path": "/search?q=apple",
-          "stack": [
-            "[IOException: The process cannot access the file because it is being used by another process.]",
-            "[IOException: ~\\AppData\\Local\\Temp\\Temporary_ASP.NET_Files\\root\\baf62fbd\\Nop.Plugin.Tax.FixedOrByCountryStateZip.dll rename failed, cannot initialize plugin]",
-            "[Exception: Plugin 'Manual (Fixed or By Country/State/Zip)'. ~\\AppData\\Local\\Temp\\Temporary_ASP.NET_Files\\root\\baf62fbd\\Nop.Plugin.Tax.FixedOrByCountryStateZip.dll rename failed, cannot initialize plu",
-            "[Exception: Plugin 'Manual (Fixed or By Country/State/Zip)'. ~\\AppData\\Local\\Temp\\Temporary_ASP.NET_Files\\root\\baf62fbd\\Nop.Plugin.Tax.FixedOrByCountryStateZip.dll rename failed, cannot initialize plu",
-            "[InvalidOperationException: The pre-application start initialization method Initialize on type Nop.Core.Plugins.PluginManager threw an exception with the following error message: Plugin 'Manual (Fixed",
-            "[HttpException (0x80004005): The pre-application start initialization method Initialize on type Nop.Core.Plugins.PluginManager threw an exception with the following error message: Plugin 'Manual (Fixe"
-          ],
-          "status": 500,
-          "title": "The process cannot access the file because it is being used by another process."
+          "status": 200
         },
         {
-          "expected_text": "Your store. Blog",
-          "ms": 7,
-          "ok": false,
+          "ms": 1419,
+          "ok": true,
           "path": "/blog",
-          "stack": [
-            "[IOException: The process cannot access the file because it is being used by another process.]",
-            "[IOException: ~\\AppData\\Local\\Temp\\Temporary_ASP.NET_Files\\root\\baf62fbd\\Nop.Plugin.Tax.FixedOrByCountryStateZip.dll rename failed, cannot initialize plugin]",
-            "[Exception: Plugin 'Manual (Fixed or By Country/State/Zip)'. ~\\AppData\\Local\\Temp\\Temporary_ASP.NET_Files\\root\\baf62fbd\\Nop.Plugin.Tax.FixedOrByCountryStateZip.dll rename failed, cannot initialize plu",
-            "[Exception: Plugin 'Manual (Fixed or By Country/State/Zip)'. ~\\AppData\\Local\\Temp\\Temporary_ASP.NET_Files\\root\\baf62fbd\\Nop.Plugin.Tax.FixedOrByCountryStateZip.dll rename failed, cannot initialize plu",
-            "[InvalidOperationException: The pre-application start initialization method Initialize on type Nop.Core.Plugins.PluginManager threw an exception with the following error message: Plugin 'Manual (Fixed",
-            "[HttpException (0x80004005): The pre-application start initialization method Initialize on type Nop.Core.Plugins.PluginManager threw an exception with the following error message: Plugin 'Manual (Fixe"
-          ],
-          "status": 500,
-          "title": "The process cannot access the file because it is being used by another process."
+          "status": 200
         },
         {
-          "expected_text": "Your store. Login",
-          "ms": 4,
-          "ok": false,
+          "ms": 685,
+          "ok": true,
           "path": "/login",
-          "stack": [
-            "[IOException: The process cannot access the file because it is being used by another process.]",
-            "[IOException: ~\\AppData\\Local\\Temp\\Temporary_ASP.NET_Files\\root\\baf62fbd\\Nop.Plugin.Tax.FixedOrByCountryStateZip.dll rename failed, cannot initialize plugin]",
-            "[Exception: Plugin 'Manual (Fixed or By Country/State/Zip)'. ~\\AppData\\Local\\Temp\\Temporary_ASP.NET_Files\\root\\baf62fbd\\Nop.Plugin.Tax.FixedOrByCountryStateZip.dll rename failed, cannot initialize plu",
-            "[Exception: Plugin 'Manual (Fixed or By Country/State/Zip)'. ~\\AppData\\Local\\Temp\\Temporary_ASP.NET_Files\\root\\baf62fbd\\Nop.Plugin.Tax.FixedOrByCountryStateZip.dll rename failed, cannot initialize plu",
-            "[InvalidOperationException: The pre-application start initialization method Initialize on type Nop.Core.Plugins.PluginManager threw an exception with the following error message: Plugin 'Manual (Fixed",
-            "[HttpException (0x80004005): The pre-application start initialization method Initialize on type Nop.Core.Plugins.PluginManager threw an exception with the following error message: Plugin 'Manual (Fixe"
-          ],
-          "status": 500,
-          "title": "The process cannot access the file because it is being used by another process."
+          "status": 200
         },
         {
-          "expected_text": "Your store. Register",
-          "ms": 4,
-          "ok": false,
+          "ms": 155,
+          "ok": true,
           "path": "/register",
-          "stack": [
-            "[IOException: The process cannot access the file because it is being used by another process.]",
-            "[IOException: ~\\AppData\\Local\\Temp\\Temporary_ASP.NET_Files\\root\\baf62fbd\\Nop.Plugin.Tax.FixedOrByCountryStateZip.dll rename failed, cannot initialize plugin]",
-            "[Exception: Plugin 'Manual (Fixed or By Country/State/Zip)'. ~\\AppData\\Local\\Temp\\Temporary_ASP.NET_Files\\root\\baf62fbd\\Nop.Plugin.Tax.FixedOrByCountryStateZip.dll rename failed, cannot initialize plu",
-            "[Exception: Plugin 'Manual (Fixed or By Country/State/Zip)'. ~\\AppData\\Local\\Temp\\Temporary_ASP.NET_Files\\root\\baf62fbd\\Nop.Plugin.Tax.FixedOrByCountryStateZip.dll rename failed, cannot initialize plu",
-            "[InvalidOperationException: The pre-application start initialization method Initialize on type Nop.Core.Plugins.PluginManager threw an exception with the following error message: Plugin 'Manual (Fixed",
-            "[HttpException (0x80004005): The pre-application start initialization method Initialize on type Nop.Core.Plugins.PluginManager threw an exception with the following error message: Plugin 'Manual (Fixe"
-          ],
-          "status": 500,
-          "title": "The process cannot access the file because it is being used by another process."
+          "status": 200
         },
         {
-          "expected_text": "Your store. Contact Us",
-          "ms": 4,
-          "ok": false,
+          "ms": 91,
+          "ok": true,
           "path": "/contactus",
-          "stack": [
-            "[IOException: The process cannot access the file because it is being used by another process.]",
-            "[IOException: ~\\AppData\\Local\\Temp\\Temporary_ASP.NET_Files\\root\\baf62fbd\\Nop.Plugin.Tax.FixedOrByCountryStateZip.dll rename failed, cannot initialize plugin]",
-            "[Exception: Plugin 'Manual (Fixed or By Country/State/Zip)'. ~\\AppData\\Local\\Temp\\Temporary_ASP.NET_Files\\root\\baf62fbd\\Nop.Plugin.Tax.FixedOrByCountryStateZip.dll rename failed, cannot initialize plu",
-            "[Exception: Plugin 'Manual (Fixed or By Country/State/Zip)'. ~\\AppData\\Local\\Temp\\Temporary_ASP.NET_Files\\root\\baf62fbd\\Nop.Plugin.Tax.FixedOrByCountryStateZip.dll rename failed, cannot initialize plu",
-            "[InvalidOperationException: The pre-application start initialization method Initialize on type Nop.Core.Plugins.PluginManager threw an exception with the following error message: Plugin 'Manual (Fixed",
-            "[HttpException (0x80004005): The pre-application start initialization method Initialize on type Nop.Core.Plugins.PluginManager threw an exception with the following error message: Plugin 'Manual (Fixe"
-          ],
-          "status": 500,
-          "title": "The process cannot access the file because it is being used by another process."
+          "status": 200
         },
         {
-          "expected_text": "<rss",
-          "ms": 5,
-          "ok": false,
+          "ms": 48,
+          "ok": true,
           "path": "/news/rss/1",
-          "stack": [
-            "[IOException: The process cannot access the file because it is being used by another process.]",
-            "[IOException: ~\\AppData\\Local\\Temp\\Temporary_ASP.NET_Files\\root\\baf62fbd\\Nop.Plugin.Tax.FixedOrByCountryStateZip.dll rename failed, cannot initialize plugin]",
-            "[Exception: Plugin 'Manual (Fixed or By Country/State/Zip)'. ~\\AppData\\Local\\Temp\\Temporary_ASP.NET_Files\\root\\baf62fbd\\Nop.Plugin.Tax.FixedOrByCountryStateZip.dll rename failed, cannot initialize plu",
-            "[Exception: Plugin 'Manual (Fixed or By Country/State/Zip)'. ~\\AppData\\Local\\Temp\\Temporary_ASP.NET_Files\\root\\baf62fbd\\Nop.Plugin.Tax.FixedOrByCountryStateZip.dll rename failed, cannot initialize plu",
-            "[InvalidOperationException: The pre-application start initialization method Initialize on type Nop.Core.Plugins.PluginManager threw an exception with the following error message: Plugin 'Manual (Fixed",
-            "[HttpException (0x80004005): The pre-application start initialization method Initialize on type Nop.Core.Plugins.PluginManager threw an exception with the following error message: Plugin 'Manual (Fixe"
-          ],
-          "status": 500,
-          "title": "The process cannot access the file because it is being used by another process."
+          "status": 200
         },
         {
-          "expected_text": "<urlset",
-          "ms": 4,
-          "ok": false,
+          "ms": 53,
+          "ok": true,
           "path": "/sitemap.xml",
-          "stack": [
-            "[IOException: The process cannot access the file because it is being used by another process.]",
-            "[IOException: ~\\AppData\\Local\\Temp\\Temporary_ASP.NET_Files\\root\\baf62fbd\\Nop.Plugin.Tax.FixedOrByCountryStateZip.dll rename failed, cannot initialize plugin]",
-            "[Exception: Plugin 'Manual (Fixed or By Country/State/Zip)'. ~\\AppData\\Local\\Temp\\Temporary_ASP.NET_Files\\root\\baf62fbd\\Nop.Plugin.Tax.FixedOrByCountryStateZip.dll rename failed, cannot initialize plu",
-            "[Exception: Plugin 'Manual (Fixed or By Country/State/Zip)'. ~\\AppData\\Local\\Temp\\Temporary_ASP.NET_Files\\root\\baf62fbd\\Nop.Plugin.Tax.FixedOrByCountryStateZip.dll rename failed, cannot initialize plu",
-            "[InvalidOperationException: The pre-application start initialization method Initialize on type Nop.Core.Plugins.PluginManager threw an exception with the following error message: Plugin 'Manual (Fixed",
-            "[HttpException (0x80004005): The pre-application start initialization method Initialize on type Nop.Core.Plugins.PluginManager threw an exception with the following error message: Plugin 'Manual (Fixe"
-          ],
-          "status": 500,
-          "title": "The process cannot access the file because it is being used by another process."
+          "status": 200
         },
         {
-          "expected_text": "Page not found",
-          "ms": 5,
-          "ok": false,
+          "ms": 72,
+          "ok": true,
           "path": "/no-such-page",
-          "stack": [
-            "[IOException: The process cannot access the file because it is being used by another process.]",
-            "[IOException: ~\\AppData\\Local\\Temp\\Temporary_ASP.NET_Files\\root\\baf62fbd\\Nop.Plugin.Tax.FixedOrByCountryStateZip.dll rename failed, cannot initialize plugin]",
-            "[Exception: Plugin 'Manual (Fixed or By Country/State/Zip)'. ~\\AppData\\Local\\Temp\\Temporary_ASP.NET_Files\\root\\baf62fbd\\Nop.Plugin.Tax.FixedOrByCountryStateZip.dll rename failed, cannot initialize plu",
-            "[Exception: Plugin 'Manual (Fixed or By Country/State/Zip)'. ~\\AppData\\Local\\Temp\\Temporary_ASP.NET_Files\\root\\baf62fbd\\Nop.Plugin.Tax.FixedOrByCountryStateZip.dll rename failed, cannot initialize plu",
-            "[InvalidOperationException: The pre-application start initialization method Initialize on type Nop.Core.Plugins.PluginManager threw an exception with the following error message: Plugin 'Manual (Fixed",
-            "[HttpException (0x80004005): The pre-application start initialization method Initialize on type Nop.Core.Plugins.PluginManager threw an exception with the following error message: Plugin 'Manual (Fixe"
-          ],
-          "status": 500,
-          "title": "The process cannot access the file because it is being used by another process."
+          "status": 404
         },
         {
-          "ms": 4,
-          "ok": false,
+          "ms": 29,
+          "ok": true,
           "path": "/admin",
-          "stack": [
-            "[IOException: The process cannot access the file because it is being used by another process.]",
-            "[IOException: ~\\AppData\\Local\\Temp\\Temporary_ASP.NET_Files\\root\\baf62fbd\\Nop.Plugin.Tax.FixedOrByCountryStateZip.dll rename failed, cannot initialize plugin]",
-            "[Exception: Plugin 'Manual (Fixed or By Country/State/Zip)'. ~\\AppData\\Local\\Temp\\Temporary_ASP.NET_Files\\root\\baf62fbd\\Nop.Plugin.Tax.FixedOrByCountryStateZip.dll rename failed, cannot initialize plu",
-            "[Exception: Plugin 'Manual (Fixed or By Country/State/Zip)'. ~\\AppData\\Local\\Temp\\Temporary_ASP.NET_Files\\root\\baf62fbd\\Nop.Plugin.Tax.FixedOrByCountryStateZip.dll rename failed, cannot initialize plu",
-            "[InvalidOperationException: The pre-application start initialization method Initialize on type Nop.Core.Plugins.PluginManager threw an exception with the following error message: Plugin 'Manual (Fixed",
-            "[HttpException (0x80004005): The pre-application start initialization method Initialize on type Nop.Core.Plugins.PluginManager threw an exception with the following error message: Plugin 'Manual (Fixe"
-          ],
-          "status": 500,
-          "title": "The process cannot access the file because it is being used by another process."
+          "status": 302
         },
         {
-          "expected_text": ".header",
-          "ms": 76,
-          "ok": false,
+          "ms": 17,
+          "ok": true,
           "path": "/Themes/DefaultClean/Content/css/styles.css",
-          "stack": [
-            "[IOException: The process cannot access the file because it is being used by another process.]",
-            "[IOException: ~\\AppData\\Local\\Temp\\Temporary_ASP.NET_Files\\root\\baf62fbd\\Nop.Plugin.Tax.FixedOrByCountryStateZip.dll rename failed, cannot initialize plugin]",
-            "[Exception: Plugin 'Manual (Fixed or By Country/State/Zip)'. ~\\AppData\\Local\\Temp\\Temporary_ASP.NET_Files\\root\\baf62fbd\\Nop.Plugin.Tax.FixedOrByCountryStateZip.dll rename failed, cannot initialize plu",
-            "[Exception: Plugin 'Manual (Fixed or By Country/State/Zip)'. ~\\AppData\\Local\\Temp\\Temporary_ASP.NET_Files\\root\\baf62fbd\\Nop.Plugin.Tax.FixedOrByCountryStateZip.dll rename failed, cannot initialize plu",
-            "[InvalidOperationException: The pre-application start initialization method Initialize on type Nop.Core.Plugins.PluginManager threw an exception with the following error message: Plugin 'Manual (Fixed",
-            "[HttpException (0x80004005): The pre-application start initialization method Initialize on type Nop.Core.Plugins.PluginManager threw an exception with the following error message: Plugin 'Manual (Fixe"
-          ],
-          "status": 500,
-          "title": "The process cannot access the file because it is being used by another process."
+          "status": 200
         },
         {
-          "expected_text": "nivoSlider",
-          "ms": 7,
-          "ok": false,
+          "ms": 5,
+          "ok": true,
           "path": "/Plugins/Widgets.NivoSlider/Content/nivoslider/nivo-slider.css",
-          "stack": [
-            "[IOException: The process cannot access the file because it is being used by another process.]",
-            "[IOException: ~\\AppData\\Local\\Temp\\Temporary_ASP.NET_Files\\root\\baf62fbd\\Nop.Plugin.Tax.FixedOrByCountryStateZip.dll rename failed, cannot initialize plugin]",
-            "[Exception: Plugin 'Manual (Fixed or By Country/State/Zip)'. ~\\AppData\\Local\\Temp\\Temporary_ASP.NET_Files\\root\\baf62fbd\\Nop.Plugin.Tax.FixedOrByCountryStateZip.dll rename failed, cannot initialize plu",
-            "[Exception: Plugin 'Manual (Fixed or By Country/State/Zip)'. ~\\AppData\\Local\\Temp\\Temporary_ASP.NET_Files\\root\\baf62fbd\\Nop.Plugin.Tax.FixedOrByCountryStateZip.dll rename failed, cannot initialize plu",
-            "[InvalidOperationException: The pre-application start initialization method Initialize on type Nop.Core.Plugins.PluginManager threw an exception with the following error message: Plugin 'Manual (Fixed",
-            "[HttpException (0x80004005): The pre-application start initialization method Initialize on type Nop.Core.Plugins.PluginManager threw an exception with the following error message: Plugin 'Manual (Fixe"
-          ],
-          "status": 500,
-          "title": "The process cannot access the file because it is being used by another process."
+          "status": 200
         },
         {
-          "ms": 9,
-          "ok": false,
+          "ms": 5,
+          "ok": true,
           "path": "/content/images/thumbs/0000020_build-your-own-computer_415.jpeg",
-          "stack": [
-            "[IOException: The process cannot access the file because it is being used by another process.]",
-            "[IOException: ~\\AppData\\Local\\Temp\\Temporary_ASP.NET_Files\\root\\baf62fbd\\Nop.Plugin.Tax.FixedOrByCountryStateZip.dll rename failed, cannot initialize plugin]",
-            "[Exception: Plugin 'Manual (Fixed or By Country/State/Zip)'. ~\\AppData\\Local\\Temp\\Temporary_ASP.NET_Files\\root\\baf62fbd\\Nop.Plugin.Tax.FixedOrByCountryStateZip.dll rename failed, cannot initialize plu",
-            "[Exception: Plugin 'Manual (Fixed or By Country/State/Zip)'. ~\\AppData\\Local\\Temp\\Temporary_ASP.NET_Files\\root\\baf62fbd\\Nop.Plugin.Tax.FixedOrByCountryStateZip.dll rename failed, cannot initialize plu",
-            "[InvalidOperationException: The pre-application start initialization method Initialize on type Nop.Core.Plugins.PluginManager threw an exception with the following error message: Plugin 'Manual (Fixed",
-            "[HttpException (0x80004005): The pre-application start initialization method Initialize on type Nop.Core.Plugins.PluginManager threw an exception with the following error message: Plugin 'Manual (Fixe"
-          ],
-          "status": 500,
-          "title": "The process cannot access the file because it is being used by another process."
+          "status": 200
         },
         {
-          "ms": 5,
-          "ok": false,
+          "ms": 46,
+          "ok": true,
           "path": "/Plugins/Widgets.NivoSlider/Nop.Plugin.Widgets.NivoSlider.dll",
-          "stack": [
-            "[IOException: The process cannot access the file because it is being used by another process.]",
-            "[IOException: ~\\AppData\\Local\\Temp\\Temporary_ASP.NET_Files\\root\\baf62fbd\\Nop.Plugin.Tax.FixedOrByCountryStateZip.dll rename failed, cannot initialize plugin]",
-            "[Exception: Plugin 'Manual (Fixed or By Country/State/Zip)'. ~\\AppData\\Local\\Temp\\Temporary_ASP.NET_Files\\root\\baf62fbd\\Nop.Plugin.Tax.FixedOrByCountryStateZip.dll rename failed, cannot initialize plu",
-            "[Exception: Plugin 'Manual (Fixed or By Country/State/Zip)'. ~\\AppData\\Local\\Temp\\Temporary_ASP.NET_Files\\root\\baf62fbd\\Nop.Plugin.Tax.FixedOrByCountryStateZip.dll rename failed, cannot initialize plu",
-            "[InvalidOperationException: The pre-application start initialization method Initialize on type Nop.Core.Plugins.PluginManager threw an exception with the following error message: Plugin 'Manual (Fixed",
-            "[HttpException (0x80004005): The pre-application start initialization method Initialize on type Nop.Core.Plugins.PluginManager threw an exception with the following error message: Plugin 'Manual (Fixe"
-          ],
-          "status": 500,
-          "title": "The process cannot access the file because it is being used by another process."
+          "status": 403
         },
         {
-          "expected_text": "\"success\":true",
           "method": "POST",
-          "ms": 19,
-          "ok": false,
+          "ms": 117,
+          "ok": true,
           "path": "/addproducttocart/details/4/1",
-          "stack": [
-            "[IOException: The process cannot access the file because it is being used by another process.]",
-            "[IOException: ~\\AppData\\Local\\Temp\\Temporary_ASP.NET_Files\\root\\baf62fbd\\Nop.Plugin.Tax.FixedOrByCountryStateZip.dll rename failed, cannot initialize plugin]",
-            "[Exception: Plugin 'Manual (Fixed or By Country/State/Zip)'. ~\\AppData\\Local\\Temp\\Temporary_ASP.NET_Files\\root\\baf62fbd\\Nop.Plugin.Tax.FixedOrByCountryStateZip.dll rename failed, cannot initialize plu",
-            "[Exception: Plugin 'Manual (Fixed or By Country/State/Zip)'. ~\\AppData\\Local\\Temp\\Temporary_ASP.NET_Files\\root\\baf62fbd\\Nop.Plugin.Tax.FixedOrByCountryStateZip.dll rename failed, cannot initialize plu",
-            "[InvalidOperationException: The pre-application start initialization method Initialize on type Nop.Core.Plugins.PluginManager threw an exception with the following error message: Plugin 'Manual (Fixed",
-            "[HttpException (0x80004005): The pre-application start initialization method Initialize on type Nop.Core.Plugins.PluginManager threw an exception with the following error message: Plugin 'Manual (Fixe"
-          ],
-          "status": 500,
-          "title": "The process cannot access the file because it is being used by another process."
+          "status": 200
         },
         {
-          "expected_text": "Apple MacBook Pro 13-inch",
-          "ms": 71,
-          "not_captured": [
-            "item"
-          ],
-          "ok": false,
+          "ms": 194,
+          "ok": true,
           "path": "/cart",
-          "stack": [
-            "[IOException: The process cannot access the file because it is being used by another process.]",
-            "[IOException: ~\\AppData\\Local\\Temp\\Temporary_ASP.NET_Files\\root\\baf62fbd\\Nop.Plugin.Tax.FixedOrByCountryStateZip.dll rename failed, cannot initialize plugin]",
-            "[Exception: Plugin 'Manual (Fixed or By Country/State/Zip)'. ~\\AppData\\Local\\Temp\\Temporary_ASP.NET_Files\\root\\baf62fbd\\Nop.Plugin.Tax.FixedOrByCountryStateZip.dll rename failed, cannot initialize plu",
-            "[Exception: Plugin 'Manual (Fixed or By Country/State/Zip)'. ~\\AppData\\Local\\Temp\\Temporary_ASP.NET_Files\\root\\baf62fbd\\Nop.Plugin.Tax.FixedOrByCountryStateZip.dll rename failed, cannot initialize plu",
-            "[InvalidOperationException: The pre-application start initialization method Initialize on type Nop.Core.Plugins.PluginManager threw an exception with the following error message: Plugin 'Manual (Fixed",
-            "[HttpException (0x80004005): The pre-application start initialization method Initialize on type Nop.Core.Plugins.PluginManager threw an exception with the following error message: Plugin 'Manual (Fixe"
-          ],
-          "status": 500,
-          "title": "The process cannot access the file because it is being used by another process."
-        },
-        {
-          "expected_text": "Your Shopping Cart is empty!",
-          "method": "POST",
-          "ms": 6,
-          "ok": false,
-          "path": "/cart",
-          "stack": [
-            "[IOException: The process cannot access the file because it is being used by another process.]",
-            "[IOException: ~\\AppData\\Local\\Temp\\Temporary_ASP.NET_Files\\root\\baf62fbd\\Nop.Plugin.Tax.FixedOrByCountryStateZip.dll rename failed, cannot initialize plugin]",
-            "[Exception: Plugin 'Manual (Fixed or By Country/State/Zip)'. ~\\AppData\\Local\\Temp\\Temporary_ASP.NET_Files\\root\\baf62fbd\\Nop.Plugin.Tax.FixedOrByCountryStateZip.dll rename failed, cannot initialize plu",
-            "[Exception: Plugin 'Manual (Fixed or By Country/State/Zip)'. ~\\AppData\\Local\\Temp\\Temporary_ASP.NET_Files\\root\\baf62fbd\\Nop.Plugin.Tax.FixedOrByCountryStateZip.dll rename failed, cannot initialize plu",
-            "[InvalidOperationException: The pre-application start initialization method Initialize on type Nop.Core.Plugins.PluginManager threw an exception with the following error message: Plugin 'Manual (Fixed",
-            "[HttpException (0x80004005): The pre-application start initialization method Initialize on type Nop.Core.Plugins.PluginManager threw an exception with the following error message: Plugin 'Manual (Fixe"
-          ],
-          "status": 500,
-          "title": "The process cannot access the file because it is being used by another process."
+          "status": 200
         },
         {
           "method": "POST",
-          "ms": 8,
-          "ok": false,
+          "ms": 55,
+          "ok": true,
+          "path": "/cart",
+          "status": 200
+        },
+        {
+          "method": "POST",
+          "ms": 96,
+          "ok": true,
           "path": "/login",
-          "stack": [
-            "[IOException: The process cannot access the file because it is being used by another process.]",
-            "[IOException: ~\\AppData\\Local\\Temp\\Temporary_ASP.NET_Files\\root\\baf62fbd\\Nop.Plugin.Tax.FixedOrByCountryStateZip.dll rename failed, cannot initialize plugin]",
-            "[Exception: Plugin 'Manual (Fixed or By Country/State/Zip)'. ~\\AppData\\Local\\Temp\\Temporary_ASP.NET_Files\\root\\baf62fbd\\Nop.Plugin.Tax.FixedOrByCountryStateZip.dll rename failed, cannot initialize plu",
-            "[Exception: Plugin 'Manual (Fixed or By Country/State/Zip)'. ~\\AppData\\Local\\Temp\\Temporary_ASP.NET_Files\\root\\baf62fbd\\Nop.Plugin.Tax.FixedOrByCountryStateZip.dll rename failed, cannot initialize plu",
-            "[InvalidOperationException: The pre-application start initialization method Initialize on type Nop.Core.Plugins.PluginManager threw an exception with the following error message: Plugin 'Manual (Fixed",
-            "[HttpException (0x80004005): The pre-application start initialization method Initialize on type Nop.Core.Plugins.PluginManager threw an exception with the following error message: Plugin 'Manual (Fixe"
-          ],
-          "status": 500,
-          "title": "The process cannot access the file because it is being used by another process."
+          "status": 302
         },
         {
-          "expected_text": "id=\"category-form\"",
-          "ms": 5,
-          "not_captured": [
-            "token"
-          ],
-          "ok": false,
+          "ms": 3304,
+          "ok": true,
           "path": "/Admin/Category/Create",
-          "stack": [
-            "[IOException: The process cannot access the file because it is being used by another process.]",
-            "[IOException: ~\\AppData\\Local\\Temp\\Temporary_ASP.NET_Files\\root\\baf62fbd\\Nop.Plugin.Tax.FixedOrByCountryStateZip.dll rename failed, cannot initialize plugin]",
-            "[Exception: Plugin 'Manual (Fixed or By Country/State/Zip)'. ~\\AppData\\Local\\Temp\\Temporary_ASP.NET_Files\\root\\baf62fbd\\Nop.Plugin.Tax.FixedOrByCountryStateZip.dll rename failed, cannot initialize plu",
-            "[Exception: Plugin 'Manual (Fixed or By Country/State/Zip)'. ~\\AppData\\Local\\Temp\\Temporary_ASP.NET_Files\\root\\baf62fbd\\Nop.Plugin.Tax.FixedOrByCountryStateZip.dll rename failed, cannot initialize plu",
-            "[InvalidOperationException: The pre-application start initialization method Initialize on type Nop.Core.Plugins.PluginManager threw an exception with the following error message: Plugin 'Manual (Fixed",
-            "[HttpException (0x80004005): The pre-application start initialization method Initialize on type Nop.Core.Plugins.PluginManager threw an exception with the following error message: Plugin 'Manual (Fixe"
-          ],
-          "status": 500,
-          "title": "The process cannot access the file because it is being used by another process."
+          "status": 200
         },
         {
           "method": "POST",
-          "ms": 4,
-          "ok": false,
+          "ms": 162,
+          "ok": true,
           "path": "/Admin/Category/Create",
-          "stack": [
-            "[IOException: The process cannot access the file because it is being used by another process.]",
-            "[IOException: ~\\AppData\\Local\\Temp\\Temporary_ASP.NET_Files\\root\\baf62fbd\\Nop.Plugin.Tax.FixedOrByCountryStateZip.dll rename failed, cannot initialize plugin]",
-            "[Exception: Plugin 'Manual (Fixed or By Country/State/Zip)'. ~\\AppData\\Local\\Temp\\Temporary_ASP.NET_Files\\root\\baf62fbd\\Nop.Plugin.Tax.FixedOrByCountryStateZip.dll rename failed, cannot initialize plu",
-            "[Exception: Plugin 'Manual (Fixed or By Country/State/Zip)'. ~\\AppData\\Local\\Temp\\Temporary_ASP.NET_Files\\root\\baf62fbd\\Nop.Plugin.Tax.FixedOrByCountryStateZip.dll rename failed, cannot initialize plu",
-            "[InvalidOperationException: The pre-application start initialization method Initialize on type Nop.Core.Plugins.PluginManager threw an exception with the following error message: Plugin 'Manual (Fixed",
-            "[HttpException (0x80004005): The pre-application start initialization method Initialize on type Nop.Core.Plugins.PluginManager threw an exception with the following error message: Plugin 'Manual (Fixe"
-          ],
-          "status": 500,
-          "title": "The process cannot access the file because it is being used by another process."
+          "status": 302
         },
         {
-          "expected_text": "\"Name\":\"Smoke Probe Category\"",
           "method": "POST",
-          "ms": 5,
-          "not_captured": [
-            "category",
-            "sename"
-          ],
-          "ok": false,
+          "ms": 105,
+          "ok": true,
           "path": "/Admin/Category/List",
-          "stack": [
-            "[IOException: The process cannot access the file because it is being used by another process.]",
-            "[IOException: ~\\AppData\\Local\\Temp\\Temporary_ASP.NET_Files\\root\\baf62fbd\\Nop.Plugin.Tax.FixedOrByCountryStateZip.dll rename failed, cannot initialize plugin]",
-            "[Exception: Plugin 'Manual (Fixed or By Country/State/Zip)'. ~\\AppData\\Local\\Temp\\Temporary_ASP.NET_Files\\root\\baf62fbd\\Nop.Plugin.Tax.FixedOrByCountryStateZip.dll rename failed, cannot initialize plu",
-            "[Exception: Plugin 'Manual (Fixed or By Country/State/Zip)'. ~\\AppData\\Local\\Temp\\Temporary_ASP.NET_Files\\root\\baf62fbd\\Nop.Plugin.Tax.FixedOrByCountryStateZip.dll rename failed, cannot initialize plu",
-            "[InvalidOperationException: The pre-application start initialization method Initialize on type Nop.Core.Plugins.PluginManager threw an exception with the following error message: Plugin 'Manual (Fixed",
-            "[HttpException (0x80004005): The pre-application start initialization method Initialize on type Nop.Core.Plugins.PluginManager threw an exception with the following error message: Plugin 'Manual (Fixe"
-          ],
-          "status": 500,
-          "title": "The process cannot access the file because it is being used by another process."
+          "status": 200
         },
         {
-          "expected_text": "Made by the smoke test",
-          "ms": 5,
-          "ok": false,
+          "ms": 129,
+          "ok": true,
           "path": "/{sename}",
-          "stack": [
-            "[IOException: The process cannot access the file because it is being used by another process.]",
-            "[IOException: ~\\AppData\\Local\\Temp\\Temporary_ASP.NET_Files\\root\\baf62fbd\\Nop.Plugin.Tax.FixedOrByCountryStateZip.dll rename failed, cannot initialize plugin]",
-            "[Exception: Plugin 'Manual (Fixed or By Country/State/Zip)'. ~\\AppData\\Local\\Temp\\Temporary_ASP.NET_Files\\root\\baf62fbd\\Nop.Plugin.Tax.FixedOrByCountryStateZip.dll rename failed, cannot initialize plu",
-            "[Exception: Plugin 'Manual (Fixed or By Country/State/Zip)'. ~\\AppData\\Local\\Temp\\Temporary_ASP.NET_Files\\root\\baf62fbd\\Nop.Plugin.Tax.FixedOrByCountryStateZip.dll rename failed, cannot initialize plu",
-            "[InvalidOperationException: The pre-application start initialization method Initialize on type Nop.Core.Plugins.PluginManager threw an exception with the following error message: Plugin 'Manual (Fixed",
-            "[HttpException (0x80004005): The pre-application start initialization method Initialize on type Nop.Core.Plugins.PluginManager threw an exception with the following error message: Plugin 'Manual (Fixe"
-          ],
-          "status": 500,
-          "title": "The process cannot access the file because it is being used by another process."
+          "status": 200
         },
         {
-          "expected_text": "Smoke Probe Category",
-          "ms": 5,
-          "not_captured": [
-            "token"
-          ],
-          "ok": false,
+          "ms": 86,
+          "ok": true,
           "path": "/Admin/Category/Edit/{category}",
-          "stack": [
-            "[IOException: The process cannot access the file because it is being used by another process.]",
-            "[IOException: ~\\AppData\\Local\\Temp\\Temporary_ASP.NET_Files\\root\\baf62fbd\\Nop.Plugin.Tax.FixedOrByCountryStateZip.dll rename failed, cannot initialize plugin]",
-            "[Exception: Plugin 'Manual (Fixed or By Country/State/Zip)'. ~\\AppData\\Local\\Temp\\Temporary_ASP.NET_Files\\root\\baf62fbd\\Nop.Plugin.Tax.FixedOrByCountryStateZip.dll rename failed, cannot initialize plu",
-            "[Exception: Plugin 'Manual (Fixed or By Country/State/Zip)'. ~\\AppData\\Local\\Temp\\Temporary_ASP.NET_Files\\root\\baf62fbd\\Nop.Plugin.Tax.FixedOrByCountryStateZip.dll rename failed, cannot initialize plu",
-            "[InvalidOperationException: The pre-application start initialization method Initialize on type Nop.Core.Plugins.PluginManager threw an exception with the following error message: Plugin 'Manual (Fixed",
-            "[HttpException (0x80004005): The pre-application start initialization method Initialize on type Nop.Core.Plugins.PluginManager threw an exception with the following error message: Plugin 'Manual (Fixe"
-          ],
-          "status": 500,
-          "title": "The process cannot access the file because it is being used by another process."
+          "status": 200
         },
         {
           "method": "POST",
-          "ms": 4,
-          "ok": false,
+          "ms": 83,
+          "ok": true,
           "path": "/Admin/Category/Edit/{category}",
-          "stack": [
-            "[IOException: The process cannot access the file because it is being used by another process.]",
-            "[IOException: ~\\AppData\\Local\\Temp\\Temporary_ASP.NET_Files\\root\\baf62fbd\\Nop.Plugin.Tax.FixedOrByCountryStateZip.dll rename failed, cannot initialize plugin]",
-            "[Exception: Plugin 'Manual (Fixed or By Country/State/Zip)'. ~\\AppData\\Local\\Temp\\Temporary_ASP.NET_Files\\root\\baf62fbd\\Nop.Plugin.Tax.FixedOrByCountryStateZip.dll rename failed, cannot initialize plu",
-            "[Exception: Plugin 'Manual (Fixed or By Country/State/Zip)'. ~\\AppData\\Local\\Temp\\Temporary_ASP.NET_Files\\root\\baf62fbd\\Nop.Plugin.Tax.FixedOrByCountryStateZip.dll rename failed, cannot initialize plu",
-            "[InvalidOperationException: The pre-application start initialization method Initialize on type Nop.Core.Plugins.PluginManager threw an exception with the following error message: Plugin 'Manual (Fixed",
-            "[HttpException (0x80004005): The pre-application start initialization method Initialize on type Nop.Core.Plugins.PluginManager threw an exception with the following error message: Plugin 'Manual (Fixe"
-          ],
-          "status": 500,
-          "title": "The process cannot access the file because it is being used by another process."
+          "status": 302
         },
         {
-          "expected_text": "Edited by the smoke test",
-          "ms": 4,
-          "ok": false,
+          "ms": 89,
+          "ok": true,
           "path": "/{sename}",
-          "stack": [
-            "[IOException: The process cannot access the file because it is being used by another process.]",
-            "[IOException: ~\\AppData\\Local\\Temp\\Temporary_ASP.NET_Files\\root\\baf62fbd\\Nop.Plugin.Tax.FixedOrByCountryStateZip.dll rename failed, cannot initialize plugin]",
-            "[Exception: Plugin 'Manual (Fixed or By Country/State/Zip)'. ~\\AppData\\Local\\Temp\\Temporary_ASP.NET_Files\\root\\baf62fbd\\Nop.Plugin.Tax.FixedOrByCountryStateZip.dll rename failed, cannot initialize plu",
-            "[Exception: Plugin 'Manual (Fixed or By Country/State/Zip)'. ~\\AppData\\Local\\Temp\\Temporary_ASP.NET_Files\\root\\baf62fbd\\Nop.Plugin.Tax.FixedOrByCountryStateZip.dll rename failed, cannot initialize plu",
-            "[InvalidOperationException: The pre-application start initialization method Initialize on type Nop.Core.Plugins.PluginManager threw an exception with the following error message: Plugin 'Manual (Fixed",
-            "[HttpException (0x80004005): The pre-application start initialization method Initialize on type Nop.Core.Plugins.PluginManager threw an exception with the following error message: Plugin 'Manual (Fixe"
-          ],
-          "status": 500,
-          "title": "The process cannot access the file because it is being used by another process."
+          "status": 200
         },
         {
           "method": "POST",
-          "ms": 5,
-          "ok": false,
+          "ms": 76,
+          "ok": true,
           "path": "/Admin/Category/Delete/{category}",
-          "stack": [
-            "[IOException: The process cannot access the file because it is being used by another process.]",
-            "[IOException: ~\\AppData\\Local\\Temp\\Temporary_ASP.NET_Files\\root\\baf62fbd\\Nop.Plugin.Tax.FixedOrByCountryStateZip.dll rename failed, cannot initialize plugin]",
-            "[Exception: Plugin 'Manual (Fixed or By Country/State/Zip)'. ~\\AppData\\Local\\Temp\\Temporary_ASP.NET_Files\\root\\baf62fbd\\Nop.Plugin.Tax.FixedOrByCountryStateZip.dll rename failed, cannot initialize plu",
-            "[Exception: Plugin 'Manual (Fixed or By Country/State/Zip)'. ~\\AppData\\Local\\Temp\\Temporary_ASP.NET_Files\\root\\baf62fbd\\Nop.Plugin.Tax.FixedOrByCountryStateZip.dll rename failed, cannot initialize plu",
-            "[InvalidOperationException: The pre-application start initialization method Initialize on type Nop.Core.Plugins.PluginManager threw an exception with the following error message: Plugin 'Manual (Fixed",
-            "[HttpException (0x80004005): The pre-application start initialization method Initialize on type Nop.Core.Plugins.PluginManager threw an exception with the following error message: Plugin 'Manual (Fixe"
-          ],
-          "status": 500,
-          "title": "The process cannot access the file because it is being used by another process."
+          "status": 302
         },
         {
-          "ms": 4,
-          "ok": false,
+          "ms": 85,
+          "ok": true,
           "path": "/{sename}",
-          "stack": [
-            "[IOException: The process cannot access the file because it is being used by another process.]",
-            "[IOException: ~\\AppData\\Local\\Temp\\Temporary_ASP.NET_Files\\root\\baf62fbd\\Nop.Plugin.Tax.FixedOrByCountryStateZip.dll rename failed, cannot initialize plugin]",
-            "[Exception: Plugin 'Manual (Fixed or By Country/State/Zip)'. ~\\AppData\\Local\\Temp\\Temporary_ASP.NET_Files\\root\\baf62fbd\\Nop.Plugin.Tax.FixedOrByCountryStateZip.dll rename failed, cannot initialize plu",
-            "[Exception: Plugin 'Manual (Fixed or By Country/State/Zip)'. ~\\AppData\\Local\\Temp\\Temporary_ASP.NET_Files\\root\\baf62fbd\\Nop.Plugin.Tax.FixedOrByCountryStateZip.dll rename failed, cannot initialize plu",
-            "[InvalidOperationException: The pre-application start initialization method Initialize on type Nop.Core.Plugins.PluginManager threw an exception with the following error message: Plugin 'Manual (Fixed",
-            "[HttpException (0x80004005): The pre-application start initialization method Initialize on type Nop.Core.Plugins.PluginManager threw an exception with the following error message: Plugin 'Manual (Fixe"
-          ],
-          "status": 500,
-          "title": "The process cannot access the file because it is being used by another process."
+          "status": 404
         },
         {
-          "ms": 5,
-          "ok": false,
+          "ms": 28,
+          "ok": true,
           "path": "/logout",
-          "stack": [
-            "[IOException: The process cannot access the file because it is being used by another process.]",
-            "[IOException: ~\\AppData\\Local\\Temp\\Temporary_ASP.NET_Files\\root\\baf62fbd\\Nop.Plugin.Tax.FixedOrByCountryStateZip.dll rename failed, cannot initialize plugin]",
-            "[Exception: Plugin 'Manual (Fixed or By Country/State/Zip)'. ~\\AppData\\Local\\Temp\\Temporary_ASP.NET_Files\\root\\baf62fbd\\Nop.Plugin.Tax.FixedOrByCountryStateZip.dll rename failed, cannot initialize plu",
-            "[Exception: Plugin 'Manual (Fixed or By Country/State/Zip)'. ~\\AppData\\Local\\Temp\\Temporary_ASP.NET_Files\\root\\baf62fbd\\Nop.Plugin.Tax.FixedOrByCountryStateZip.dll rename failed, cannot initialize plu",
-            "[InvalidOperationException: The pre-application start initialization method Initialize on type Nop.Core.Plugins.PluginManager threw an exception with the following error message: Plugin 'Manual (Fixed",
-            "[HttpException (0x80004005): The pre-application start initialization method Initialize on type Nop.Core.Plugins.PluginManager threw an exception with the following error message: Plugin 'Manual (Fixe"
-          ],
-          "status": 500,
-          "title": "The process cannot access the file because it is being used by another process."
+          "status": 302
         },
         {
-          "ms": 9,
+          "ms": 7,
           "ok": true,
           "path": "/web.config",
           "status": 404
         },
         {
-          "ms": 3,
+          "ms": 2,
           "ok": true,
           "path": "/App_Data/",
           "status": 404
         },
         {
-          "ms": 2,
+          "ms": 1,
           "ok": true,
           "path": "/Global.asax.cs",
           "status": 404
         },
         {
-          "ms": 3,
+          "ms": 1,
           "ok": true,
           "path": "/obj/",
           "status": 404
         },
         {
-          "ms": 3,
+          "ms": 1,
           "ok": true,
           "path": "/packages.config",
           "status": 404
         },
         {
-          "ms": 4,
+          "ms": 2,
           "ok": true,
           "path": "/bin_dotnet/Nop.Web.dll",
           "status": 404
         },
         {
-          "ms": 5,
+          "ms": 1,
           "ok": true,
           "path": "/bin_dotnet/webforcore-host/webforcore-host.dll",
           "status": 404
         }
       ],
       "log": "apps\\nopcommerce-3.90\\logs.windows\\server.log",
-      "status": "fail",
-      "summary": "7/37 probes"
+      "status": "pass",
+      "summary": "37/37 probes"
     }
   }
 }

@@ -2,25 +2,25 @@
   "id": "aspnet-samples-webapi-webforms",
   "stages": {
     "build": {
-      "at": "2026-11-06T07:52:43+00:00",
+      "at": "2026-11-29T16:34:13+00:00",
       "error_count": 0,
       "errors": [],
       "log": "apps\\aspnet-samples-webapi-webforms\\logs.windows\\build.log",
-      "seconds": 29,
+      "seconds": 27,
       "status": "pass",
       "summary": null,
-      "webforcore": "packages 0.10.0"
+      "webforcore": "packages 0.10.2"
     },
     "fetch": {
-      "at": "2026-11-06T07:52:13+00:00",
+      "at": "2026-11-29T16:33:46+00:00",
       "commit": "f7d4a776327df09c13b39489b122209c5d04693b",
       "overlay": true,
       "status": "pass"
     },
     "setup": {
-      "at": "2026-11-06T07:53:03+00:00",
+      "at": "2026-11-29T16:34:36+00:00",
       "created": [],
-      "date": "2026-11-06",
+      "date": "2026-11-29",
       "status": "pass",
       "steps": [
         {
@@ -32,49 +32,49 @@
       "summary": "1/1 steps"
     },
     "smoke": {
-      "at": "2026-11-06T07:53:10+00:00",
+      "at": "2026-11-29T16:34:42+00:00",
       "checks": [
         {
-          "ms": 23,
+          "ms": 16,
           "ok": true,
           "path": "/",
           "status": 200
         },
         {
-          "ms": 19,
+          "ms": 14,
           "ok": true,
           "path": "/About.aspx",
           "status": 200
         },
         {
-          "ms": 23,
+          "ms": 22,
           "ok": true,
           "path": "/Account/ChangePassword.aspx",
           "status": 302
         },
         {
-          "ms": 1091,
+          "ms": 858,
           "ok": true,
           "path": "/api/values",
           "status": 200
         },
         {
           "method": "POST",
-          "ms": 52,
+          "ms": 41,
           "ok": true,
           "path": "/api/values",
           "status": 204
         },
         {
           "method": "PUT",
-          "ms": 21,
+          "ms": 15,
           "ok": true,
           "path": "/api/values/5",
           "status": 204
         },
         {
           "method": "DELETE",
-          "ms": 5,
+          "ms": 4,
           "ok": true,
           "path": "/api/values/5",
           "status": 204
@@ -86,79 +86,79 @@
           "status": 200
         },
         {
-          "ms": 101,
+          "ms": 64,
           "ok": true,
           "path": "/Account/Register.aspx",
           "status": 200
         },
         {
           "method": "POST",
-          "ms": 1514,
+          "ms": 1205,
           "ok": true,
           "path": "/Account/Register.aspx",
           "status": 200
         },
         {
-          "ms": 24,
+          "ms": 20,
           "ok": true,
           "path": "/Account/Login.aspx",
           "status": 200
         },
         {
           "method": "POST",
-          "ms": 152,
+          "ms": 131,
           "ok": true,
           "path": "/Account/Login.aspx",
           "status": 200
         },
         {
           "method": "POST",
-          "ms": 19,
+          "ms": 16,
           "ok": true,
           "path": "/Account/Login.aspx",
           "status": 302
         },
         {
-          "ms": 14,
+          "ms": 10,
           "ok": true,
           "path": "/",
           "status": 200
         },
         {
-          "ms": 18,
+          "ms": 15,
           "ok": true,
           "path": "/Account/ChangePassword.aspx",
           "status": 200
         },
         {
           "method": "POST",
-          "ms": 62,
+          "ms": 46,
           "ok": true,
           "path": "/Account/ChangePassword.aspx",
           "status": 302
         },
         {
-          "ms": 11,
+          "ms": 14,
           "ok": true,
           "path": "/Account/ChangePasswordSuccess.aspx",
           "status": 200
         },
         {
           "method": "POST",
-          "ms": 22,
+          "ms": 20,
           "ok": true,
           "path": "/Account/LoginAjax.aspx",
           "status": 200
         },
         {
           "method": "POST",
-          "ms": 13,
+          "ms": 11,
           "ok": true,
           "path": "/Account/LoginAjax.aspx",
           "status": 200
         },
         {
-          "ms": 4,
+          "ms": 5,
           "ok": true,
           "path": "/Account/ChangePassword.aspx",
           "status": 200
@@ -202,7 +202,7 @@
           "status": 404
         },
         {
-          "ms": 2,
+          "ms": 1,
           "ok": true,
           "path": "/packages.config",
           "status": 404

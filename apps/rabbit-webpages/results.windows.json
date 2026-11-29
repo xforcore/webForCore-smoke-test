@@ -2,27 +2,27 @@
   "id": "rabbit-webpages",
   "stages": {
     "build": {
-      "at": "2026-11-06T08:03:02+00:00",
+      "at": "2026-11-29T16:45:24+00:00",
       "error_count": 0,
       "errors": [],
       "log": "apps\\rabbit-webpages\\logs.windows\\build.log",
-      "seconds": 35,
+      "seconds": 23,
       "status": "pass",
       "summary": null,
-      "webforcore": "packages 0.10.0"
+      "webforcore": "packages 0.10.2"
     },
     "fetch": {
-      "at": "2026-11-06T08:02:26+00:00",
+      "at": "2026-11-29T16:45:00+00:00",
       "commit": "a819ee234c8cdb8b734f4e6e577f73517e7872a1",
       "overlay": true,
       "status": "pass"
     },
     "setup": {
-      "at": "2026-11-06T08:03:14+00:00",
+      "at": "2026-11-29T16:45:38+00:00",
       "created": [
         "RabbitStarterSite"
       ],
-      "date": "2026-11-06",
+      "date": "2026-11-29",
       "status": "pass",
       "steps": [
         {
@@ -44,16 +44,16 @@
       "summary": "3/3 steps"
     },
     "smoke": {
-      "at": "2026-11-06T08:03:21+00:00",
+      "at": "2026-11-29T16:45:44+00:00",
       "checks": [
         {
-          "ms": 17,
+          "ms": 11,
           "ok": true,
           "path": "/",
           "status": 302
         },
         {
-          "ms": 154,
+          "ms": 159,
           "ok": true,
           "path": "/Pages",
           "status": 200
@@ -83,7 +83,7 @@
           "status": 200
         },
         {
-          "ms": 20,
+          "ms": 18,
           "ok": true,
           "path": "/Account/ForgotPassword",
           "status": 200
@@ -95,31 +95,31 @@
           "status": 302
         },
         {
-          "ms": 2405,
+          "ms": 2369,
           "ok": true,
           "path": "/Rabbit-Admin/",
           "status": 200
         },
         {
-          "ms": 9,
+          "ms": 8,
           "ok": true,
           "path": "/Rabbit-Admin/CodeGen",
           "status": 200
         },
         {
-          "ms": 26,
+          "ms": 24,
           "ok": true,
           "path": "/Rabbit-Admin/Test",
           "status": 200
         },
         {
-          "ms": 27,
+          "ms": 26,
           "ok": true,
           "path": "/Templates/Sample1/Site.css",
           "status": 200
         },
         {
-          "ms": 4,
+          "ms": 3,
           "ok": true,
           "path": "/robots.txt",
           "status": 200
@@ -131,14 +131,14 @@
           "status": 404
         },
         {
-          "ms": 259,
+          "ms": 250,
           "ok": true,
           "path": "/Pages/Create",
           "status": 200
         },
         {
           "method": "POST",
-          "ms": 59,
+          "ms": 54,
           "ok": true,
           "path": "/Pages/Create",
           "status": 302
@@ -150,14 +150,14 @@
           "status": 200
         },
         {
-          "ms": 19,
+          "ms": 18,
           "ok": true,
           "path": "/Pages/Edit/{page}",
           "status": 200
         },
         {
           "method": "POST",
-          "ms": 25,
+          "ms": 23,
           "ok": true,
           "path": "/Pages/Edit",
           "status": 200
@@ -175,7 +175,7 @@
           "status": 200
         },
         {
-          "ms": 8,
+          "ms": 9,
           "ok": true,
           "path": "/Tags/smokeprobe",
           "status": 200
@@ -188,41 +188,41 @@
           "status": 302
         },
         {
-          "ms": 27,
+          "ms": 24,
           "ok": true,
           "path": "/Pages/List",
           "status": 200
         },
         {
           "method": "POST",
-          "ms": 30,
+          "ms": 27,
           "ok": true,
           "path": "/Account/Login",
           "status": 200
         },
         {
           "method": "POST",
-          "ms": 24,
+          "ms": 23,
           "ok": true,
           "path": "/Account/Login",
           "status": 302
         },
         {
           "method": "POST",
-          "ms": 30,
+          "ms": 26,
           "ok": true,
           "path": "/Account/ChangePassword",
           "status": 200
         },
         {
           "method": "POST",
-          "ms": 14,
+          "ms": 10,
           "ok": true,
           "path": "/Account/ChangePassword",
           "status": 200
         },
         {
-          "ms": 16,
+          "ms": 15,
           "ok": true,
           "path": "/Account/Logout",
           "status": 302
@@ -234,7 +234,7 @@
           "status": 302
         },
         {
-          "ms": 4,
+          "ms": 5,
           "ok": true,
           "path": "/web.config",
           "status": 404

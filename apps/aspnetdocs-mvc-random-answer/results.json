@@ -17,23 +17,23 @@
       ]
     },
     "build": {
-      "at": "2026-11-06T07:52:25+00:00",
+      "at": "2026-11-29T16:29:59+00:00",
       "error_count": 0,
       "errors": [],
       "log": "apps/aspnetdocs-mvc-random-answer/logs/build.log",
-      "seconds": 9,
+      "seconds": 10,
       "status": "pass",
       "summary": null,
-      "webforcore": "packages 0.10.0"
+      "webforcore": "packages 0.10.2"
     },
     "fetch": {
-      "at": "2026-11-06T07:52:16+00:00",
+      "at": "2026-11-29T16:29:48+00:00",
       "commit": "546ffe728556a60591b93ab4fcbd4437f71e2449",
       "overlay": true,
       "status": "pass"
     },
     "smoke": {
-      "at": "2026-11-06T07:52:34+00:00",
+      "at": "2026-11-29T16:30:09+00:00",
       "checks": [
         {
           "ms": 14,
@@ -48,14 +48,14 @@
           "status": 200
         },
         {
-          "ms": 6,
+          "ms": 5,
           "ok": true,
           "path": "/",
           "status": 200
         },
         {
           "method": "POST",
-          "ms": 32,
+          "ms": 36,
           "ok": true,
           "path": "/",
           "status": 200
@@ -104,7 +104,7 @@
           "status": 404
         },
         {
-          "ms": 2,
+          "ms": 3,
           "ok": true,
           "path": "/bin_dotnet/MVCRandomAnswerGenerator.dll",
           "status": 404

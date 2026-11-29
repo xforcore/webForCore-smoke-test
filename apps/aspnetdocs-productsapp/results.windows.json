@@ -2,32 +2,32 @@
   "id": "aspnetdocs-productsapp",
   "stages": {
     "build": {
-      "at": "2026-11-06T07:51:23+00:00",
+      "at": "2026-11-29T16:37:39+00:00",
       "error_count": 0,
       "errors": [],
       "log": "apps\\aspnetdocs-productsapp\\logs.windows\\build.log",
-      "seconds": 26,
+      "seconds": 30,
       "status": "pass",
       "summary": null,
-      "webforcore": "packages 0.10.0"
+      "webforcore": "packages 0.10.2"
     },
     "fetch": {
-      "at": "2026-11-06T07:50:56+00:00",
+      "at": "2026-11-29T16:37:08+00:00",
       "commit": "546ffe728556a60591b93ab4fcbd4437f71e2449",
       "overlay": true,
       "status": "pass"
     },
     "smoke": {
-      "at": "2026-11-06T07:51:55+00:00",
+      "at": "2026-11-29T16:37:52+00:00",
       "checks": [
         {
-          "ms": 164,
+          "ms": 145,
           "ok": true,
           "path": "/api/products",
           "status": 200
         },
         {
-          "ms": 20,
+          "ms": 21,
           "ok": true,
           "path": "/api/products/2",
           "status": 200
@@ -39,27 +39,27 @@
           "status": 200
         },
         {
-          "ms": 4,
+          "ms": 5,
           "ok": true,
           "path": "/api/products/99",
           "status": 404
         },
         {
           "method": "POST",
-          "ms": 65,
+          "ms": 62,
           "ok": true,
           "path": "/api/products",
           "status": 201
         },
         {
-          "ms": 43,
+          "ms": 6,
           "ok": true,
           "path": "/api/products/{product}",
           "status": 200
         },
         {
           "method": "PUT",
-          "ms": 6,
+          "ms": 7,
           "ok": true,
           "path": "/api/products/{product}",
           "status": 204
@@ -91,7 +91,7 @@
         },
         {
           "method": "POST",
-          "ms": 22,
+          "ms": 20,
           "ok": true,
           "path": "/api/products",
           "status": 201
@@ -104,19 +104,19 @@
           "status": 404
         },
         {
-          "ms": 7,
+          "ms": 8,
           "ok": true,
           "path": "/web.config",
           "status": 404
         },
         {
-          "ms": 2,
+          "ms": 3,
           "ok": true,
           "path": "/App_Data/",
           "status": 404
         },
         {
-          "ms": 61,
+          "ms": 2,
           "ok": true,
           "path": "/Global.asax.cs",
           "status": 404
@@ -134,7 +134,7 @@
           "status": 404
         },
         {
-          "ms": 2,
+          "ms": 5,
           "ok": true,
           "path": "/bin_dotnet/ProductsApp.dll",
           "status": 404

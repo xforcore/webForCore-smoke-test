@@ -31,27 +31,27 @@
       ]
     },
     "build": {
-      "at": "2026-11-06T07:49:23+00:00",
+      "at": "2026-11-29T16:30:17+00:00",
       "error_count": 0,
       "errors": [],
       "log": "apps/jabbr/logs/build.log",
       "seconds": 12,
       "status": "pass",
       "summary": null,
-      "webforcore": "packages 0.10.0"
+      "webforcore": "packages 0.10.2"
     },
     "fetch": {
-      "at": "2026-11-06T07:49:11+00:00",
+      "at": "2026-11-29T16:30:05+00:00",
       "commit": "eb5b4e2f1e5bdbb1ea91230f1884716170a6976d",
       "overlay": true,
       "status": "pass"
     },
     "smoke": {
-      "at": "2026-11-06T07:49:42+00:00",
+      "at": "2026-11-29T16:30:36+00:00",
       "checks": [
         {
           "expected_text": "JabbR",
-          "ms": 281,
+          "ms": 243,
           "ok": false,
           "path": "/",
           "stack": [
@@ -95,7 +95,7 @@
         },
         {
           "expected_text": "password",
-          "ms": 179,
+          "ms": 152,
           "ok": false,
           "path": "/account/login",
           "stack": [
@@ -139,7 +139,7 @@
         },
         {
           "expected_text": "$.hubConnection",
-          "ms": 247,
+          "ms": 172,
           "ok": false,
           "path": "/signalr/hubs",
           "stack": [
@@ -182,7 +182,7 @@
           "title": "Method not found: 'System.String System.AppDomainSetup.get_PrivateBinPathProbe()'."
         },
         {
-          "ms": 172,
+          "ms": 131,
           "ok": false,
           "path": "/Content/images/big-logo.png",
           "stack": [
@@ -226,7 +226,7 @@
         },
         {
           "method": "POST",
-          "ms": 170,
+          "ms": 135,
           "ok": false,
           "path": "/account/login",
           "stack": [
@@ -269,7 +269,7 @@
           "title": "Method not found: 'System.String System.AppDomainSetup.get_PrivateBinPathProbe()'."
         },
         {
-          "ms": 5,
+          "ms": 7,
           "ok": true,
           "path": "/web.config",
           "status": 404
