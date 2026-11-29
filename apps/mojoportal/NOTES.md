@@ -124,3 +124,13 @@ field isn't there, and its post sends them all (ASP.NET reads as many as the cou
 - F43, app/environment: the feature projects' post-build copies, done as MSBuild here.
 - F37, F42: guide gaps, documented in #32.
 - WCF hosting (the optional `.svc` services): a documented gap.
+
+## The HTML module's feature ID (2026-11-29)
+
+The probe that adds an HTML module to the probe page posted `moduleType = 1`. Setup numbers mojoPortal's features in
+the order `Directory.GetDirectories` lists `Setup/applications` (`Web/Setup/Default.aspx.cs`; only the feature files
+within each folder are sorted). NTFS lists folders alphabetically, so on Windows the HTML module is always 1. Linux file
+systems don't sort: in CI it was sometimes 3, and the probe added a custom menu instead. The page then had no
+`HtmlEdit.aspx` link, and the HtmlEdit probes after it failed (45/49 on 0.10.1 and 0.10.2). That looked like a
+webForCore page cache regression, but builds of every 0.10.1 change passed or failed the same way. The probe now
+captures the ID from the page layout's module type list.
