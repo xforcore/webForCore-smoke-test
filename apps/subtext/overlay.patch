@@ -5571,7 +5571,7 @@ index eecb3c26..13a8f084 100644
 -    <WebReferences Include="Web References\" />
 +    <!-- webForCore-thirdparty 0.4.1 (webForCore-thirdparty#1): WebActivator 1.x's start methods run (the original
 +         package's never do, as WebActivatorEx's, webForCore#21); Ninject is set up from App_Start/NinjectMVC3.cs. -->
-+    <PackageReference Include="webForCore.WebActivator" Version="0.7.0" />
++    <PackageReference Include="webForCore.WebActivator" Version="0.8.0" />
    </ItemGroup>
 -  <ItemGroup>
 -    <Service Include="{B4F97281-0DBD-4835-9ED8-7DFB966E87FF}" />

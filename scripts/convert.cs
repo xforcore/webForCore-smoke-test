@@ -13,7 +13,7 @@
 // It prints what it did, for NOTES.md. It is a starting point, not the whole migration: check its output, then build.
 // It keeps the Katana providers webForCore doesn't provide (Google, Facebook, WsFederation, ...); webForCore's own
 // Katana packages win over their dependencies (0.3.0). For WebActivatorEx and AjaxControlToolkit it adds the builds
-// from webForCore-thirdparty ($THIRDPARTY_VERSION, default 0.7.0; CLAUDE.md). It doesn't handle lib/net45 assemblies
+// from webForCore-thirdparty ($THIRDPARTY_VERSION, default 0.8.0; CLAUDE.md). It doesn't handle lib/net45 assemblies
 // NuGet skips (F6), connection strings or Linux paths.
 #:property PublishAot=false
 #:property NuGetAudit=false
@@ -34,7 +34,7 @@ static class Convert
         """;
 
     static readonly string Wfc = Environment.GetEnvironmentVariable("WEBFORCORE_VERSION") ?? "0.10.2";
-    static readonly string Thirdparty = Environment.GetEnvironmentVariable("THIRDPARTY_VERSION") ?? "0.7.0";
+    static readonly string Thirdparty = Environment.GetEnvironmentVariable("THIRDPARTY_VERSION") ?? "0.8.0";
     // webForCore-thirdparty's builds: (regex over references and packages, its package). The original package is kept
     // (packages such as Unity.Mvc bring it anyway); the build wins the conflict.
     static readonly (string Pattern, string Package)[] ThirdpartyPackages = [("WebActivatorEx", "webForCore.WebActivatorEx"), ("AjaxControlToolkit", "webForCore.AjaxControlToolkit")];

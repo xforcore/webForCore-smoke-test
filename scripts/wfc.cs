@@ -67,7 +67,7 @@ static class Wfc
     // Builds of third-party libraries for webForCore (WebActivatorEx, AjaxControlToolkit; CLAUDE.md), from
     // webForCore-thirdparty's releases, go in the same folder.
     const string ThirdpartyRepo = "xforcore/webForCore-thirdparty";
-    static readonly string ThirdpartyVersion = EnvOr("THIRDPARTY_VERSION", "0.7.0");
+    static readonly string ThirdpartyVersion = EnvOr("THIRDPARTY_VERSION", "0.8.0");
     static readonly string[] ThirdpartyPackages = ["webForCore.WebActivatorEx", "webForCore.AjaxControlToolkit"];
     // System.Drawing, which the webForCore package depends on from 0.7.0 (drawingForCore and drawingForCore.Common),
     // goes there too.

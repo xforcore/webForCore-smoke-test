@@ -1154,7 +1154,7 @@ index 93f35fa..5ee3187 100644
 +
 +  <ItemGroup>
 +    <!-- The app's own libraries. -->
-+    <PackageReference Include="webForCore.AutoMapperLegacy" Version="0.7.0" />
++    <PackageReference Include="webForCore.AutoMapperLegacy" Version="0.8.0" />
 +    <PackageReference Include="PagedList" Version="1.17.0.0" />
 +  </ItemGroup>
 +
@@ -2071,7 +2071,7 @@ index 4a2e6b1..6d6b5e8 100644
 +    <!-- The app's own libraries. -->
 +    <PackageReference Include="Autofac" Version="3.1.5" />
 +    <PackageReference Include="Autofac.Mvc5" Version="3.0.0" />
-+    <PackageReference Include="webForCore.AutoMapperLegacy" Version="0.7.0" />
++    <PackageReference Include="webForCore.AutoMapperLegacy" Version="0.8.0" />
 +    <PackageReference Include="bootstrap" Version="3.0.0" />
 +    <PackageReference Include="elmah.corelibrary" Version="1.2.2" />
 +    <PackageReference Include="Elmah.MVC" Version="2.1.1" />
