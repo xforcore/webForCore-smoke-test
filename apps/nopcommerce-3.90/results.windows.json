@@ -2,23 +2,23 @@
   "id": "nopcommerce-3.90",
   "stages": {
     "build": {
-      "at": "2026-11-29T16:38:56+00:00",
+      "at": "2026-11-29T20:05:14+00:00",
       "error_count": 0,
       "errors": [],
       "log": "apps\\nopcommerce-3.90\\logs.windows\\build.log",
-      "seconds": 125,
+      "seconds": 189,
       "status": "pass",
       "summary": null,
       "webforcore": "packages 0.10.2"
     },
     "fetch": {
-      "at": "2026-11-29T16:36:51+00:00",
+      "at": "2026-11-29T20:02:05+00:00",
       "commit": "12d1f0139149a9d6e84964d325d62bae6ac748f6",
       "overlay": true,
       "status": "pass"
     },
     "setup": {
-      "at": "2026-11-29T16:39:38+00:00",
+      "at": "2026-11-29T20:06:22+00:00",
       "created": [
         "nop390"
       ],
@@ -45,241 +45,545 @@
       "summary": "3/3 steps"
     },
     "smoke": {
-      "at": "2026-11-29T16:39:52+00:00",
+      "at": "2026-11-29T20:06:25+00:00",
       "checks": [
         {
-          "ms": 75,
-          "ok": true,
+          "expected_text": "nivoSlider",
+          "ms": 43,
+          "ok": false,
           "path": "/",
-          "status": 200
+          "stack": [
+            "[IOException: The process cannot access the file because it is being used by another process.]",
+            "[IOException: ~\\AppData\\Local\\Temp\\Temporary_ASP.NET_Files\\root\\baf62fbd\\Nop.Plugin.Shipping.USPS.dll rename failed, cannot initialize plugin]",
+            "[Exception: Plugin 'USPS (US Postal Service)'. ~\\AppData\\Local\\Temp\\Temporary_ASP.NET_Files\\root\\baf62fbd\\Nop.Plugin.Shipping.USPS.dll rename failed, cannot initialize plugin]",
+            "[Exception: Plugin 'USPS (US Postal Service)'. ~\\AppData\\Local\\Temp\\Temporary_ASP.NET_Files\\root\\baf62fbd\\Nop.Plugin.Shipping.USPS.dll rename failed, cannot initialize plugin",
+            "[InvalidOperationException: The pre-application start initialization method Initialize on type Nop.Core.Plugins.PluginManager threw an exception with the following error message: Plugin 'USPS (US Post",
+            "[HttpException (0x80004005): The pre-application start initialization method Initialize on type Nop.Core.Plugins.PluginManager threw an exception with the following error message: Plugin 'USPS (US Pos"
+          ],
+          "status": 500,
+          "title": "The process cannot access the file because it is being used by another process."
         },
         {
-          "ms": 484,
-          "ok": true,
+          "expected_text": "Your store. Computers",
+          "ms": 8,
+          "ok": false,
           "path": "/computers",
-          "status": 200
+          "stack": [
+            "[IOException: The process cannot access the file because it is being used by another process.]",
+            "[IOException: ~\\AppData\\Local\\Temp\\Temporary_ASP.NET_Files\\root\\baf62fbd\\Nop.Plugin.Shipping.USPS.dll rename failed, cannot initialize plugin]",
+            "[Exception: Plugin 'USPS (US Postal Service)'. ~\\AppData\\Local\\Temp\\Temporary_ASP.NET_Files\\root\\baf62fbd\\Nop.Plugin.Shipping.USPS.dll rename failed, cannot initialize plugin]",
+            "[Exception: Plugin 'USPS (US Postal Service)'. ~\\AppData\\Local\\Temp\\Temporary_ASP.NET_Files\\root\\baf62fbd\\Nop.Plugin.Shipping.USPS.dll rename failed, cannot initialize plugin",
+            "[InvalidOperationException: The pre-application start initialization method Initialize on type Nop.Core.Plugins.PluginManager threw an exception with the following error message: Plugin 'USPS (US Post",
+            "[HttpException (0x80004005): The pre-application start initialization method Initialize on type Nop.Core.Plugins.PluginManager threw an exception with the following error message: Plugin 'USPS (US Pos"
+          ],
+          "status": 500,
+          "title": "The process cannot access the file because it is being used by another process."
         },
         {
-          "ms": 490,
-          "ok": true,
+          "expected_text": "Apple MacBook Pro 13-inch",
+          "ms": 5,
+          "ok": false,
           "path": "/apple-macbook-pro-13-inch",
-          "status": 200
+          "stack": [
+            "[IOException: The process cannot access the file because it is being used by another process.]",
+            "[IOException: ~\\AppData\\Local\\Temp\\Temporary_ASP.NET_Files\\root\\baf62fbd\\Nop.Plugin.Shipping.USPS.dll rename failed, cannot initialize plugin]",
+            "[Exception: Plugin 'USPS (US Postal Service)'. ~\\AppData\\Local\\Temp\\Temporary_ASP.NET_Files\\root\\baf62fbd\\Nop.Plugin.Shipping.USPS.dll rename failed, cannot initialize plugin]",
+            "[Exception: Plugin 'USPS (US Postal Service)'. ~\\AppData\\Local\\Temp\\Temporary_ASP.NET_Files\\root\\baf62fbd\\Nop.Plugin.Shipping.USPS.dll rename failed, cannot initialize plugin",
+            "[InvalidOperationException: The pre-application start initialization method Initialize on type Nop.Core.Plugins.PluginManager threw an exception with the following error message: Plugin 'USPS (US Post",
+            "[HttpException (0x80004005): The pre-application start initialization method Initialize on type Nop.Core.Plugins.PluginManager threw an exception with the following error message: Plugin 'USPS (US Pos"
+          ],
+          "status": 500,
+          "title": "The process cannot access the file because it is being used by another process."
         },
         {
-          "ms": 133,
-          "ok": true,
+          "expected_text": "Apple MacBook Pro 13-inch",
+          "ms": 7,
+          "ok": false,
           "path": "/search?q=apple",
-          "status": 200
+          "stack": [
+            "[IOException: The process cannot access the file because it is being used by another process.]",
+            "[IOException: ~\\AppData\\Local\\Temp\\Temporary_ASP.NET_Files\\root\\baf62fbd\\Nop.Plugin.Shipping.USPS.dll rename failed, cannot initialize plugin]",
+            "[Exception: Plugin 'USPS (US Postal Service)'. ~\\AppData\\Local\\Temp\\Temporary_ASP.NET_Files\\root\\baf62fbd\\Nop.Plugin.Shipping.USPS.dll rename failed, cannot initialize plugin]",
+            "[Exception: Plugin 'USPS (US Postal Service)'. ~\\AppData\\Local\\Temp\\Temporary_ASP.NET_Files\\root\\baf62fbd\\Nop.Plugin.Shipping.USPS.dll rename failed, cannot initialize plugin",
+            "[InvalidOperationException: The pre-application start initialization method Initialize on type Nop.Core.Plugins.PluginManager threw an exception with the following error message: Plugin 'USPS (US Post",
+            "[HttpException (0x80004005): The pre-application start initialization method Initialize on type Nop.Core.Plugins.PluginManager threw an exception with the following error message: Plugin 'USPS (US Pos"
+          ],
+          "status": 500,
+          "title": "The process cannot access the file because it is being used by another process."
         },
         {
-          "ms": 1419,
-          "ok": true,
+          "expected_text": "Your store. Blog",
+          "ms": 4,
+          "ok": false,
           "path": "/blog",
-          "status": 200
+          "stack": [
+            "[IOException: The process cannot access the file because it is being used by another process.]",
+            "[IOException: ~\\AppData\\Local\\Temp\\Temporary_ASP.NET_Files\\root\\baf62fbd\\Nop.Plugin.Shipping.USPS.dll rename failed, cannot initialize plugin]",
+            "[Exception: Plugin 'USPS (US Postal Service)'. ~\\AppData\\Local\\Temp\\Temporary_ASP.NET_Files\\root\\baf62fbd\\Nop.Plugin.Shipping.USPS.dll rename failed, cannot initialize plugin]",
+            "[Exception: Plugin 'USPS (US Postal Service)'. ~\\AppData\\Local\\Temp\\Temporary_ASP.NET_Files\\root\\baf62fbd\\Nop.Plugin.Shipping.USPS.dll rename failed, cannot initialize plugin",
+            "[InvalidOperationException: The pre-application start initialization method Initialize on type Nop.Core.Plugins.PluginManager threw an exception with the following error message: Plugin 'USPS (US Post",
+            "[HttpException (0x80004005): The pre-application start initialization method Initialize on type Nop.Core.Plugins.PluginManager threw an exception with the following error message: Plugin 'USPS (US Pos"
+          ],
+          "status": 500,
+          "title": "The process cannot access the file because it is being used by another process."
         },
         {
-          "ms": 685,
-          "ok": true,
+          "expected_text": "Your store. Login",
+          "ms": 4,
+          "ok": false,
           "path": "/login",
-          "status": 200
+          "stack": [
+            "[IOException: The process cannot access the file because it is being used by another process.]",
+            "[IOException: ~\\AppData\\Local\\Temp\\Temporary_ASP.NET_Files\\root\\baf62fbd\\Nop.Plugin.Shipping.USPS.dll rename failed, cannot initialize plugin]",
+            "[Exception: Plugin 'USPS (US Postal Service)'. ~\\AppData\\Local\\Temp\\Temporary_ASP.NET_Files\\root\\baf62fbd\\Nop.Plugin.Shipping.USPS.dll rename failed, cannot initialize plugin]",
+            "[Exception: Plugin 'USPS (US Postal Service)'. ~\\AppData\\Local\\Temp\\Temporary_ASP.NET_Files\\root\\baf62fbd\\Nop.Plugin.Shipping.USPS.dll rename failed, cannot initialize plugin",
+            "[InvalidOperationException: The pre-application start initialization method Initialize on type Nop.Core.Plugins.PluginManager threw an exception with the following error message: Plugin 'USPS (US Post",
+            "[HttpException (0x80004005): The pre-application start initialization method Initialize on type Nop.Core.Plugins.PluginManager threw an exception with the following error message: Plugin 'USPS (US Pos"
+          ],
+          "status": 500,
+          "title": "The process cannot access the file because it is being used by another process."
         },
         {
-          "ms": 155,
-          "ok": true,
+          "expected_text": "Your store. Register",
+          "ms": 4,
+          "ok": false,
           "path": "/register",
-          "status": 200
+          "stack": [
+            "[IOException: The process cannot access the file because it is being used by another process.]",
+            "[IOException: ~\\AppData\\Local\\Temp\\Temporary_ASP.NET_Files\\root\\baf62fbd\\Nop.Plugin.Shipping.USPS.dll rename failed, cannot initialize plugin]",
+            "[Exception: Plugin 'USPS (US Postal Service)'. ~\\AppData\\Local\\Temp\\Temporary_ASP.NET_Files\\root\\baf62fbd\\Nop.Plugin.Shipping.USPS.dll rename failed, cannot initialize plugin]",
+            "[Exception: Plugin 'USPS (US Postal Service)'. ~\\AppData\\Local\\Temp\\Temporary_ASP.NET_Files\\root\\baf62fbd\\Nop.Plugin.Shipping.USPS.dll rename failed, cannot initialize plugin",
+            "[InvalidOperationException: The pre-application start initialization method Initialize on type Nop.Core.Plugins.PluginManager threw an exception with the following error message: Plugin 'USPS (US Post",
+            "[HttpException (0x80004005): The pre-application start initialization method Initialize on type Nop.Core.Plugins.PluginManager threw an exception with the following error message: Plugin 'USPS (US Pos"
+          ],
+          "status": 500,
+          "title": "The process cannot access the file because it is being used by another process."
         },
         {
-          "ms": 91,
-          "ok": true,
+          "expected_text": "Your store. Contact Us",
+          "ms": 4,
+          "ok": false,
           "path": "/contactus",
-          "status": 200
+          "stack": [
+            "[IOException: The process cannot access the file because it is being used by another process.]",
+            "[IOException: ~\\AppData\\Local\\Temp\\Temporary_ASP.NET_Files\\root\\baf62fbd\\Nop.Plugin.Shipping.USPS.dll rename failed, cannot initialize plugin]",
+            "[Exception: Plugin 'USPS (US Postal Service)'. ~\\AppData\\Local\\Temp\\Temporary_ASP.NET_Files\\root\\baf62fbd\\Nop.Plugin.Shipping.USPS.dll rename failed, cannot initialize plugin]",
+            "[Exception: Plugin 'USPS (US Postal Service)'. ~\\AppData\\Local\\Temp\\Temporary_ASP.NET_Files\\root\\baf62fbd\\Nop.Plugin.Shipping.USPS.dll rename failed, cannot initialize plugin",
+            "[InvalidOperationException: The pre-application start initialization method Initialize on type Nop.Core.Plugins.PluginManager threw an exception with the following error message: Plugin 'USPS (US Post",
+            "[HttpException (0x80004005): The pre-application start initialization method Initialize on type Nop.Core.Plugins.PluginManager threw an exception with the following error message: Plugin 'USPS (US Pos"
+          ],
+          "status": 500,
+          "title": "The process cannot access the file because it is being used by another process."
         },
         {
-          "ms": 48,
-          "ok": true,
+          "expected_text": "<rss",
+          "ms": 4,
+          "ok": false,
           "path": "/news/rss/1",
-          "status": 200
+          "stack": [
+            "[IOException: The process cannot access the file because it is being used by another process.]",
+            "[IOException: ~\\AppData\\Local\\Temp\\Temporary_ASP.NET_Files\\root\\baf62fbd\\Nop.Plugin.Shipping.USPS.dll rename failed, cannot initialize plugin]",
+            "[Exception: Plugin 'USPS (US Postal Service)'. ~\\AppData\\Local\\Temp\\Temporary_ASP.NET_Files\\root\\baf62fbd\\Nop.Plugin.Shipping.USPS.dll rename failed, cannot initialize plugin]",
+            "[Exception: Plugin 'USPS (US Postal Service)'. ~\\AppData\\Local\\Temp\\Temporary_ASP.NET_Files\\root\\baf62fbd\\Nop.Plugin.Shipping.USPS.dll rename failed, cannot initialize plugin",
+            "[InvalidOperationException: The pre-application start initialization method Initialize on type Nop.Core.Plugins.PluginManager threw an exception with the following error message: Plugin 'USPS (US Post",
+            "[HttpException (0x80004005): The pre-application start initialization method Initialize on type Nop.Core.Plugins.PluginManager threw an exception with the following error message: Plugin 'USPS (US Pos"
+          ],
+          "status": 500,
+          "title": "The process cannot access the file because it is being used by another process."
         },
         {
-          "ms": 53,
-          "ok": true,
+          "expected_text": "<urlset",
+          "ms": 4,
+          "ok": false,
           "path": "/sitemap.xml",
-          "status": 200
+          "stack": [
+            "[IOException: The process cannot access the file because it is being used by another process.]",
+            "[IOException: ~\\AppData\\Local\\Temp\\Temporary_ASP.NET_Files\\root\\baf62fbd\\Nop.Plugin.Shipping.USPS.dll rename failed, cannot initialize plugin]",
+            "[Exception: Plugin 'USPS (US Postal Service)'. ~\\AppData\\Local\\Temp\\Temporary_ASP.NET_Files\\root\\baf62fbd\\Nop.Plugin.Shipping.USPS.dll rename failed, cannot initialize plugin]",
+            "[Exception: Plugin 'USPS (US Postal Service)'. ~\\AppData\\Local\\Temp\\Temporary_ASP.NET_Files\\root\\baf62fbd\\Nop.Plugin.Shipping.USPS.dll rename failed, cannot initialize plugin",
+            "[InvalidOperationException: The pre-application start initialization method Initialize on type Nop.Core.Plugins.PluginManager threw an exception with the following error message: Plugin 'USPS (US Post",
+            "[HttpException (0x80004005): The pre-application start initialization method Initialize on type Nop.Core.Plugins.PluginManager threw an exception with the following error message: Plugin 'USPS (US Pos"
+          ],
+          "status": 500,
+          "title": "The process cannot access the file because it is being used by another process."
         },
         {
-          "ms": 72,
-          "ok": true,
+          "expected_text": "Page not found",
+          "ms": 4,
+          "ok": false,
           "path": "/no-such-page",
-          "status": 404
+          "stack": [
+            "[IOException: The process cannot access the file because it is being used by another process.]",
+            "[IOException: ~\\AppData\\Local\\Temp\\Temporary_ASP.NET_Files\\root\\baf62fbd\\Nop.Plugin.Shipping.USPS.dll rename failed, cannot initialize plugin]",
+            "[Exception: Plugin 'USPS (US Postal Service)'. ~\\AppData\\Local\\Temp\\Temporary_ASP.NET_Files\\root\\baf62fbd\\Nop.Plugin.Shipping.USPS.dll rename failed, cannot initialize plugin]",
+            "[Exception: Plugin 'USPS (US Postal Service)'. ~\\AppData\\Local\\Temp\\Temporary_ASP.NET_Files\\root\\baf62fbd\\Nop.Plugin.Shipping.USPS.dll rename failed, cannot initialize plugin",
+            "[InvalidOperationException: The pre-application start initialization method Initialize on type Nop.Core.Plugins.PluginManager threw an exception with the following error message: Plugin 'USPS (US Post",
+            "[HttpException (0x80004005): The pre-application start initialization method Initialize on type Nop.Core.Plugins.PluginManager threw an exception with the following error message: Plugin 'USPS (US Pos"
+          ],
+          "status": 500,
+          "title": "The process cannot access the file because it is being used by another process."
         },
         {
-          "ms": 29,
-          "ok": true,
+          "ms": 4,
+          "ok": false,
           "path": "/admin",
-          "status": 302
+          "stack": [
+            "[IOException: The process cannot access the file because it is being used by another process.]",
+            "[IOException: ~\\AppData\\Local\\Temp\\Temporary_ASP.NET_Files\\root\\baf62fbd\\Nop.Plugin.Shipping.USPS.dll rename failed, cannot initialize plugin]",
+            "[Exception: Plugin 'USPS (US Postal Service)'. ~\\AppData\\Local\\Temp\\Temporary_ASP.NET_Files\\root\\baf62fbd\\Nop.Plugin.Shipping.USPS.dll rename failed, cannot initialize plugin]",
+            "[Exception: Plugin 'USPS (US Postal Service)'. ~\\AppData\\Local\\Temp\\Temporary_ASP.NET_Files\\root\\baf62fbd\\Nop.Plugin.Shipping.USPS.dll rename failed, cannot initialize plugin",
+            "[InvalidOperationException: The pre-application start initialization method Initialize on type Nop.Core.Plugins.PluginManager threw an exception with the following error message: Plugin 'USPS (US Post",
+            "[HttpException (0x80004005): The pre-application start initialization method Initialize on type Nop.Core.Plugins.PluginManager threw an exception with the following error message: Plugin 'USPS (US Pos"
+          ],
+          "status": 500,
+          "title": "The process cannot access the file because it is being used by another process."
         },
         {
-          "ms": 17,
-          "ok": true,
+          "expected_text": ".header",
+          "ms": 9,
+          "ok": false,
           "path": "/Themes/DefaultClean/Content/css/styles.css",
-          "status": 200
+          "stack": [
+            "[IOException: The process cannot access the file because it is being used by another process.]",
+            "[IOException: ~\\AppData\\Local\\Temp\\Temporary_ASP.NET_Files\\root\\baf62fbd\\Nop.Plugin.Shipping.USPS.dll rename failed, cannot initialize plugin]",
+            "[Exception: Plugin 'USPS (US Postal Service)'. ~\\AppData\\Local\\Temp\\Temporary_ASP.NET_Files\\root\\baf62fbd\\Nop.Plugin.Shipping.USPS.dll rename failed, cannot initialize plugin]",
+            "[Exception: Plugin 'USPS (US Postal Service)'. ~\\AppData\\Local\\Temp\\Temporary_ASP.NET_Files\\root\\baf62fbd\\Nop.Plugin.Shipping.USPS.dll rename failed, cannot initialize plugin",
+            "[InvalidOperationException: The pre-application start initialization method Initialize on type Nop.Core.Plugins.PluginManager threw an exception with the following error message: Plugin 'USPS (US Post",
+            "[HttpException (0x80004005): The pre-application start initialization method Initialize on type Nop.Core.Plugins.PluginManager threw an exception with the following error message: Plugin 'USPS (US Pos"
+          ],
+          "status": 500,
+          "title": "The process cannot access the file because it is being used by another process."
         },
         {
-          "ms": 5,
-          "ok": true,
+          "expected_text": "nivoSlider",
+          "ms": 7,
+          "ok": false,
           "path": "/Plugins/Widgets.NivoSlider/Content/nivoslider/nivo-slider.css",
-          "status": 200
-        },
-        {
-          "ms": 5,
-          "ok": true,
-          "path": "/content/images/thumbs/0000020_build-your-own-computer_415.jpeg",
-          "status": 200
-        },
-        {
-          "ms": 46,
-          "ok": true,
-          "path": "/Plugins/Widgets.NivoSlider/Nop.Plugin.Widgets.NivoSlider.dll",
-          "status": 403
-        },
-        {
-          "method": "POST",
-          "ms": 117,
-          "ok": true,
-          "path": "/addproducttocart/details/4/1",
-          "status": 200
-        },
-        {
-          "ms": 194,
-          "ok": true,
-          "path": "/cart",
-          "status": 200
-        },
-        {
-          "method": "POST",
-          "ms": 55,
-          "ok": true,
-          "path": "/cart",
-          "status": 200
-        },
-        {
-          "method": "POST",
-          "ms": 96,
-          "ok": true,
-          "path": "/login",
-          "status": 302
-        },
-        {
-          "ms": 3304,
-          "ok": true,
-          "path": "/Admin/Category/Create",
-          "status": 200
-        },
-        {
-          "method": "POST",
-          "ms": 162,
-          "ok": true,
-          "path": "/Admin/Category/Create",
-          "status": 302
-        },
-        {
-          "method": "POST",
-          "ms": 105,
-          "ok": true,
-          "path": "/Admin/Category/List",
-          "status": 200
-        },
-        {
-          "ms": 129,
-          "ok": true,
-          "path": "/{sename}",
-          "status": 200
-        },
-        {
-          "ms": 86,
-          "ok": true,
-          "path": "/Admin/Category/Edit/{category}",
-          "status": 200
-        },
-        {
-          "method": "POST",
-          "ms": 83,
-          "ok": true,
-          "path": "/Admin/Category/Edit/{category}",
-          "status": 302
-        },
-        {
-          "ms": 89,
-          "ok": true,
-          "path": "/{sename}",
-          "status": 200
-        },
-        {
-          "method": "POST",
-          "ms": 76,
-          "ok": true,
-          "path": "/Admin/Category/Delete/{category}",
-          "status": 302
-        },
-        {
-          "ms": 85,
-          "ok": true,
-          "path": "/{sename}",
-          "status": 404
-        },
-        {
-          "ms": 28,
-          "ok": true,
-          "path": "/logout",
-          "status": 302
+          "stack": [
+            "[IOException: The process cannot access the file because it is being used by another process.]",
+            "[IOException: ~\\AppData\\Local\\Temp\\Temporary_ASP.NET_Files\\root\\baf62fbd\\Nop.Plugin.Shipping.USPS.dll rename failed, cannot initialize plugin]",
+            "[Exception: Plugin 'USPS (US Postal Service)'. ~\\AppData\\Local\\Temp\\Temporary_ASP.NET_Files\\root\\baf62fbd\\Nop.Plugin.Shipping.USPS.dll rename failed, cannot initialize plugin]",
+            "[Exception: Plugin 'USPS (US Postal Service)'. ~\\AppData\\Local\\Temp\\Temporary_ASP.NET_Files\\root\\baf62fbd\\Nop.Plugin.Shipping.USPS.dll rename failed, cannot initialize plugin",
+            "[InvalidOperationException: The pre-application start initialization method Initialize on type Nop.Core.Plugins.PluginManager threw an exception with the following error message: Plugin 'USPS (US Post",
+            "[HttpException (0x80004005): The pre-application start initialization method Initialize on type Nop.Core.Plugins.PluginManager threw an exception with the following error message: Plugin 'USPS (US Pos"
+          ],
+          "status": 500,
+          "title": "The process cannot access the file because it is being used by another process."
         },
         {
           "ms": 7,
+          "ok": false,
+          "path": "/content/images/thumbs/0000020_build-your-own-computer_415.jpeg",
+          "stack": [
+            "[IOException: The process cannot access the file because it is being used by another process.]",
+            "[IOException: ~\\AppData\\Local\\Temp\\Temporary_ASP.NET_Files\\root\\baf62fbd\\Nop.Plugin.Shipping.USPS.dll rename failed, cannot initialize plugin]",
+            "[Exception: Plugin 'USPS (US Postal Service)'. ~\\AppData\\Local\\Temp\\Temporary_ASP.NET_Files\\root\\baf62fbd\\Nop.Plugin.Shipping.USPS.dll rename failed, cannot initialize plugin]",
+            "[Exception: Plugin 'USPS (US Postal Service)'. ~\\AppData\\Local\\Temp\\Temporary_ASP.NET_Files\\root\\baf62fbd\\Nop.Plugin.Shipping.USPS.dll rename failed, cannot initialize plugin",
+            "[InvalidOperationException: The pre-application start initialization method Initialize on type Nop.Core.Plugins.PluginManager threw an exception with the following error message: Plugin 'USPS (US Post",
+            "[HttpException (0x80004005): The pre-application start initialization method Initialize on type Nop.Core.Plugins.PluginManager threw an exception with the following error message: Plugin 'USPS (US Pos"
+          ],
+          "status": 500,
+          "title": "The process cannot access the file because it is being used by another process."
+        },
+        {
+          "ms": 8,
+          "ok": false,
+          "path": "/Plugins/Widgets.NivoSlider/Nop.Plugin.Widgets.NivoSlider.dll",
+          "stack": [
+            "[IOException: The process cannot access the file because it is being used by another process.]",
+            "[IOException: ~\\AppData\\Local\\Temp\\Temporary_ASP.NET_Files\\root\\baf62fbd\\Nop.Plugin.Shipping.USPS.dll rename failed, cannot initialize plugin]",
+            "[Exception: Plugin 'USPS (US Postal Service)'. ~\\AppData\\Local\\Temp\\Temporary_ASP.NET_Files\\root\\baf62fbd\\Nop.Plugin.Shipping.USPS.dll rename failed, cannot initialize plugin]",
+            "[Exception: Plugin 'USPS (US Postal Service)'. ~\\AppData\\Local\\Temp\\Temporary_ASP.NET_Files\\root\\baf62fbd\\Nop.Plugin.Shipping.USPS.dll rename failed, cannot initialize plugin",
+            "[InvalidOperationException: The pre-application start initialization method Initialize on type Nop.Core.Plugins.PluginManager threw an exception with the following error message: Plugin 'USPS (US Post",
+            "[HttpException (0x80004005): The pre-application start initialization method Initialize on type Nop.Core.Plugins.PluginManager threw an exception with the following error message: Plugin 'USPS (US Pos"
+          ],
+          "status": 500,
+          "title": "The process cannot access the file because it is being used by another process."
+        },
+        {
+          "expected_text": "\"success\":true",
+          "method": "POST",
+          "ms": 18,
+          "ok": false,
+          "path": "/addproducttocart/details/4/1",
+          "stack": [
+            "[IOException: The process cannot access the file because it is being used by another process.]",
+            "[IOException: ~\\AppData\\Local\\Temp\\Temporary_ASP.NET_Files\\root\\baf62fbd\\Nop.Plugin.Shipping.USPS.dll rename failed, cannot initialize plugin]",
+            "[Exception: Plugin 'USPS (US Postal Service)'. ~\\AppData\\Local\\Temp\\Temporary_ASP.NET_Files\\root\\baf62fbd\\Nop.Plugin.Shipping.USPS.dll rename failed, cannot initialize plugin]",
+            "[Exception: Plugin 'USPS (US Postal Service)'. ~\\AppData\\Local\\Temp\\Temporary_ASP.NET_Files\\root\\baf62fbd\\Nop.Plugin.Shipping.USPS.dll rename failed, cannot initialize plugin",
+            "[InvalidOperationException: The pre-application start initialization method Initialize on type Nop.Core.Plugins.PluginManager threw an exception with the following error message: Plugin 'USPS (US Post",
+            "[HttpException (0x80004005): The pre-application start initialization method Initialize on type Nop.Core.Plugins.PluginManager threw an exception with the following error message: Plugin 'USPS (US Pos"
+          ],
+          "status": 500,
+          "title": "The process cannot access the file because it is being used by another process."
+        },
+        {
+          "expected_text": "Apple MacBook Pro 13-inch",
+          "ms": 8,
+          "not_captured": [
+            "item"
+          ],
+          "ok": false,
+          "path": "/cart",
+          "stack": [
+            "[IOException: The process cannot access the file because it is being used by another process.]",
+            "[IOException: ~\\AppData\\Local\\Temp\\Temporary_ASP.NET_Files\\root\\baf62fbd\\Nop.Plugin.Shipping.USPS.dll rename failed, cannot initialize plugin]",
+            "[Exception: Plugin 'USPS (US Postal Service)'. ~\\AppData\\Local\\Temp\\Temporary_ASP.NET_Files\\root\\baf62fbd\\Nop.Plugin.Shipping.USPS.dll rename failed, cannot initialize plugin]",
+            "[Exception: Plugin 'USPS (US Postal Service)'. ~\\AppData\\Local\\Temp\\Temporary_ASP.NET_Files\\root\\baf62fbd\\Nop.Plugin.Shipping.USPS.dll rename failed, cannot initialize plugin",
+            "[InvalidOperationException: The pre-application start initialization method Initialize on type Nop.Core.Plugins.PluginManager threw an exception with the following error message: Plugin 'USPS (US Post",
+            "[HttpException (0x80004005): The pre-application start initialization method Initialize on type Nop.Core.Plugins.PluginManager threw an exception with the following error message: Plugin 'USPS (US Pos"
+          ],
+          "status": 500,
+          "title": "The process cannot access the file because it is being used by another process."
+        },
+        {
+          "expected_text": "Your Shopping Cart is empty!",
+          "method": "POST",
+          "ms": 5,
+          "ok": false,
+          "path": "/cart",
+          "stack": [
+            "[IOException: The process cannot access the file because it is being used by another process.]",
+            "[IOException: ~\\AppData\\Local\\Temp\\Temporary_ASP.NET_Files\\root\\baf62fbd\\Nop.Plugin.Shipping.USPS.dll rename failed, cannot initialize plugin]",
+            "[Exception: Plugin 'USPS (US Postal Service)'. ~\\AppData\\Local\\Temp\\Temporary_ASP.NET_Files\\root\\baf62fbd\\Nop.Plugin.Shipping.USPS.dll rename failed, cannot initialize plugin]",
+            "[Exception: Plugin 'USPS (US Postal Service)'. ~\\AppData\\Local\\Temp\\Temporary_ASP.NET_Files\\root\\baf62fbd\\Nop.Plugin.Shipping.USPS.dll rename failed, cannot initialize plugin",
+            "[InvalidOperationException: The pre-application start initialization method Initialize on type Nop.Core.Plugins.PluginManager threw an exception with the following error message: Plugin 'USPS (US Post",
+            "[HttpException (0x80004005): The pre-application start initialization method Initialize on type Nop.Core.Plugins.PluginManager threw an exception with the following error message: Plugin 'USPS (US Pos"
+          ],
+          "status": 500,
+          "title": "The process cannot access the file because it is being used by another process."
+        },
+        {
+          "method": "POST",
+          "ms": 4,
+          "ok": false,
+          "path": "/login",
+          "stack": [
+            "[IOException: The process cannot access the file because it is being used by another process.]",
+            "[IOException: ~\\AppData\\Local\\Temp\\Temporary_ASP.NET_Files\\root\\baf62fbd\\Nop.Plugin.Shipping.USPS.dll rename failed, cannot initialize plugin]",
+            "[Exception: Plugin 'USPS (US Postal Service)'. ~\\AppData\\Local\\Temp\\Temporary_ASP.NET_Files\\root\\baf62fbd\\Nop.Plugin.Shipping.USPS.dll rename failed, cannot initialize plugin]",
+            "[Exception: Plugin 'USPS (US Postal Service)'. ~\\AppData\\Local\\Temp\\Temporary_ASP.NET_Files\\root\\baf62fbd\\Nop.Plugin.Shipping.USPS.dll rename failed, cannot initialize plugin",
+            "[InvalidOperationException: The pre-application start initialization method Initialize on type Nop.Core.Plugins.PluginManager threw an exception with the following error message: Plugin 'USPS (US Post",
+            "[HttpException (0x80004005): The pre-application start initialization method Initialize on type Nop.Core.Plugins.PluginManager threw an exception with the following error message: Plugin 'USPS (US Pos"
+          ],
+          "status": 500,
+          "title": "The process cannot access the file because it is being used by another process."
+        },
+        {
+          "expected_text": "id=\"category-form\"",
+          "ms": 4,
+          "not_captured": [
+            "token"
+          ],
+          "ok": false,
+          "path": "/Admin/Category/Create",
+          "stack": [
+            "[IOException: The process cannot access the file because it is being used by another process.]",
+            "[IOException: ~\\AppData\\Local\\Temp\\Temporary_ASP.NET_Files\\root\\baf62fbd\\Nop.Plugin.Shipping.USPS.dll rename failed, cannot initialize plugin]",
+            "[Exception: Plugin 'USPS (US Postal Service)'. ~\\AppData\\Local\\Temp\\Temporary_ASP.NET_Files\\root\\baf62fbd\\Nop.Plugin.Shipping.USPS.dll rename failed, cannot initialize plugin]",
+            "[Exception: Plugin 'USPS (US Postal Service)'. ~\\AppData\\Local\\Temp\\Temporary_ASP.NET_Files\\root\\baf62fbd\\Nop.Plugin.Shipping.USPS.dll rename failed, cannot initialize plugin",
+            "[InvalidOperationException: The pre-application start initialization method Initialize on type Nop.Core.Plugins.PluginManager threw an exception with the following error message: Plugin 'USPS (US Post",
+            "[HttpException (0x80004005): The pre-application start initialization method Initialize on type Nop.Core.Plugins.PluginManager threw an exception with the following error message: Plugin 'USPS (US Pos"
+          ],
+          "status": 500,
+          "title": "The process cannot access the file because it is being used by another process."
+        },
+        {
+          "method": "POST",
+          "ms": 4,
+          "ok": false,
+          "path": "/Admin/Category/Create",
+          "stack": [
+            "[IOException: The process cannot access the file because it is being used by another process.]",
+            "[IOException: ~\\AppData\\Local\\Temp\\Temporary_ASP.NET_Files\\root\\baf62fbd\\Nop.Plugin.Shipping.USPS.dll rename failed, cannot initialize plugin]",
+            "[Exception: Plugin 'USPS (US Postal Service)'. ~\\AppData\\Local\\Temp\\Temporary_ASP.NET_Files\\root\\baf62fbd\\Nop.Plugin.Shipping.USPS.dll rename failed, cannot initialize plugin]",
+            "[Exception: Plugin 'USPS (US Postal Service)'. ~\\AppData\\Local\\Temp\\Temporary_ASP.NET_Files\\root\\baf62fbd\\Nop.Plugin.Shipping.USPS.dll rename failed, cannot initialize plugin",
+            "[InvalidOperationException: The pre-application start initialization method Initialize on type Nop.Core.Plugins.PluginManager threw an exception with the following error message: Plugin 'USPS (US Post",
+            "[HttpException (0x80004005): The pre-application start initialization method Initialize on type Nop.Core.Plugins.PluginManager threw an exception with the following error message: Plugin 'USPS (US Pos"
+          ],
+          "status": 500,
+          "title": "The process cannot access the file because it is being used by another process."
+        },
+        {
+          "expected_text": "\"Name\":\"Smoke Probe Category\"",
+          "method": "POST",
+          "ms": 4,
+          "not_captured": [
+            "category",
+            "sename"
+          ],
+          "ok": false,
+          "path": "/Admin/Category/List",
+          "stack": [
+            "[IOException: The process cannot access the file because it is being used by another process.]",
+            "[IOException: ~\\AppData\\Local\\Temp\\Temporary_ASP.NET_Files\\root\\baf62fbd\\Nop.Plugin.Shipping.USPS.dll rename failed, cannot initialize plugin]",
+            "[Exception: Plugin 'USPS (US Postal Service)'. ~\\AppData\\Local\\Temp\\Temporary_ASP.NET_Files\\root\\baf62fbd\\Nop.Plugin.Shipping.USPS.dll rename failed, cannot initialize plugin]",
+            "[Exception: Plugin 'USPS (US Postal Service)'. ~\\AppData\\Local\\Temp\\Temporary_ASP.NET_Files\\root\\baf62fbd\\Nop.Plugin.Shipping.USPS.dll rename failed, cannot initialize plugin",
+            "[InvalidOperationException: The pre-application start initialization method Initialize on type Nop.Core.Plugins.PluginManager threw an exception with the following error message: Plugin 'USPS (US Post",
+            "[HttpException (0x80004005): The pre-application start initialization method Initialize on type Nop.Core.Plugins.PluginManager threw an exception with the following error message: Plugin 'USPS (US Pos"
+          ],
+          "status": 500,
+          "title": "The process cannot access the file because it is being used by another process."
+        },
+        {
+          "expected_text": "Made by the smoke test",
+          "ms": 5,
+          "ok": false,
+          "path": "/{sename}",
+          "stack": [
+            "[IOException: The process cannot access the file because it is being used by another process.]",
+            "[IOException: ~\\AppData\\Local\\Temp\\Temporary_ASP.NET_Files\\root\\baf62fbd\\Nop.Plugin.Shipping.USPS.dll rename failed, cannot initialize plugin]",
+            "[Exception: Plugin 'USPS (US Postal Service)'. ~\\AppData\\Local\\Temp\\Temporary_ASP.NET_Files\\root\\baf62fbd\\Nop.Plugin.Shipping.USPS.dll rename failed, cannot initialize plugin]",
+            "[Exception: Plugin 'USPS (US Postal Service)'. ~\\AppData\\Local\\Temp\\Temporary_ASP.NET_Files\\root\\baf62fbd\\Nop.Plugin.Shipping.USPS.dll rename failed, cannot initialize plugin",
+            "[InvalidOperationException: The pre-application start initialization method Initialize on type Nop.Core.Plugins.PluginManager threw an exception with the following error message: Plugin 'USPS (US Post",
+            "[HttpException (0x80004005): The pre-application start initialization method Initialize on type Nop.Core.Plugins.PluginManager threw an exception with the following error message: Plugin 'USPS (US Pos"
+          ],
+          "status": 500,
+          "title": "The process cannot access the file because it is being used by another process."
+        },
+        {
+          "expected_text": "Smoke Probe Category",
+          "ms": 4,
+          "not_captured": [
+            "token"
+          ],
+          "ok": false,
+          "path": "/Admin/Category/Edit/{category}",
+          "stack": [
+            "[IOException: The process cannot access the file because it is being used by another process.]",
+            "[IOException: ~\\AppData\\Local\\Temp\\Temporary_ASP.NET_Files\\root\\baf62fbd\\Nop.Plugin.Shipping.USPS.dll rename failed, cannot initialize plugin]",
+            "[Exception: Plugin 'USPS (US Postal Service)'. ~\\AppData\\Local\\Temp\\Temporary_ASP.NET_Files\\root\\baf62fbd\\Nop.Plugin.Shipping.USPS.dll rename failed, cannot initialize plugin]",
+            "[Exception: Plugin 'USPS (US Postal Service)'. ~\\AppData\\Local\\Temp\\Temporary_ASP.NET_Files\\root\\baf62fbd\\Nop.Plugin.Shipping.USPS.dll rename failed, cannot initialize plugin",
+            "[InvalidOperationException: The pre-application start initialization method Initialize on type Nop.Core.Plugins.PluginManager threw an exception with the following error message: Plugin 'USPS (US Post",
+            "[HttpException (0x80004005): The pre-application start initialization method Initialize on type Nop.Core.Plugins.PluginManager threw an exception with the following error message: Plugin 'USPS (US Pos"
+          ],
+          "status": 500,
+          "title": "The process cannot access the file because it is being used by another process."
+        },
+        {
+          "method": "POST",
+          "ms": 3,
+          "ok": false,
+          "path": "/Admin/Category/Edit/{category}",
+          "stack": [
+            "[IOException: The process cannot access the file because it is being used by another process.]",
+            "[IOException: ~\\AppData\\Local\\Temp\\Temporary_ASP.NET_Files\\root\\baf62fbd\\Nop.Plugin.Shipping.USPS.dll rename failed, cannot initialize plugin]",
+            "[Exception: Plugin 'USPS (US Postal Service)'. ~\\AppData\\Local\\Temp\\Temporary_ASP.NET_Files\\root\\baf62fbd\\Nop.Plugin.Shipping.USPS.dll rename failed, cannot initialize plugin]",
+            "[Exception: Plugin 'USPS (US Postal Service)'. ~\\AppData\\Local\\Temp\\Temporary_ASP.NET_Files\\root\\baf62fbd\\Nop.Plugin.Shipping.USPS.dll rename failed, cannot initialize plugin",
+            "[InvalidOperationException: The pre-application start initialization method Initialize on type Nop.Core.Plugins.PluginManager threw an exception with the following error message: Plugin 'USPS (US Post",
+            "[HttpException (0x80004005): The pre-application start initialization method Initialize on type Nop.Core.Plugins.PluginManager threw an exception with the following error message: Plugin 'USPS (US Pos"
+          ],
+          "status": 500,
+          "title": "The process cannot access the file because it is being used by another process."
+        },
+        {
+          "expected_text": "Edited by the smoke test",
+          "ms": 3,
+          "ok": false,
+          "path": "/{sename}",
+          "stack": [
+            "[IOException: The process cannot access the file because it is being used by another process.]",
+            "[IOException: ~\\AppData\\Local\\Temp\\Temporary_ASP.NET_Files\\root\\baf62fbd\\Nop.Plugin.Shipping.USPS.dll rename failed, cannot initialize plugin]",
+            "[Exception: Plugin 'USPS (US Postal Service)'. ~\\AppData\\Local\\Temp\\Temporary_ASP.NET_Files\\root\\baf62fbd\\Nop.Plugin.Shipping.USPS.dll rename failed, cannot initialize plugin]",
+            "[Exception: Plugin 'USPS (US Postal Service)'. ~\\AppData\\Local\\Temp\\Temporary_ASP.NET_Files\\root\\baf62fbd\\Nop.Plugin.Shipping.USPS.dll rename failed, cannot initialize plugin",
+            "[InvalidOperationException: The pre-application start initialization method Initialize on type Nop.Core.Plugins.PluginManager threw an exception with the following error message: Plugin 'USPS (US Post",
+            "[HttpException (0x80004005): The pre-application start initialization method Initialize on type Nop.Core.Plugins.PluginManager threw an exception with the following error message: Plugin 'USPS (US Pos"
+          ],
+          "status": 500,
+          "title": "The process cannot access the file because it is being used by another process."
+        },
+        {
+          "method": "POST",
+          "ms": 4,
+          "ok": false,
+          "path": "/Admin/Category/Delete/{category}",
+          "stack": [
+            "[IOException: The process cannot access the file because it is being used by another process.]",
+            "[IOException: ~\\AppData\\Local\\Temp\\Temporary_ASP.NET_Files\\root\\baf62fbd\\Nop.Plugin.Shipping.USPS.dll rename failed, cannot initialize plugin]",
+            "[Exception: Plugin 'USPS (US Postal Service)'. ~\\AppData\\Local\\Temp\\Temporary_ASP.NET_Files\\root\\baf62fbd\\Nop.Plugin.Shipping.USPS.dll rename failed, cannot initialize plugin]",
+            "[Exception: Plugin 'USPS (US Postal Service)'. ~\\AppData\\Local\\Temp\\Temporary_ASP.NET_Files\\root\\baf62fbd\\Nop.Plugin.Shipping.USPS.dll rename failed, cannot initialize plugin",
+            "[InvalidOperationException: The pre-application start initialization method Initialize on type Nop.Core.Plugins.PluginManager threw an exception with the following error message: Plugin 'USPS (US Post",
+            "[HttpException (0x80004005): The pre-application start initialization method Initialize on type Nop.Core.Plugins.PluginManager threw an exception with the following error message: Plugin 'USPS (US Pos"
+          ],
+          "status": 500,
+          "title": "The process cannot access the file because it is being used by another process."
+        },
+        {
+          "ms": 3,
+          "ok": false,
+          "path": "/{sename}",
+          "stack": [
+            "[IOException: The process cannot access the file because it is being used by another process.]",
+            "[IOException: ~\\AppData\\Local\\Temp\\Temporary_ASP.NET_Files\\root\\baf62fbd\\Nop.Plugin.Shipping.USPS.dll rename failed, cannot initialize plugin]",
+            "[Exception: Plugin 'USPS (US Postal Service)'. ~\\AppData\\Local\\Temp\\Temporary_ASP.NET_Files\\root\\baf62fbd\\Nop.Plugin.Shipping.USPS.dll rename failed, cannot initialize plugin]",
+            "[Exception: Plugin 'USPS (US Postal Service)'. ~\\AppData\\Local\\Temp\\Temporary_ASP.NET_Files\\root\\baf62fbd\\Nop.Plugin.Shipping.USPS.dll rename failed, cannot initialize plugin",
+            "[InvalidOperationException: The pre-application start initialization method Initialize on type Nop.Core.Plugins.PluginManager threw an exception with the following error message: Plugin 'USPS (US Post",
+            "[HttpException (0x80004005): The pre-application start initialization method Initialize on type Nop.Core.Plugins.PluginManager threw an exception with the following error message: Plugin 'USPS (US Pos"
+          ],
+          "status": 500,
+          "title": "The process cannot access the file because it is being used by another process."
+        },
+        {
+          "ms": 4,
+          "ok": false,
+          "path": "/logout",
+          "stack": [
+            "[IOException: The process cannot access the file because it is being used by another process.]",
+            "[IOException: ~\\AppData\\Local\\Temp\\Temporary_ASP.NET_Files\\root\\baf62fbd\\Nop.Plugin.Shipping.USPS.dll rename failed, cannot initialize plugin]",
+            "[Exception: Plugin 'USPS (US Postal Service)'. ~\\AppData\\Local\\Temp\\Temporary_ASP.NET_Files\\root\\baf62fbd\\Nop.Plugin.Shipping.USPS.dll rename failed, cannot initialize plugin]",
+            "[Exception: Plugin 'USPS (US Postal Service)'. ~\\AppData\\Local\\Temp\\Temporary_ASP.NET_Files\\root\\baf62fbd\\Nop.Plugin.Shipping.USPS.dll rename failed, cannot initialize plugin",
+            "[InvalidOperationException: The pre-application start initialization method Initialize on type Nop.Core.Plugins.PluginManager threw an exception with the following error message: Plugin 'USPS (US Post",
+            "[HttpException (0x80004005): The pre-application start initialization method Initialize on type Nop.Core.Plugins.PluginManager threw an exception with the following error message: Plugin 'USPS (US Pos"
+          ],
+          "status": 500,
+          "title": "The process cannot access the file because it is being used by another process."
+        },
+        {
+          "ms": 11,
           "ok": true,
           "path": "/web.config",
           "status": 404
         },
         {
-          "ms": 2,
+          "ms": 3,
           "ok": true,
           "path": "/App_Data/",
           "status": 404
         },
         {
-          "ms": 1,
+          "ms": 2,
           "ok": true,
           "path": "/Global.asax.cs",
           "status": 404
         },
         {
-          "ms": 1,
+          "ms": 2,
           "ok": true,
           "path": "/obj/",
           "status": 404
         },
         {
-          "ms": 1,
+          "ms": 2,
           "ok": true,
           "path": "/packages.config",
           "status": 404
         },
         {
-          "ms": 2,
+          "ms": 3,
           "ok": true,
           "path": "/bin_dotnet/Nop.Web.dll",
           "status": 404
         },
         {
-          "ms": 1,
+          "ms": 2,
           "ok": true,
           "path": "/bin_dotnet/webforcore-host/webforcore-host.dll",
           "status": 404
         }
       ],
       "log": "apps\\nopcommerce-3.90\\logs.windows\\server.log",
-      "status": "pass",
-      "summary": "37/37 probes"
+      "status": "fail",
+      "summary": "7/37 probes"
     }
   }
 }

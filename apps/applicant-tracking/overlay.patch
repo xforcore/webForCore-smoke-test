@@ -830,7 +830,7 @@ index 70da1d2..445fb0d 100644
 -    <Content Include="Scripts\jquery-1.10.2.min.map" />
 +    <!-- webForCore-thirdparty 0.4.0: WebActivatorEx's start methods run (the original package's never do,
 +         webForCore#21); it wins over the original that the app's packages bring. -->
-+    <PackageReference Include="webForCore.WebActivatorEx" Version="0.7.0" />
++    <PackageReference Include="webForCore.WebActivatorEx" Version="0.8.0" />
    </ItemGroup>
 -  <ItemGroup>
 -    <ProjectReference Include="..\ApplicantTracking.Data\ApplicantTracking.Data.csproj">

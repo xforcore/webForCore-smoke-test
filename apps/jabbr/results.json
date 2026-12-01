@@ -31,7 +31,7 @@
       ]
     },
     "build": {
-      "at": "2026-11-29T16:30:17+00:00",
+      "at": "2026-11-29T19:54:50+00:00",
       "error_count": 0,
       "errors": [],
       "log": "apps/jabbr/logs/build.log",
@@ -41,17 +41,17 @@
       "webforcore": "packages 0.10.2"
     },
     "fetch": {
-      "at": "2026-11-29T16:30:05+00:00",
+      "at": "2026-11-29T19:54:38+00:00",
       "commit": "eb5b4e2f1e5bdbb1ea91230f1884716170a6976d",
       "overlay": true,
       "status": "pass"
     },
     "smoke": {
-      "at": "2026-11-29T16:30:36+00:00",
+      "at": "2026-11-29T19:55:10+00:00",
       "checks": [
         {
           "expected_text": "JabbR",
-          "ms": 243,
+          "ms": 197,
           "ok": false,
           "path": "/",
           "stack": [
@@ -95,7 +95,7 @@
         },
         {
           "expected_text": "password",
-          "ms": 152,
+          "ms": 107,
           "ok": false,
           "path": "/account/login",
           "stack": [
@@ -139,7 +139,7 @@
         },
         {
           "expected_text": "$.hubConnection",
-          "ms": 172,
+          "ms": 145,
           "ok": false,
           "path": "/signalr/hubs",
           "stack": [
@@ -182,7 +182,7 @@
           "title": "Method not found: 'System.String System.AppDomainSetup.get_PrivateBinPathProbe()'."
         },
         {
-          "ms": 131,
+          "ms": 112,
           "ok": false,
           "path": "/Content/images/big-logo.png",
           "stack": [
@@ -226,7 +226,7 @@
         },
         {
           "method": "POST",
-          "ms": 135,
+          "ms": 102,
           "ok": false,
           "path": "/account/login",
           "stack": [
@@ -275,7 +275,7 @@
           "status": 404
         },
         {
-          "ms": 2,
+          "ms": 3,
           "ok": true,
           "path": "/App_Data/",
           "status": 404
@@ -305,7 +305,7 @@
           "status": 404
         },
         {
-          "ms": 2,
+          "ms": 1,
           "ok": true,
           "path": "/bin_dotnet/webforcore-host/webforcore-host.dll",
           "status": 404

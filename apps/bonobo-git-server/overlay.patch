@@ -782,7 +782,7 @@ index ad78e85..600822a 100644
 -    <EmbeddedResource Include="App_GlobalResources\Resources.zh-TW.resx" />
 +    <!-- webForCore-thirdparty 0.4.0: WebActivatorEx's start methods run (the original package's never do,
 +         webForCore#21); it wins over the original that the app's packages bring. -->
-+    <PackageReference Include="webForCore.WebActivatorEx" Version="0.7.0" />
++    <PackageReference Include="webForCore.WebActivatorEx" Version="0.8.0" />
    </ItemGroup>
 -  <ItemGroup>
 -    <Folder Include="App_Data\Recovery\" />

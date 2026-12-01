@@ -2239,7 +2239,7 @@ index 69f6fb39b4..3ac72d5a60 100644
 -    <None Include="packages.config" />
 +    <!-- The app's own libraries. -->
 +    <!-- AutoMapper 3.3.1 doesn't run on .NET (F22): its static API on AutoMapper 12, from webForCore-thirdparty. -->
-+    <PackageReference Include="webForCore.AutoMapperLegacy" Version="0.7.0" />
++    <PackageReference Include="webForCore.AutoMapperLegacy" Version="0.8.0" />
 +    <PackageReference Include="ClientDependency" Version="1.9.9" />
 +    <PackageReference Include="HtmlAgilityPack" Version="1.8.8" />
 +    <PackageReference Include="ImageProcessor" Version="2.7.0.100" />
@@ -5088,7 +5088,7 @@ index ff05f9b475..1bc7798c4b 100644
 +    <!-- The app's own libraries (without Microsoft.CodeAnalysis 1.0, which was there for the DotNetCompilerPlatform
 +         compiler, and MSBuild.Microsoft.VisualStudio.Web.targets: webForCore brings its compiler, the SDK its targets). -->
 +    <!-- AutoMapper 3.3.1 doesn't run on .NET (F22): its static API on AutoMapper 12, from webForCore-thirdparty. -->
-+    <PackageReference Include="webForCore.AutoMapperLegacy" Version="0.7.0" />
++    <PackageReference Include="webForCore.AutoMapperLegacy" Version="0.8.0" />
 +    <PackageReference Include="ClientDependency" Version="1.9.9" />
 +    <PackageReference Include="ClientDependency-Mvc5" Version="1.9.3" />
 +    <PackageReference Include="dotless" Version="1.5.2" />
@@ -8651,7 +8651,7 @@ index c110391d91..f28e3dbba8 100644
 -    </WebReferenceUrl>
 +    <!-- The app's own libraries. -->
 +    <!-- AutoMapper 3.3.1 doesn't run on .NET (F22): its static API on AutoMapper 12, from webForCore-thirdparty. -->
-+    <PackageReference Include="webForCore.AutoMapperLegacy" Version="0.7.0" />
++    <PackageReference Include="webForCore.AutoMapperLegacy" Version="0.8.0" />
 +    <PackageReference Include="ClientDependency" Version="1.9.9" />
 +    <PackageReference Include="dotless" Version="1.5.2" />
 +    <PackageReference Include="Examine" Version="0.1.90" />
@@ -12166,7 +12166,7 @@ index aef9f365ad..263490e257 100644
 +  <ItemGroup>
 +    <!-- The app's own libraries. -->
 +    <!-- AutoMapper 3.3.1 doesn't run on .NET (F22): its static API on AutoMapper 12, from webForCore-thirdparty. -->
-+    <PackageReference Include="webForCore.AutoMapperLegacy" Version="0.7.0" />
++    <PackageReference Include="webForCore.AutoMapperLegacy" Version="0.8.0" />
 +  </ItemGroup>
 +
 +  <ItemGroup>

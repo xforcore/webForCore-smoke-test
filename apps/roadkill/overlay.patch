@@ -2570,7 +2570,7 @@ index 00fdc71..e5a1ac7 100644
 +  <ItemGroup>
 +    <!-- webForCore-thirdparty 0.4.0: WebActivatorEx's start methods run (the original package's never do,
 +         webForCore#21); it wins over the original that the app's packages bring. -->
-+    <PackageReference Include="webForCore.WebActivatorEx" Version="0.7.0" />
++    <PackageReference Include="webForCore.WebActivatorEx" Version="0.8.0" />
 +  </ItemGroup>
 +
 +</Project>
