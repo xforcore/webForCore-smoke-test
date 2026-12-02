@@ -31,9 +31,9 @@ also_build = [
 ]
 kinds = ["mvc"]
 licence = "nopCommerce Public License 3.0 (GPL-3.0 with an attribution term)"
-status = "blocked"
+status = "migrated"
 needs = ["mssql"]
-notes = "Blocked: Windows fails intermittently (F89). webForCore 0.9.0, with the administration and all 20 plugins: 37/37 on Linux (F86 and F88 fixed), including verbs (cart add/remove, admin log-in, category create/edit/delete); on Windows 37/37 in CI runs 42025207546 and 42032474244, 7/37 in 42027500654 (F89: the plugin manager can't rename a plugin DLL in the compilation folder). AutoMapper 12 (F22), LangVersion 7.3 (F83), DynamicDirectory (F84), System.Linq.Dynamic.Core (F85)."
+notes = "webForCore 0.10.4, with the administration and all 20 plugins: passes all probes, 37/37 on Linux and Windows, in round 0.10.4 (CI run 46972020266) and three more runs (46977350518, 46979772975, 46982343381), including verbs (cart add/remove, admin log-in, category create/edit/delete). F89 (Windows: the plugin manager couldn't rename a plugin DLL the previous worker had loaded) fixed in webForCore 0.10.4 (#241). AutoMapper 12 (F22), LangVersion 7.3 (F83), DynamicDirectory (F84), System.Linq.Dynamic.Core (F85)."
 
 # nopCommerce's install wizard: SQL Server, an existing (empty) database given as a connection string, with the
 # sample data. It installs every plugin in the site's Plugins folder, then restarts the application.

@@ -156,7 +156,7 @@ Repro sites are small enough to paste: a `Program.cs` as in
 | [F86](#f86) | Linux: a static file in another case is 404 until requested once in its own case, then 200 in any case (fixed in 0.9.0) | webForCore bug | nopcommerce-3.90 | [#140](https://github.com/xforcore/webForCore/issues/140) |
 | [F87](#f87) | `System.Web.Optimization` and `WebGrease` don't have Microsoft's identities: BundleTransformer fails with CS0012 (fixed in 0.9.0) | webForCore bug | smartstorenet | [#141](https://github.com/xforcore/webForCore/issues/141) |
 | [F88](#f88) | The same as F92: one inotify instance per watched folder; nopCommerce takes more than 50 of the user's 128 (fixed in 0.9.0) | webForCore bug | nopcommerce-3.90 | [#152](https://github.com/xforcore/webForCore/issues/152) |
-| [F89](#f89) | Windows, intermittent: nopCommerce's plugin manager can't replace a plugin copy in the compilation folder at start ("rename failed") | app/environment | nopcommerce-3.90 | – |
+| [F89](#f89) | Windows, intermittent: nopCommerce's plugin manager can't replace a plugin copy in the compilation folder at start ("rename failed") (fixed in 0.10.4) | webForCore bug | nopcommerce-3.90 | [#241](https://github.com/xforcore/webForCore/issues/241) |
 | [F90](#f90) | The parameterless crypto factories (`KeyedHashAlgorithm.Create()`, `HashAlgorithm.Create()`, ...) throw on .NET | guide gap | kooboo-cms | [#151](https://github.com/xforcore/webForCore/issues/151) |
 | [F91](#f91) | DotNetZip 1.9 (`Ionic.Zip.Reduced`) can't extract on Linux | app/environment | kooboo-cms | - |
 | [F92](#f92) | Linux: every watched directory is an inotify instance on .NET 10; Kooboo's worker alone takes 48+ of the default 128 (fixed in 0.9.0) | webForCore bug | kooboo-cms (umbraco-8: 20) | [#152](https://github.com/xforcore/webForCore/issues/152) |
@@ -1903,6 +1903,16 @@ which copies the same way on IIS). Found on 0.8.0 (Windows, CI), with nopCommerc
   locked plugin files there, and the rename is its workaround).
 - **Round 0.9.0:** still there: 37/37 in Windows runs 42025207546 and 42032474244, 7/37 in 42027500654 (`Nop.Plugin.Shipping.FixedOrByWeight.dll`
   this time).
+- **Cause (found for xforcore/webForCore#241, Dec 2026):** not an antivirus scan, and a webForCore difference after all. On
+  Windows, .NET keeps an assembly it loaded from a path open without delete sharing, so the file can't be renamed while
+  the process runs; .NET Framework let a loaded DLL be renamed, which is what nopCommerce's workaround relies on.
+  Setup's install restarts the application, and webforcore-host starts the next worker while the old one, which loaded
+  the plugin copies, is still running: the new worker's rename failed whenever the old one hadn't exited yet. webForCore's
+  Host.Tests reproduced it on Windows every time (a worker couldn't even rename a copy it had loaded itself).
+- **Fixed in webForCore 0.10.4** (xforcore/webForCore#246): on Windows, an assembly the resolver finds in the compilation
+  folder is loaded from a copy in a folder of the worker's own, as ASP.NET's shadow copying left those files free.
+  Round 0.10.4: 37/37 on Windows in CI run 46972020266 and in three more runs (46977350518, 46979772975, 46982343381);
+  nopcommerce-3.90 is migrated.
 
 ## F90
 
