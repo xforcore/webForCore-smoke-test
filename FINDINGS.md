@@ -2290,6 +2290,8 @@ of System.CodeDom's provider (F117).
 
 **C1 CMS's core needs LINQ to SQL, even with its XML data store, and hosts a WCF REST service.** Documented gap
 (`docs/NAMESPACES.md`: LINQ to SQL, WCF hosting). Not raised. Found on 0.8.0.
+- **Update (webForCore 0.10.0):** LINQ to SQL runs on webForCore (webForCore#142), so of this finding only WCF REST
+  hosting is left; `assess` lists LINQ to SQL as a notice, not a blocker. C1 is still blocked by F116.
 
 - **Apps:** composite-c1. Behind F116's errors, `Composite.dll` has 10 more files that don't build:
   - LINQ to SQL (`System.Data.Linq`): the SQL Server data provider (`MSSqlServerDataProvider`, expected), but also the

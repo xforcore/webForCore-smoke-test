@@ -83,7 +83,6 @@ static class Wfc
     [
         ("windows-auth", new(@"mode=""Windows""|WindowsIdentity|WindowsPrincipal|<identity\s+impersonate")),
         ("wcf-hosting", new(@"ServiceHost\b|<system\.serviceModel>(?:(?!</system\.serviceModel>)[\s\S])*?<services>")),
-        ("linq-to-sql", new(@"System\.Data\.Linq|LinqDataSource")),
         // EF 1-4's ObjectContext (System.Data.Objects); EF 6's (System.Data.Entity.Core.Objects) runs on .NET.
         ("ef-objectcontext", new(@"System\.Data\.Objects\b|EntityDataSource")),
         ("web-references", new(@"App_WebReferences")),
@@ -99,6 +98,9 @@ static class Wfc
     [
         ("binaryformatter", new(@"(?<!Formatters\.Binary\.)\bnew BinaryFormatter\b|System\.Runtime\.Serialization\.Formatters\.Binary")),
         ("smtpclient-config", new(@"new SmtpClient\(\s*\)")),
+        // LINQ to SQL runs from webForCore 0.10.0 (webForCore#142, with LinqDataSource and Dynamic Data's provider);
+        // generated SQL has the platform's newline (F157). A blocker up to round 0.10.0.
+        ("linq-to-sql", new(@"System\.Data\.Linq|LinqDataSource")),
     ];
     static readonly HashSet<string> Scanned = [".cs", ".vb", ".aspx", ".ascx", ".master", ".asax", ".ashx", ".asmx", ".cshtml", ".vbhtml", ".config", ".svc"];
 

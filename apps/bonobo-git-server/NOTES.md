@@ -93,8 +93,9 @@ the resolver from `Global.asax`, so it passed without it).
   ends, so no clone, fetch or push can start. Before that, some requests fail first in the app itself: it writes a
   `\0` to the standard input of `git upload-pack --advertise-refs`, which may have exited already (a broken pipe,
   Bonobo's own race). The upload-pack POST, which writes nothing before turning buffering off, works.
-- **Windows:** `GitPath` is `/usr/bin/git` in the overlay (the app ships a Windows `git.exe` in `App_Data/Git`, which
-  can't run on Linux), so on Windows the git probes can't start git either (app/environment).
+- **Windows:** `GitPath` stays the app's own `~\App_Data\Git\git.exe` (Git for Windows, in the repository); the
+  overlay's `Global.asax.cs` uses the system's `/usr/bin/git` only off Windows. Up to round 0.10.2 the overlay set
+  `/usr/bin/git` in Web.config for both, so on Windows the two git probes couldn't start git (32/34).
 - **Results:** 33/34 on Linux (10 before): all but `info/refs`; 32/34 on Windows.
 
 **CI (round 0.9.0, run 42029051731, both attempts):** 33/34 on Linux, 32/34 on Windows (Windows also fails the upload-pack POST: `GitPath` is `/usr/bin/git`).

@@ -1,5 +1,5 @@
 diff --git a/Bonobo.Git.Server/Bonobo.Git.Server.csproj b/Bonobo.Git.Server/Bonobo.Git.Server.csproj
-index ad78e85..600822a 100644
+index ad78e85..88776cd 100644
 --- a/Bonobo.Git.Server/Bonobo.Git.Server.csproj
 +++ b/Bonobo.Git.Server/Bonobo.Git.Server.csproj
 @@ -1,775 +1,81 @@
@@ -1630,6 +1630,20 @@ index 0000000..ad78e85
 +  <Import Project="..\packages\System.Data.SQLite.Core.1.0.104.0\build\net46\System.Data.SQLite.Core.targets" Condition="Exists('..\packages\System.Data.SQLite.Core.1.0.104.0\build\net46\System.Data.SQLite.Core.targets')" />
 +</Project>
 \ No newline at end of file
+diff --git a/Bonobo.Git.Server/Global.asax.cs b/Bonobo.Git.Server/Global.asax.cs
+index fbdf2c0..5944778 100644
+--- a/Bonobo.Git.Server/Global.asax.cs
++++ b/Bonobo.Git.Server/Global.asax.cs
+@@ -179,7 +179,8 @@ private static void RegisterDependencyResolver()
+             container.RegisterInstance(
+                 new GitServiceExecutorParams()
+                 {
+-                    GitPath = GetRootPath(ConfigurationManager.AppSettings["GitPath"]),
++                    // Migration: App_Data\Git is Git for Windows (in the repository), so only on Windows; elsewhere, the system's git.
++                    GitPath = OperatingSystem.IsWindows() ? GetRootPath(ConfigurationManager.AppSettings["GitPath"]) : "/usr/bin/git",
+                     GitHomePath = GetRootPath(ConfigurationManager.AppSettings["GitHomePath"]),
+                     RepositoriesDirPath = UserConfiguration.Current.Repositories,
+                 });
 diff --git a/Bonobo.Git.Server/Program.cs b/Bonobo.Git.Server/Program.cs
 new file mode 100644
 index 0000000..1e6845b
@@ -1717,18 +1731,9 @@ index 03ed723..0000000
 -</packages>
 \ No newline at end of file
 diff --git a/Bonobo.Git.Server/web.config b/Bonobo.Git.Server/web.config
-index 7272fea..5d73286 100644
+index 7272fea..cb58c38 100644
 --- a/Bonobo.Git.Server/web.config
 +++ b/Bonobo.Git.Server/web.config
-@@ -10,7 +10,7 @@
-     <add key="UnobtrusiveJavaScriptEnabled" value="true" />
-     <add key="UserConfiguration" value="~\App_Data\config.xml" />
-     <add key="DefaultRepositoriesDirectory" value="~\App_Data\Repositories" />
--    <add key="GitPath" value="~\App_Data\Git\git.exe" />
-+    <add key="GitPath" value="/usr/bin/git" />
-     <add key="GitHomePath" value="~\App_Data" />
-     <add key="RecoveryDataPath" value="~\App_Data\Recovery" />
-     <add key="LogDirectory" value="~\App_Data\Logs" />
 @@ -151,10 +151,4 @@
        <clear />
      <remove invariant="System.Data.SQLite.EF6" /><add name="SQLite Data Provider (Entity Framework 6)" invariant="System.Data.SQLite.EF6" description=".NET Framework Data Provider for SQLite (Entity Framework 6)" type="System.Data.SQLite.EF6.SQLiteProviderFactory, System.Data.SQLite.EF6" /><remove invariant="System.Data.SQLite" /><add name="SQLite Data Provider" invariant="System.Data.SQLite" description=".NET Framework Data Provider for SQLite" type="System.Data.SQLite.SQLiteFactory, System.Data.SQLite" /></DbProviderFactories>

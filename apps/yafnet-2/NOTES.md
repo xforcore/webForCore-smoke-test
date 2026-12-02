@@ -28,7 +28,7 @@ Licence Apache-2.0. Round 4, on webForCore 0.5.0 and webForCore-thirdparty 0.4.1
    - **The C# version** they were compiled with is kept: 13 where "latest" was set, 7.3 where nothing was. This fixes
      C# 14's span-conversion errors in ServiceStack.Text (CS0029/CS1503/CS1929, F48).
 2. `YAF.Types/Models/*.cs`: the inert `using System.Data.Linq.Mapping;` and `[Table(Name = ...)]` removed (20 files).
-   System.Data.Linq isn't on .NET (documented gap); OrmLite uses its own attributes.
+   OrmLite uses its own attributes. (System.Data.Linq was a documented gap until webForCore 0.10.0; it runs now.)
 
 ## Smoke
 

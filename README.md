@@ -35,7 +35,7 @@ Each app goes through these stages:
 
 1. **fetch**: clone the repo at the pinned commit and apply the overlay.
 2. **assess**: Phase 0 of webForCore's `docs/AGENT-MIGRATION.md`: which frameworks it uses, its target framework, and
-   every blocker (Windows authentication, WCF hosting, LINQ to SQL, ...) with file and line.
+   every blocker (Windows authentication, WCF hosting, EF 1–4, ...) with file and line, and notices (BinaryFormatter, LINQ to SQL, ...) for code to check.
 3. **build**: `dotnet build -c Release` of the converted project.
 4. **setup**, for an app with `[setup]` in `app.toml`: create its database, load it, or run the app's install
    wizard, once per new database.
