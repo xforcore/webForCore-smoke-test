@@ -477,7 +477,7 @@ index cf6eb8a8b..a25e63992 100644
 +
 +  <ItemGroup>
 +    <!-- webForCore 0.5.0 packages (GitHub release): "webForCore" is the "Always" set. -->
-+    <PackageReference Include="webForCore" Version="0.10.2" />
++    <PackageReference Include="webForCore" Version="0.10.4" />
    </ItemGroup>
  
    <ItemGroup>
@@ -649,7 +649,7 @@ index 024e40a80..1118541f8 100644
 +
 +  <ItemGroup>
 +    <!-- webForCore 0.5.0 packages (GitHub release): "webForCore" is the "Always" set. -->
-+    <PackageReference Include="webForCore" Version="0.10.2" />
++    <PackageReference Include="webForCore" Version="0.10.4" />
    </ItemGroup>
  
    <ItemGroup>
@@ -834,7 +834,7 @@ index 34f918f42..a3b0c9593 100644
 +
 +  <ItemGroup>
 +    <!-- webForCore 0.5.0 packages (GitHub release): "webForCore" is the "Always" set. -->
-+    <PackageReference Include="webForCore" Version="0.10.2" />
++    <PackageReference Include="webForCore" Version="0.10.4" />
    </ItemGroup>
  
    <ItemGroup>
@@ -1160,7 +1160,7 @@ index d0b7abf37..ddeb3fee5 100644
 -    <Reference Include="Microsoft.CSharp" />
 +  <ItemGroup>
 +    <!-- webForCore 0.5.0 packages (GitHub release): "webForCore" is the "Always" set. -->
-+    <PackageReference Include="webForCore" Version="0.10.2" />
++    <PackageReference Include="webForCore" Version="0.10.4" />
 +  </ItemGroup>
 +
 +  <ItemGroup>
@@ -2093,7 +2093,7 @@ index d622c64ab..b24b98d13 100644
 -    <Folder Include="Index\Memory\" />
 -    <Folder Include="Sandbox\" />
 +    <!-- webForCore 0.5.0 packages (GitHub release): "webForCore" is the "Always" set. -->
-+    <PackageReference Include="webForCore" Version="0.10.2" />
++    <PackageReference Include="webForCore" Version="0.10.4" />
    </ItemGroup>
  
    <ItemGroup>
@@ -2216,7 +2216,7 @@ index e29d402bf..3f065c465 100644
 +  </ItemGroup>
 +  <ItemGroup>
 +    <!-- Migrated to webForCore (.NET 10) in place; the .NET Framework project is ServiceStack.Common.csproj.netfx. -->
-+    <PackageReference Include="webForCore" Version="0.10.2" />
++    <PackageReference Include="webForCore" Version="0.10.4" />
 +  </ItemGroup>
 +  <ItemGroup>
 +    <FrameworkReference Include="Microsoft.AspNetCore.App" />
@@ -2275,7 +2275,7 @@ index 3d4ed93fd..dfa8a86d8 100644
  
 +  <ItemGroup>
 +    <!-- Migrated to webForCore (.NET 10) in place; the .NET Framework project is ServiceStack.Interfaces.csproj.netfx. -->
-+    <PackageReference Include="webForCore" Version="0.10.2" />
++    <PackageReference Include="webForCore" Version="0.10.4" />
 +  </ItemGroup>
 +  <ItemGroup>
 +    <FrameworkReference Include="Microsoft.AspNetCore.App" />
@@ -2338,7 +2338,7 @@ index c27a32c6c..025d95d3b 100644
  
 +  <ItemGroup>
 +    <!-- Migrated to webForCore (.NET 10) in place; the .NET Framework project is ServiceStack.OrmLite.SqlServer.csproj.netfx. -->
-+    <PackageReference Include="webForCore" Version="0.10.2" />
++    <PackageReference Include="webForCore" Version="0.10.4" />
 +  </ItemGroup>
 +  <ItemGroup>
 +    <FrameworkReference Include="Microsoft.AspNetCore.App" />
@@ -2415,7 +2415,7 @@ index 7165ce159..cc28b8b65 100644
  
 +  <ItemGroup>
 +    <!-- Migrated to webForCore (.NET 10) in place; the .NET Framework project is ServiceStack.OrmLite.csproj.netfx. -->
-+    <PackageReference Include="webForCore" Version="0.10.2" />
++    <PackageReference Include="webForCore" Version="0.10.4" />
 +  </ItemGroup>
 +  <ItemGroup>
 +    <FrameworkReference Include="Microsoft.AspNetCore.App" />
@@ -2526,7 +2526,7 @@ index 2dea4d77b..d5748f461 100644
    </ItemGroup>
 +  <ItemGroup>
 +    <!-- Migrated to webForCore (.NET 10) in place; the .NET Framework project is ServiceStack.Text.csproj.netfx. -->
-+    <PackageReference Include="webForCore" Version="0.10.2" />
++    <PackageReference Include="webForCore" Version="0.10.4" />
 +  </ItemGroup>
 +  <ItemGroup>
 +    <FrameworkReference Include="Microsoft.AspNetCore.App" />
@@ -2620,7 +2620,7 @@ index b591e6bcb..2c00ca760 100644
    </ItemGroup>
 +  <ItemGroup>
 +    <!-- Migrated to webForCore (.NET 10) in place; the .NET Framework project is YAF.Configuration.csproj.netfx. -->
-+    <PackageReference Include="webForCore" Version="0.10.2" />
++    <PackageReference Include="webForCore" Version="0.10.4" />
 +  </ItemGroup>
 +  <ItemGroup>
 +    <FrameworkReference Include="Microsoft.AspNetCore.App" />
@@ -2746,8 +2746,8 @@ index 14912af48..16bfb2cdb 100644
    </ItemGroup>
 +  <ItemGroup>
 +    <!-- Migrated to webForCore (.NET 10) in place; the .NET Framework project is YAF.Core.csproj.netfx. -->
-+    <PackageReference Include="webForCore" Version="0.10.2" />
-+    <PackageReference Include="webForCore.Web.Http.WebHost" Version="0.10.2" />
++    <PackageReference Include="webForCore" Version="0.10.4" />
++    <PackageReference Include="webForCore.Web.Http.WebHost" Version="0.10.4" />
 +    <PackageReference Include="System.ServiceModel.Syndication" Version="10.0.14" />
 +  </ItemGroup>
 +  <ItemGroup>
@@ -2883,7 +2883,7 @@ index 7804d0711..097195b9d 100644
    </ItemGroup>
 +  <ItemGroup>
 +    <!-- Migrated to webForCore (.NET 10) in place; the .NET Framework project is YAF.Data.MsSql.csproj.netfx. -->
-+    <PackageReference Include="webForCore" Version="0.10.2" />
++    <PackageReference Include="webForCore" Version="0.10.4" />
 +  </ItemGroup>
 +  <ItemGroup>
 +    <FrameworkReference Include="Microsoft.AspNetCore.App" />
@@ -2992,7 +2992,7 @@ index 2a0f34c33..77c1bbdb0 100644
    </ItemGroup>
 +  <ItemGroup>
 +    <!-- Migrated to webForCore (.NET 10) in place; the .NET Framework project is YAF.Providers.csproj.netfx. -->
-+    <PackageReference Include="webForCore" Version="0.10.2" />
++    <PackageReference Include="webForCore" Version="0.10.4" />
 +  </ItemGroup>
 +  <ItemGroup>
 +    <FrameworkReference Include="Microsoft.AspNetCore.App" />
@@ -3106,7 +3106,7 @@ index 43e51adc0..d3dab4503 100644
    </ItemGroup>
 +  <ItemGroup>
 +    <!-- Migrated to webForCore (.NET 10) in place; the .NET Framework project is YAF.Types.csproj.netfx. -->
-+    <PackageReference Include="webForCore" Version="0.10.2" />
++    <PackageReference Include="webForCore" Version="0.10.4" />
 +  </ItemGroup>
 +  <ItemGroup>
 +    <FrameworkReference Include="Microsoft.AspNetCore.App" />
@@ -3197,7 +3197,7 @@ index 56650920c..2c5f0a883 100644
    </ItemGroup>
 +  <ItemGroup>
 +    <!-- Migrated to webForCore (.NET 10) in place; the .NET Framework project is YAF.UrlRewriter.csproj.netfx. -->
-+    <PackageReference Include="webForCore" Version="0.10.2" />
++    <PackageReference Include="webForCore" Version="0.10.4" />
 +  </ItemGroup>
 +  <ItemGroup>
 +    <FrameworkReference Include="Microsoft.AspNetCore.App" />
@@ -3348,7 +3348,7 @@ index a69cf3907..984a1b08c 100644
    </ItemGroup>
 +  <ItemGroup>
 +    <!-- Migrated to webForCore (.NET 10) in place; the .NET Framework project is YAF.Utils.csproj.netfx. -->
-+    <PackageReference Include="webForCore" Version="0.10.2" />
++    <PackageReference Include="webForCore" Version="0.10.4" />
 +  </ItemGroup>
 +  <ItemGroup>
 +    <FrameworkReference Include="Microsoft.AspNetCore.App" />
@@ -3445,7 +3445,7 @@ index f0374955c..dc1fec82e 100644
    </ItemGroup>
 +  <ItemGroup>
 +    <!-- Migrated to webForCore (.NET 10) in place; the .NET Framework project is YAF.Web.csproj.netfx. -->
-+    <PackageReference Include="webForCore" Version="0.10.2" />
++    <PackageReference Include="webForCore" Version="0.10.4" />
 +  </ItemGroup>
 +  <ItemGroup>
 +    <FrameworkReference Include="Microsoft.AspNetCore.App" />
@@ -7168,7 +7168,7 @@ index 1964eb4e7..e58c60b6f 100644
 +
 +  <ItemGroup>
 +    <!-- webForCore 0.5.0 packages (GitHub release): "webForCore" is the "Always" set. -->
-+    <PackageReference Include="webForCore" Version="0.10.2" />
++    <PackageReference Include="webForCore" Version="0.10.4" />
 +  </ItemGroup>
 +
 +  <ItemGroup>
