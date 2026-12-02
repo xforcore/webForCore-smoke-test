@@ -2,23 +2,23 @@
   "id": "orchard-1.10",
   "stages": {
     "build": {
-      "at": "2026-12-02T21:34:45+00:00",
+      "at": "2026-12-02T23:01:23+00:00",
       "error_count": 0,
       "errors": [],
       "log": "apps\\orchard-1.10\\logs.windows\\build.log",
-      "seconds": 237,
+      "seconds": 191,
       "status": "pass",
       "summary": null,
       "webforcore": "packages 0.10.4"
     },
     "fetch": {
-      "at": "2026-12-02T21:30:47+00:00",
+      "at": "2026-12-02T22:58:11+00:00",
       "commit": "78ee4efb4f37b3ce75abd65692f64a7ea17e72e6",
       "overlay": true,
       "status": "pass"
     },
     "setup": {
-      "at": "2026-12-02T21:38:34+00:00",
+      "at": "2026-12-02T23:04:46+00:00",
       "created": [
         "orchard110"
       ],
@@ -48,11 +48,11 @@
       "summary": "1/3 steps, 1 allowed to fail"
     },
     "smoke": {
-      "at": "2026-12-02T21:40:37+00:00",
+      "at": "2026-12-02T23:06:48+00:00",
       "checks": [
         {
           "expected_text": "Welcome to Orchard!",
-          "ms": 7,
+          "ms": 6,
           "ok": false,
           "path": "/",
           "status": 503,
@@ -75,7 +75,7 @@
           "title": "This tenant is currently initializing. Please try again later."
         },
         {
-          "ms": 2,
+          "ms": 1,
           "ok": false,
           "path": "/Admin",
           "status": 503,
@@ -90,20 +90,20 @@
           "title": "This tenant is currently initializing. Please try again later."
         },
         {
-          "ms": 6,
+          "ms": 8,
           "ok": true,
           "path": "/Modules/Orchard.Users/bin/Orchard.Users.dll",
           "status": 404
         },
         {
-          "ms": 5,
+          "ms": 2,
           "ok": false,
           "path": "/Modules/Orchard.Users/Module.txt",
           "status": 503,
           "title": "This tenant is currently initializing. Please try again later."
         },
         {
-          "ms": 2,
+          "ms": 1,
           "ok": true,
           "path": "/App_Data/Sites/Default/Settings.txt",
           "status": 404

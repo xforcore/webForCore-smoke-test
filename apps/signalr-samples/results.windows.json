@@ -2,38 +2,38 @@
   "id": "signalr-samples",
   "stages": {
     "build": {
-      "at": "2026-12-02T21:24:23+00:00",
+      "at": "2026-12-02T22:54:03+00:00",
       "error_count": 0,
       "errors": [],
       "log": "apps\\signalr-samples\\logs.windows\\build.log",
-      "seconds": 31,
+      "seconds": 32,
       "status": "pass",
       "summary": null,
       "webforcore": "packages 0.10.4"
     },
     "fetch": {
-      "at": "2026-12-02T21:23:51+00:00",
+      "at": "2026-12-02T22:53:31+00:00",
       "commit": "7f53f266daf1aad3dabb1b6d7a71d4c1501ec8dc",
       "overlay": true,
       "status": "pass"
     },
     "smoke": {
-      "at": "2026-12-02T21:24:31+00:00",
+      "at": "2026-12-02T22:54:10+00:00",
       "checks": [
         {
-          "ms": 12,
+          "ms": 9,
           "ok": true,
           "path": "/",
           "status": 200
         },
         {
-          "ms": 194,
+          "ms": 160,
           "ok": true,
           "path": "/Hubs/DemoHub/",
           "status": 200
         },
         {
-          "ms": 169,
+          "ms": 154,
           "ok": true,
           "path": "/signalr/hubs",
           "status": 200
@@ -51,7 +51,7 @@
           "status": 200
         },
         {
-          "ms": 35,
+          "ms": 26,
           "ok": true,
           "path": "/signalr/negotiate?clientProtocol=1.5&connectionData=%5B%7B%22name%22%3A%22demo%22%7D%5D",
           "status": 200
@@ -75,32 +75,32 @@
           "status": 200
         },
         {
-          "ms": 14,
+          "ms": 10,
           "ok": true,
           "path": "/cookieauth/echo/negotiate?clientProtocol=1.5",
           "status": 302
         },
         {
-          "ms": 14,
+          "ms": 10,
           "ok": true,
           "path": "/Hubs/Chat/index.htm",
           "status": 200
         },
         {
-          "ms": 11,
+          "ms": 7,
           "ok": true,
           "path": "/Scripts/jquery.signalR.js",
           "status": 200
         },
         {
           "method": "POST",
-          "ms": 27,
+          "ms": 22,
           "ok": true,
           "path": "/cookieauth/Account/Login",
           "status": 200
         },
         {
-          "ms": 9,
+          "ms": 8,
           "ok": true,
           "path": "/cookieauth/echo/negotiate?clientProtocol=1.5",
           "status": 200
@@ -113,13 +113,13 @@
           "status": 400
         },
         {
-          "ms": 7,
+          "ms": 6,
           "ok": true,
           "path": "/web.config",
           "status": 404
         },
         {
-          "ms": 1,
+          "ms": 4,
           "ok": true,
           "path": "/App_Data/",
           "status": 404

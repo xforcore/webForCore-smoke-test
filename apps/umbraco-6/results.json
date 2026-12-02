@@ -61,23 +61,23 @@
       ]
     },
     "build": {
-      "at": "2026-12-02T21:28:41+00:00",
+      "at": "2026-12-02T22:56:33+00:00",
       "error_count": 0,
       "errors": [],
       "log": "apps/umbraco-6/logs/build.log",
-      "seconds": 47,
+      "seconds": 42,
       "status": "pass",
       "summary": null,
       "webforcore": "packages 0.10.4"
     },
     "fetch": {
-      "at": "2026-12-02T21:27:53+00:00",
+      "at": "2026-12-02T22:55:51+00:00",
       "commit": "026805e4c126a1cb984cb0a25c95872b57ae4ddb",
       "overlay": true,
       "status": "pass"
     },
     "setup": {
-      "at": "2026-12-02T21:28:58+00:00",
+      "at": "2026-12-02T22:56:51+00:00",
       "created": [
         "umbraco6"
       ],
@@ -139,58 +139,58 @@
       "summary": "10/10 steps"
     },
     "smoke": {
-      "at": "2026-12-02T21:29:05+00:00",
+      "at": "2026-12-02T22:56:57+00:00",
       "checks": [
         {
-          "ms": 12,
+          "ms": 11,
           "ok": true,
           "path": "/",
           "status": 200
         },
         {
-          "ms": 80,
+          "ms": 70,
           "ok": true,
           "path": "/umbraco/login.aspx",
           "status": 200
         },
         {
-          "ms": 385,
+          "ms": 339,
           "ok": true,
           "path": "/umbraco/",
           "status": 302
         },
         {
-          "ms": 116,
+          "ms": 115,
           "ok": true,
           "path": "/umbraco/ping.aspx",
           "status": 200
         },
         {
-          "ms": 469,
+          "ms": 423,
           "ok": true,
           "path": "/umbraco/BackOffice/Api/ExamineManagementApi/GetIndexerDetails",
           "status": 401
         },
         {
-          "ms": 19,
+          "ms": 17,
           "ok": true,
           "path": "/umbraco/webservices/CheckForUpgrade.asmx/js",
           "status": 200
         },
         {
-          "ms": 492,
+          "ms": 428,
           "ok": true,
           "path": "/umbraco/webservices/legacyAjaxCalls.asmx",
           "status": 200
         },
         {
-          "ms": 21,
+          "ms": 19,
           "ok": true,
           "path": "/DependencyHandler.axd?s=L3VtYnJhY29fY2xpZW50L3VpL2RlZmF1bHQuY3NzOw&t=Css&cdv=1",
           "status": 200
         },
         {
-          "ms": 11,
+          "ms": 10,
           "ok": true,
           "path": "/umbraco_client/ui/default.css",
           "status": 200
@@ -203,45 +203,45 @@
         },
         {
           "method": "POST",
-          "ms": 83,
+          "ms": 75,
           "ok": true,
           "path": "/umbraco/login.aspx",
           "status": 302
         },
         {
-          "ms": 72,
+          "ms": 62,
           "ok": true,
           "path": "/umbraco/create.aspx?nodeId=-1&nodeType=content&nodeName=Content&rnd=1",
           "status": 200
         },
         {
           "method": "POST",
-          "ms": 134,
+          "ms": 109,
           "ok": true,
           "path": "/umbraco/create.aspx?nodeId=-1&nodeType=content&nodeName=Content&rnd=1",
           "status": 200
         },
         {
-          "ms": 70,
+          "ms": 61,
           "ok": true,
           "path": "/umbraco/editContent.aspx?id={page}",
           "status": 200
         },
         {
           "method": "POST",
-          "ms": 67,
+          "ms": 54,
           "ok": true,
           "path": "/umbraco/editContent.aspx?id={page}",
           "status": 200
         },
         {
-          "ms": 6,
+          "ms": 5,
           "ok": true,
           "path": "/smoke-probe-page.aspx",
           "status": 200
         },
         {
-          "ms": 19,
+          "ms": 16,
           "ok": true,
           "path": "/umbraco/editContent.aspx?id={page}",
           "status": 200
@@ -260,39 +260,39 @@
           "status": 200
         },
         {
-          "ms": 132,
+          "ms": 162,
           "ok": true,
           "path": "/umbraco/webservices/TreeDataService.ashx?rnd=1&id=-1&treeType=content&contextMenu=true&isDialog=false&app=content",
           "status": 200
         },
         {
           "method": "POST",
-          "ms": 73,
+          "ms": 64,
           "ok": true,
           "path": "/umbraco/webservices/legacyAjaxCalls.asmx/Delete",
           "status": 200
         },
         {
-          "ms": 27,
+          "ms": 25,
           "ok": true,
           "path": "/smoke-probe-page-edited.aspx",
           "status": 500
         },
         {
-          "ms": 10,
+          "ms": 9,
           "ok": true,
           "path": "/umbraco/webservices/TreeDataService.ashx?rnd=1&id=-20&treeType=contentRecycleBin&contextMenu=true&isDialog=false",
           "status": 200
         },
         {
           "method": "POST",
-          "ms": 184,
+          "ms": 153,
           "ok": true,
           "path": "/umbraco/webservices/trashcan.asmx/EmptyTrashcan",
           "status": 200
         },
         {
-          "ms": 7,
+          "ms": 8,
           "ok": true,
           "path": "/umbraco/webservices/TreeDataService.ashx?rnd=1&id=-20&treeType=contentRecycleBin&contextMenu=true&isDialog=false",
           "status": 200
@@ -304,7 +304,7 @@
           "status": 404
         },
         {
-          "ms": 2,
+          "ms": 1,
           "ok": true,
           "path": "/App_Data/",
           "status": 404
@@ -316,7 +316,7 @@
           "status": 404
         },
         {
-          "ms": 2,
+          "ms": 1,
           "ok": true,
           "path": "/obj/",
           "status": 404
@@ -328,13 +328,13 @@
           "status": 404
         },
         {
-          "ms": 2,
+          "ms": 1,
           "ok": true,
           "path": "/bin_dotnet/Umbraco.Web.UI.dll",
           "status": 404
         },
         {
-          "ms": 2,
+          "ms": 1,
           "ok": true,
           "path": "/bin_dotnet/webforcore-host/webforcore-host.dll",
           "status": 404

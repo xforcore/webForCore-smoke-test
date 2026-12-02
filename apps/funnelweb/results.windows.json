@@ -2,23 +2,23 @@
   "id": "funnelweb",
   "stages": {
     "build": {
-      "at": "2026-12-02T21:26:05+00:00",
+      "at": "2026-12-02T22:54:51+00:00",
       "error_count": 0,
       "errors": [],
       "log": "apps\\funnelweb\\logs.windows\\build.log",
-      "seconds": 57,
+      "seconds": 37,
       "status": "pass",
       "summary": null,
       "webforcore": "packages 0.10.4"
     },
     "fetch": {
-      "at": "2026-12-02T21:25:08+00:00",
+      "at": "2026-12-02T22:54:13+00:00",
       "commit": "32f561e9bf991c141edd485905a6212ba194bd91",
       "overlay": true,
       "status": "pass"
     },
     "setup": {
-      "at": "2026-12-02T21:26:37+00:00",
+      "at": "2026-12-02T22:55:05+00:00",
       "created": [
         "FunnelWeb"
       ],
@@ -44,11 +44,11 @@
       "summary": "3/3 steps"
     },
     "smoke": {
-      "at": "2026-12-02T21:26:44+00:00",
+      "at": "2026-12-02T22:55:12+00:00",
       "checks": [
         {
           "expected_text": "My FunnelWeb Site",
-          "ms": 35,
+          "ms": 36,
           "ok": false,
           "path": "/",
           "stack": [
@@ -97,7 +97,7 @@
           "title": "The following types may not be used as proxies:<br>FunnelWeb.Model.Authentication.Role: method MemberwiseClone should be 'public/protected virtual' or 'protected internal virtual'<br>FunnelWeb.Model.Authentication.User: method MemberwiseClone should be 'public/protected virtual' or 'protected intern"
         },
         {
-          "ms": 3395,
+          "ms": 3362,
           "ok": true,
           "path": "/admin/login",
           "status": 200
@@ -166,7 +166,7 @@
         },
         {
           "expected_text": "Your database is up to date. No install is necessary.",
-          "ms": 11,
+          "ms": 10,
           "ok": false,
           "path": "/admin/install",
           "status": 302,
@@ -182,13 +182,13 @@
           "title": "Object moved"
         },
         {
-          "ms": 21,
+          "ms": 19,
           "ok": true,
           "path": "/admin/logout",
           "status": 302
         },
         {
-          "ms": 4,
+          "ms": 3,
           "ok": true,
           "path": "/admin/install",
           "status": 302

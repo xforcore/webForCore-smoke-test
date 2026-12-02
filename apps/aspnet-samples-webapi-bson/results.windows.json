@@ -2,23 +2,23 @@
   "id": "aspnet-samples-webapi-bson",
   "stages": {
     "build": {
-      "at": "2026-12-02T21:24:21+00:00",
+      "at": "2026-12-02T22:46:05+00:00",
       "error_count": 0,
       "errors": [],
       "log": "apps\\aspnet-samples-webapi-bson\\logs.windows\\build.log",
-      "seconds": 29,
+      "seconds": 35,
       "status": "pass",
       "summary": null,
       "webforcore": "packages 0.10.4"
     },
     "fetch": {
-      "at": "2026-12-02T21:23:52+00:00",
+      "at": "2026-12-02T22:45:29+00:00",
       "commit": "f7d4a776327df09c13b39489b122209c5d04693b",
       "overlay": true,
       "status": "pass"
     },
     "smoke": {
-      "at": "2026-12-02T21:24:48+00:00",
+      "at": "2026-12-02T22:46:33+00:00",
       "checks": [
         {
           "ms": 13,
@@ -27,39 +27,39 @@
           "status": 200
         },
         {
-          "ms": 1137,
+          "ms": 951,
           "ok": true,
           "path": "/Help",
           "status": 200
         },
         {
           "method": "POST",
-          "ms": 11826,
+          "ms": 12143,
           "ok": true,
           "path": "/api/MyData",
           "status": 201
         },
         {
-          "ms": 328,
+          "ms": 233,
           "ok": true,
           "path": "/api/MyData/{item}",
           "status": 200
         },
         {
-          "ms": 14,
+          "ms": 13,
           "ok": true,
           "path": "/api/MyData/{item}",
           "status": 200
         },
         {
           "method": "PUT",
-          "ms": 21,
+          "ms": 19,
           "ok": true,
           "path": "/api/MyData/{item}",
           "status": 204
         },
         {
-          "ms": 14,
+          "ms": 13,
           "ok": true,
           "path": "/api/MyData",
           "status": 200
@@ -85,7 +85,7 @@
           "status": 404
         },
         {
-          "ms": 4,
+          "ms": 3,
           "ok": true,
           "path": "/api/MyData",
           "status": 200
@@ -109,13 +109,13 @@
           "status": 404
         },
         {
-          "ms": 6,
+          "ms": 2,
           "ok": true,
           "path": "/obj/",
           "status": 404
         },
         {
-          "ms": 2,
+          "ms": 1,
           "ok": true,
           "path": "/packages.config",
           "status": 404
@@ -127,7 +127,7 @@
           "status": 404
         },
         {
-          "ms": 2,
+          "ms": 4,
           "ok": true,
           "path": "/bin_dotnet/webforcore-host/webforcore-host.dll",
           "status": 404

@@ -2,23 +2,23 @@
   "id": "realocate",
   "stages": {
     "build": {
-      "at": "2026-12-02T21:27:41+00:00",
+      "at": "2026-12-02T23:00:49+00:00",
       "error_count": 0,
       "errors": [],
       "log": "apps\\realocate\\logs.windows\\build.log",
-      "seconds": 68,
+      "seconds": 55,
       "status": "pass",
       "summary": null,
       "webforcore": "packages 0.10.4"
     },
     "fetch": {
-      "at": "2026-12-02T21:26:32+00:00",
+      "at": "2026-12-02T22:59:54+00:00",
       "commit": "0c2a3bd76c9fd2581ab993447e4fcdeef143197a",
       "overlay": true,
       "status": "pass"
     },
     "setup": {
-      "at": "2026-12-02T21:28:00+00:00",
+      "at": "2026-12-02T23:01:10+00:00",
       "created": [
         "ReaLocate"
       ],
@@ -49,16 +49,16 @@
       "summary": "4/4 steps"
     },
     "smoke": {
-      "at": "2026-12-02T21:28:14+00:00",
+      "at": "2026-12-02T23:01:24+00:00",
       "checks": [
         {
-          "ms": 134,
+          "ms": 229,
           "ok": true,
           "path": "/Account/Login",
           "status": 200
         },
         {
-          "ms": 27,
+          "ms": 28,
           "ok": true,
           "path": "/Account/Register",
           "status": 200
@@ -70,70 +70,70 @@
           "status": 200
         },
         {
-          "ms": 25,
+          "ms": 26,
           "ok": true,
           "path": "/Agencies/CreateAgency",
           "status": 302
         },
         {
-          "ms": 11,
+          "ms": 12,
           "ok": true,
           "path": "/Home/Chat",
           "status": 200
         },
         {
-          "ms": 809,
+          "ms": 775,
           "ok": true,
           "path": "/signalr/hubs",
           "status": 200
         },
         {
-          "ms": 34,
+          "ms": 38,
           "ok": true,
           "path": "/Content/Site.css",
           "status": 200
         },
         {
-          "ms": 38,
+          "ms": 12,
           "ok": true,
           "path": "/Account/Login",
           "status": 200
         },
         {
           "method": "POST",
-          "ms": 184,
+          "ms": 206,
           "ok": true,
           "path": "/Account/Login",
           "status": 200
         },
         {
           "method": "POST",
-          "ms": 251,
+          "ms": 263,
           "ok": true,
           "path": "/Account/Login",
           "status": 302
         },
         {
-          "ms": 1016,
+          "ms": 1075,
           "ok": true,
           "path": "/Manage",
           "status": 200
         },
         {
-          "ms": 576,
+          "ms": 598,
           "ok": true,
           "path": "/RealEstates/CreateRealEstate",
           "status": 200
         },
         {
           "method": "POST",
-          "ms": 26,
+          "ms": 23,
           "ok": true,
           "path": "/Account/LogOff",
           "status": 302
         },
         {
-          "ms": 4,
+          "ms": 5,
           "ok": true,
           "path": "/Manage",
           "status": 302
@@ -146,13 +146,13 @@
         },
         {
           "method": "POST",
-          "ms": 39,
+          "ms": 41,
           "ok": true,
           "path": "/Account/Login",
           "status": 302
         },
         {
-          "ms": 1211,
+          "ms": 1289,
           "ok": true,
           "path": "/Administration/Users/Users",
           "status": 200
@@ -166,7 +166,7 @@
         },
         {
           "method": "POST",
-          "ms": 40,
+          "ms": 42,
           "ok": true,
           "path": "/Administration/Users/Users_Update",
           "status": 200
@@ -180,19 +180,19 @@
         },
         {
           "method": "POST",
-          "ms": 13,
+          "ms": 14,
           "ok": true,
           "path": "/Administration/Users/Users_Update",
           "status": 200
         },
         {
-          "ms": 82,
+          "ms": 83,
           "ok": true,
           "path": "/signalr/negotiate?clientProtocol=1.5&connectionData=%5B%7B%22name%22%3A%22chathub%22%7D%5D",
           "status": 200
         },
         {
-          "ms": 7,
+          "ms": 6,
           "ok": true,
           "path": "/web.config",
           "status": 404

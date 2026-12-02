@@ -2,7 +2,7 @@
   "id": "identityserver3-example",
   "stages": {
     "build": {
-      "at": "2026-12-02T21:15:51+00:00",
+      "at": "2026-12-02T22:49:22+00:00",
       "error_count": 0,
       "errors": [],
       "log": "apps\\identityserver3-example\\logs.windows\\build.log",
@@ -12,17 +12,17 @@
       "webforcore": "packages 0.10.4"
     },
     "fetch": {
-      "at": "2026-12-02T21:15:16+00:00",
+      "at": "2026-12-02T22:48:47+00:00",
       "commit": "4c8103344e5d42a9ccd87f6f57921f3b1e5a4ce1",
       "overlay": true,
       "status": "pass"
     },
     "smoke": {
-      "at": "2026-12-02T21:16:01+00:00",
+      "at": "2026-12-02T22:49:37+00:00",
       "checks": [
         {
           "expected_text": "\"authorization_endpoint\":\"",
-          "ms": 47,
+          "ms": 46,
           "ok": false,
           "path": "/core/.well-known/openid-configuration",
           "stack": [
@@ -57,7 +57,7 @@
         },
         {
           "expected_text": "\"kty\":\"RSA\"",
-          "ms": 43,
+          "ms": 35,
           "ok": false,
           "path": "/core/.well-known/jwks",
           "stack": [
@@ -91,7 +91,7 @@
           "title": "Could not load file or assembly 'System.IdentityModel, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089'. The system cannot find the file specified."
         },
         {
-          "ms": 37,
+          "ms": 33,
           "ok": false,
           "path": "/core/connect/authorize?client_id=implicitclient&response_type=id_token&scope=openid&redirect_uri=https%3A%2F%2Flocalhost%3A44304%2Faccount%2FsignInCallback&nonce=n1",
           "stack": [
@@ -127,7 +127,7 @@
         {
           "expected_text": "\"error\":\"invalid_client\"",
           "method": "POST",
-          "ms": 39,
+          "ms": 37,
           "ok": false,
           "path": "/core/connect/token",
           "stack": [
@@ -161,43 +161,43 @@
           "title": "Could not load file or assembly 'System.IdentityModel, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089'. The system cannot find the file specified."
         },
         {
-          "ms": 13,
+          "ms": 12,
           "ok": true,
           "path": "/web.config",
           "status": 404
         },
         {
-          "ms": 8,
+          "ms": 6,
           "ok": true,
           "path": "/App_Data/",
           "status": 404
         },
         {
-          "ms": 8,
+          "ms": 5,
           "ok": true,
           "path": "/Global.asax.cs",
           "status": 404
         },
         {
-          "ms": 7,
+          "ms": 6,
           "ok": true,
           "path": "/obj/",
           "status": 404
         },
         {
-          "ms": 7,
+          "ms": 5,
           "ok": true,
           "path": "/packages.config",
           "status": 404
         },
         {
-          "ms": 8,
+          "ms": 5,
           "ok": true,
           "path": "/bin_dotnet/ScottBrady91.IdentityServer3.Example.dll",
           "status": 404
         },
         {
-          "ms": 7,
+          "ms": 5,
           "ok": true,
           "path": "/bin_dotnet/webforcore-host/webforcore-host.dll",
           "status": 404
