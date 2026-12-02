@@ -2,25 +2,25 @@
   "id": "kooboo-cms",
   "stages": {
     "build": {
-      "at": "2026-11-29T19:54:42+00:00",
+      "at": "2026-12-02T22:47:10+00:00",
       "error_count": 0,
       "errors": [],
       "log": "apps\\kooboo-cms\\logs.windows\\build.log",
-      "seconds": 80,
+      "seconds": 64,
       "status": "pass",
       "summary": null,
-      "webforcore": "packages 0.10.2"
+      "webforcore": "packages 0.10.4"
     },
     "fetch": {
-      "at": "2026-11-29T19:53:21+00:00",
+      "at": "2026-12-02T22:46:05+00:00",
       "commit": "e5879728c817f37b275219636e7c24bf84a02830",
       "overlay": true,
       "status": "pass"
     },
     "setup": {
-      "at": "2026-11-29T19:54:54+00:00",
+      "at": "2026-12-02T22:47:26+00:00",
       "created": [],
-      "date": "2026-11-29",
+      "date": "2026-12-02",
       "status": "pass",
       "steps": [
         {
@@ -48,215 +48,215 @@
       "summary": "4/4 steps"
     },
     "smoke": {
-      "at": "2026-11-29T19:55:05+00:00",
+      "at": "2026-12-02T22:47:41+00:00",
       "checks": [
         {
-          "ms": 13,
+          "ms": 18,
           "ok": true,
           "path": "/",
           "status": 302
         },
         {
-          "ms": 1600,
+          "ms": 2207,
           "ok": true,
           "path": "/kooboo-404",
           "status": 200
         },
         {
-          "ms": 658,
+          "ms": 943,
           "ok": true,
           "path": "/dev~sample/",
           "status": 200
         },
         {
-          "ms": 838,
+          "ms": 1382,
           "ok": true,
           "path": "/dev~sample/Articles/Detail/Lorem-ipsum-dolor-sit-amet-4",
           "status": 200
         },
         {
-          "ms": 69,
+          "ms": 61,
           "ok": true,
           "path": "/dev~sample/Articles/Chrome",
           "status": 200
         },
         {
-          "ms": 173,
+          "ms": 285,
           "ok": true,
           "path": "/dev~sample/about",
           "status": 200
         },
         {
-          "ms": 73,
+          "ms": 120,
           "ok": true,
           "path": "/dev~sample/search?key=Lorem",
           "status": 200
         },
         {
-          "ms": 576,
+          "ms": 762,
           "ok": true,
           "path": "/dev~sample/Member/Login",
           "status": 200
         },
         {
-          "ms": 185,
+          "ms": 281,
           "ok": true,
           "path": "/dev~sample/Member/Register",
           "status": 200
         },
         {
-          "ms": 472,
+          "ms": 724,
           "ok": true,
           "path": "/Account/LogOn",
           "status": 200
         },
         {
-          "ms": 9,
+          "ms": 12,
           "ok": true,
           "path": "/Sites/Home/Cluster",
           "status": 302
         },
         {
-          "ms": 366,
+          "ms": 440,
           "ok": true,
           "path": "/Account/WebResource?name=siteStyles&version=20140305",
           "status": 200
         },
         {
-          "ms": 19,
+          "ms": 28,
           "ok": true,
           "path": "/Kooboo-WebResource/Index/jQuery/20130227",
           "status": 200
         },
         {
-          "ms": 18,
+          "ms": 24,
           "ok": true,
           "path": "/Cms_Data/Sites/sample/Themes/Default/common.css",
           "status": 200
         },
         {
-          "ms": 4,
+          "ms": 5,
           "ok": true,
           "path": "/Cms_Data/Sites/sample/Files/logo.png",
           "status": 200
         },
         {
-          "ms": 7,
+          "ms": 5,
           "ok": true,
           "path": "/Scripts/less.js",
           "status": 200
         },
         {
           "method": "POST",
-          "ms": 39,
+          "ms": 51,
           "ok": true,
           "path": "/Account/LogOn",
           "status": 302
         },
         {
           "method": "POST",
-          "ms": 66,
+          "ms": 89,
           "ok": true,
           "path": "/Contents/TextContent/Create?siteName=sample&repositoryName=sample&folderName=Article",
           "status": 200
         },
         {
-          "ms": 58,
+          "ms": 80,
           "ok": true,
           "path": "/dev~sample/Articles/Detail/Smoke-Probe-Article",
           "status": 200
         },
         {
-          "ms": 1288,
+          "ms": 1809,
           "ok": true,
           "path": "/Contents/TextContent?siteName=sample&repositoryName=sample&folderName=Article",
           "status": 200
         },
         {
           "method": "POST",
-          "ms": 41,
+          "ms": 58,
           "ok": true,
           "path": "/Contents/TextContent/Edit?siteName=sample&repositoryName=sample&folderName=Article&UUID={article}",
           "status": 200
         },
         {
-          "ms": 53,
+          "ms": 76,
           "ok": true,
           "path": "/dev~sample/Articles/Detail/Smoke-Probe-Article",
           "status": 200
         },
         {
           "method": "POST",
-          "ms": 25,
+          "ms": 32,
           "ok": true,
           "path": "/Contents/TextContent/Delete?siteName=sample&repositoryName=sample&folderName=Article",
           "status": 200
         },
         {
-          "ms": 63,
+          "ms": 94,
           "ok": true,
           "path": "/dev~sample/Articles/Detail/Smoke-Probe-Article",
           "status": 500
         },
         {
-          "ms": 54,
+          "ms": 102,
           "ok": true,
           "path": "/Contents/TextContent?siteName=sample&repositoryName=sample&folderName=Article",
           "status": 200
         },
         {
-          "ms": 18,
+          "ms": 27,
           "ok": true,
           "path": "/dev~sample/Member/Register",
           "status": 200
         },
         {
           "method": "POST",
-          "ms": 42,
+          "ms": 55,
           "ok": true,
           "path": "/dev~sample/Kooboo-Submit/RegisterMember",
           "status": 200
         },
         {
-          "ms": 18,
+          "ms": 27,
           "ok": true,
           "path": "/dev~sample/Member/Login",
           "status": 200
         },
         {
           "method": "POST",
-          "ms": 12,
+          "ms": 15,
           "ok": true,
           "path": "/dev~sample/Kooboo-Submit/ValidateMember",
           "status": 200
         },
         {
-          "ms": 882,
+          "ms": 1173,
           "ok": true,
           "path": "/dev~sample/Member/Profile",
           "status": 200
         },
         {
-          "ms": 432,
+          "ms": 595,
           "ok": true,
           "path": "/Membership/MembershipUser?siteName=sample&membershipName=SampleSite",
           "status": 200
         },
         {
           "method": "POST",
-          "ms": 14,
+          "ms": 20,
           "ok": true,
           "path": "/Membership/MembershipUser/Delete?siteName=sample&membershipName=SampleSite",
           "status": 200
         },
         {
-          "ms": 35,
+          "ms": 52,
           "ok": true,
           "path": "/Membership/MembershipUser?siteName=sample&membershipName=SampleSite",
           "status": 200
         },
         {
-          "ms": 5,
+          "ms": 6,
           "ok": true,
           "path": "/web.config",
           "status": 404
@@ -268,19 +268,19 @@
           "status": 404
         },
         {
-          "ms": 1,
+          "ms": 2,
           "ok": true,
           "path": "/Global.asax.cs",
           "status": 404
         },
         {
-          "ms": 1,
+          "ms": 2,
           "ok": true,
           "path": "/obj/",
           "status": 404
         },
         {
-          "ms": 1,
+          "ms": 2,
           "ok": true,
           "path": "/packages.config",
           "status": 404

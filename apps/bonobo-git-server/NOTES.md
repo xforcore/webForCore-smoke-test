@@ -100,6 +100,11 @@ the resolver from `Global.asax`, so it passed without it).
 
 **CI (round 0.9.0, run 42029051731, both attempts):** 33/34 on Linux, 32/34 on Windows (Windows also fails the upload-pack POST: `GitPath` is `/usr/bin/git`).
 
+**CI (round 0.10.4, run 46984958699):** 34/34 on Linux, 33/34 on Windows. With #40, Windows runs the app's own Git for
+Windows (`App_Data\Git\git.exe`), so git starts; the upload-pack POST now answers 200 with an empty body (0 bytes) instead
+of git's "not our ref" refusal, which Linux's git returns. Not looked into yet: the bundled git's version, or how the
+request body reaches its standard input on Windows.
+
 ## Open problems
 
 - **Round 0.9.0:** [F144](../../FINDINGS.md#f144) (webForCore bug): unbuffered `Response.Write` throws and the response never ends; git's refs advertisement (`info/refs`) never answers, so git can't clone, fetch or push. LibGit2Sharp on Linux: upgraded to 0.30.0 ([F145](../../FINDINGS.md#f145)). On Windows, `GitPath` (`/usr/bin/git`) doesn't exist (app/environment).

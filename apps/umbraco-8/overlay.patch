@@ -194,11 +194,11 @@ index e6b5225987..e36b58ecd9 100755
 -    <Reference Include="System.Data" />
 -    <Reference Include="System.Xml" />
 +    <!-- webForCore 0.8.0 packages (GitHub release): "webForCore" is the "Always" set. -->
-+    <PackageReference Include="webForCore" Version="0.10.2" />
-+    <PackageReference Include="webForCore.Microsoft.AspNet.Identity.Core" Version="0.10.2" />
++    <PackageReference Include="webForCore" Version="0.10.4" />
++    <PackageReference Include="webForCore.Microsoft.AspNet.Identity.Core" Version="0.10.4" />
 +    <!-- Microsoft.AspNet.WebApi.Client and Microsoft.Owin, which it referenced. -->
-+    <PackageReference Include="webForCore.Net.Http.Formatting" Version="0.10.2" />
-+    <PackageReference Include="webForCore.Microsoft.Owin" Version="0.10.2" />
++    <PackageReference Include="webForCore.Net.Http.Formatting" Version="0.10.4" />
++    <PackageReference Include="webForCore.Microsoft.Owin" Version="0.10.4" />
    </ItemGroup>
 +
    <ItemGroup>
@@ -3644,7 +3644,7 @@ index d515361344..cb2c0115ed 100644
 -    <Reference Include="System.Xml" />
 -    <Reference Include="Microsoft.CSharp" />
 +    <!-- webForCore 0.8.0 packages (GitHub release): "webForCore" is the "Always" set. -->
-+    <PackageReference Include="webForCore" Version="0.10.2" />
++    <PackageReference Include="webForCore" Version="0.10.4" />
    </ItemGroup>
 +
    <ItemGroup>
@@ -3959,8 +3959,8 @@ index 75121a635d..d9429e51d0 100644
 -    <Compile Include="UmbracoServices.cs" />
 -    <Compile Include="BackOffice\ContentTypeModelValidator.cs" />
 +    <!-- webForCore 0.8.0 packages (GitHub release): "webForCore" is the "Always" set. -->
-+    <PackageReference Include="webForCore" Version="0.10.2" />
-+    <PackageReference Include="webForCore.Web.Mvc" Version="0.10.2" />
++    <PackageReference Include="webForCore" Version="0.10.4" />
++    <PackageReference Include="webForCore.Web.Mvc" Version="0.10.4" />
    </ItemGroup>
 +
    <ItemGroup>
@@ -4273,14 +4273,14 @@ index 8e1354e9f4..ccfb2a27c1 100644
 -    <Folder Include="App_Plugins\" />
 -    <Folder Include="Views\MacroPartials\" />
 +    <!-- webForCore 0.8.0 packages (GitHub release): "webForCore" is the "Always" set. -->
-+    <PackageReference Include="webForCore" Version="0.10.2" />
-+    <PackageReference Include="webForCore.Web.Mvc" Version="0.10.2" />
++    <PackageReference Include="webForCore" Version="0.10.4" />
++    <PackageReference Include="webForCore.Web.Mvc" Version="0.10.4" />
 +    <!-- Microsoft.AspNet.WebApi (Web API 2 on System.Web). -->
-+    <PackageReference Include="webForCore.Web.Http.WebHost" Version="0.10.2" />
-+    <PackageReference Include="webForCore.Microsoft.Owin.Host.SystemWeb" Version="0.10.2" />
-+    <PackageReference Include="webForCore.Microsoft.Owin.Security.Cookies" Version="0.10.2" />
-+    <PackageReference Include="webForCore.Microsoft.Owin.Security.OAuth" Version="0.10.2" />
-+    <PackageReference Include="webForCore.Microsoft.AspNet.Identity.Owin" Version="0.10.2" />
++    <PackageReference Include="webForCore.Web.Http.WebHost" Version="0.10.4" />
++    <PackageReference Include="webForCore.Microsoft.Owin.Host.SystemWeb" Version="0.10.4" />
++    <PackageReference Include="webForCore.Microsoft.Owin.Security.Cookies" Version="0.10.4" />
++    <PackageReference Include="webForCore.Microsoft.Owin.Security.OAuth" Version="0.10.4" />
++    <PackageReference Include="webForCore.Microsoft.AspNet.Identity.Owin" Version="0.10.4" />
    </ItemGroup>
 +
    <ItemGroup>
@@ -5433,15 +5433,15 @@ index 1892fef48a..1dfb0f7e15 100644
 -    <Reference Include="System.Xml" />
 -    <Reference Include="System.Xml.Linq" />
 +    <!-- webForCore 0.8.0 packages (GitHub release): "webForCore" is the "Always" set. -->
-+    <PackageReference Include="webForCore" Version="0.10.2" />
-+    <PackageReference Include="webForCore.Web.Mvc" Version="0.10.2" />
++    <PackageReference Include="webForCore" Version="0.10.4" />
++    <PackageReference Include="webForCore.Web.Mvc" Version="0.10.4" />
 +    <!-- Microsoft.AspNet.WebApi (Web API 2 on System.Web). -->
-+    <PackageReference Include="webForCore.Web.Http.WebHost" Version="0.10.2" />
-+    <PackageReference Include="webForCore.Microsoft.Owin.Host.SystemWeb" Version="0.10.2" />
-+    <PackageReference Include="webForCore.Microsoft.Owin.Security.Cookies" Version="0.10.2" />
-+    <PackageReference Include="webForCore.Microsoft.Owin.Security.OAuth" Version="0.10.2" />
-+    <PackageReference Include="webForCore.Microsoft.AspNet.Identity.Owin" Version="0.10.2" />
-+    <PackageReference Include="webForCore.Microsoft.AspNet.SignalR.SystemWeb" Version="0.10.2" />
++    <PackageReference Include="webForCore.Web.Http.WebHost" Version="0.10.4" />
++    <PackageReference Include="webForCore.Microsoft.Owin.Host.SystemWeb" Version="0.10.4" />
++    <PackageReference Include="webForCore.Microsoft.Owin.Security.Cookies" Version="0.10.4" />
++    <PackageReference Include="webForCore.Microsoft.Owin.Security.OAuth" Version="0.10.4" />
++    <PackageReference Include="webForCore.Microsoft.AspNet.Identity.Owin" Version="0.10.4" />
++    <PackageReference Include="webForCore.Microsoft.AspNet.SignalR.SystemWeb" Version="0.10.4" />
    </ItemGroup>
 +
    <ItemGroup>

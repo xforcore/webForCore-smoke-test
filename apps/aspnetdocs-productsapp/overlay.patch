@@ -129,8 +129,8 @@ index 8fd9e6225..1835e2097 100644
 -      <DependentUpon>Web.config</DependentUpon>
 -    </None>
 +    <!-- webForCore 0.4.0 packages (GitHub release): "webForCore" is the "Always" set. -->
-+    <PackageReference Include="webForCore" Version="0.10.2" />
-+    <PackageReference Include="webForCore.Web.Http.WebHost" Version="0.10.2" />
++    <PackageReference Include="webForCore" Version="0.10.4" />
++    <PackageReference Include="webForCore.Web.Http.WebHost" Version="0.10.4" />
    </ItemGroup>
 +
    <ItemGroup>

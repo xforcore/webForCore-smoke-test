@@ -52,27 +52,27 @@
       ]
     },
     "build": {
-      "at": "2026-11-29T20:07:58+00:00",
+      "at": "2026-12-02T22:58:28+00:00",
       "error_count": 0,
       "errors": [],
       "log": "apps/smartstorenet/logs/build.log",
-      "seconds": 83,
+      "seconds": 84,
       "status": "pass",
       "summary": null,
-      "webforcore": "packages 0.10.2"
+      "webforcore": "packages 0.10.4"
     },
     "fetch": {
-      "at": "2026-11-29T20:06:34+00:00",
+      "at": "2026-12-02T22:57:03+00:00",
       "commit": "b6520754a3793da1bd4157589459b6cac7f2ef8c",
       "overlay": true,
       "status": "pass"
     },
     "setup": {
-      "at": "2026-11-29T20:09:06+00:00",
+      "at": "2026-12-02T22:59:31+00:00",
       "created": [
         "smartstore"
       ],
-      "date": "2026-11-29",
+      "date": "2026-12-02",
       "status": "pass",
       "steps": [
         {
@@ -100,76 +100,76 @@
       "summary": "4/4 steps"
     },
     "smoke": {
-      "at": "2026-11-29T20:09:39+00:00",
+      "at": "2026-12-02T23:00:05+00:00",
       "checks": [
         {
-          "ms": 297,
+          "ms": 202,
           "ok": true,
           "path": "/",
           "status": 200
         },
         {
-          "ms": 2408,
+          "ms": 2440,
           "ok": true,
           "path": "/apple",
           "status": 200
         },
         {
-          "ms": 3418,
+          "ms": 3428,
           "ok": true,
           "path": "/charles-eames-lounge-chair-1956",
           "status": 200
         },
         {
-          "ms": 825,
+          "ms": 821,
           "ok": true,
           "path": "/search?q=chair",
           "status": 200
         },
         {
-          "ms": 1375,
+          "ms": 1344,
           "ok": true,
           "path": "/blog",
           "status": 200
         },
         {
-          "ms": 1262,
+          "ms": 1261,
           "ok": true,
           "path": "/boards",
           "status": 200
         },
         {
-          "ms": 1559,
+          "ms": 1288,
           "ok": true,
           "path": "/login",
           "status": 200
         },
         {
-          "ms": 961,
+          "ms": 889,
           "ok": true,
           "path": "/register",
           "status": 200
         },
         {
-          "ms": 129,
+          "ms": 132,
           "ok": true,
           "path": "/contactus",
           "status": 200
         },
         {
-          "ms": 433,
+          "ms": 465,
           "ok": true,
           "path": "/Themes/Flex/Content/theme.scss",
           "status": 200
         },
         {
-          "ms": 23,
+          "ms": 108,
           "ok": true,
           "path": "/Content/vendors/jquery/jquery-3.4.1.js",
           "status": 200
         },
         {
-          "ms": 421,
+          "ms": 493,
           "ok": false,
           "path": "/admin",
           "status": 404,
@@ -177,51 +177,51 @@
         },
         {
           "method": "POST",
-          "ms": 192,
+          "ms": 160,
           "ok": true,
           "path": "/cart/addproductsimple/24?forceredirection=False",
           "status": 200
         },
         {
-          "ms": 1306,
+          "ms": 1294,
           "ok": true,
           "path": "/cart",
           "status": 200
         },
         {
           "method": "POST",
-          "ms": 58,
+          "ms": 52,
           "ok": true,
           "path": "/shoppingcart/deletecartitem?cartItemId={item}",
           "status": 200
         },
         {
-          "ms": 64,
+          "ms": 61,
           "ok": true,
           "path": "/cart",
           "status": 200
         },
         {
           "method": "POST",
-          "ms": 69,
+          "ms": 68,
           "ok": true,
           "path": "/login",
           "status": 302
         },
         {
-          "ms": 603,
+          "ms": 569,
           "ok": true,
           "path": "/customer/info",
           "status": 200
         },
         {
-          "ms": 24,
+          "ms": 23,
           "ok": true,
           "path": "/logout",
           "status": 302
         },
         {
-          "ms": 19,
+          "ms": 20,
           "ok": true,
           "path": "/customer/info",
           "status": 302
@@ -239,13 +239,13 @@
           "status": 404
         },
         {
-          "ms": 1,
+          "ms": 2,
           "ok": true,
           "path": "/Global.asax.cs",
           "status": 404
         },
         {
-          "ms": 1,
+          "ms": 2,
           "ok": true,
           "path": "/obj/",
           "status": 404
@@ -257,7 +257,7 @@
           "status": 404
         },
         {
-          "ms": 2,
+          "ms": 3,
           "ok": true,
           "path": "/bin_dotnet/SmartStore.Web.dll",
           "status": 404

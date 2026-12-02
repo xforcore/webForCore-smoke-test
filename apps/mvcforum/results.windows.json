@@ -2,213 +2,213 @@
   "id": "mvcforum",
   "stages": {
     "build": {
-      "at": "2026-11-29T20:07:52+00:00",
+      "at": "2026-12-02T22:47:50+00:00",
       "error_count": 0,
       "errors": [],
       "log": "apps\\mvcforum\\logs.windows\\build.log",
-      "seconds": 65,
+      "seconds": 86,
       "status": "pass",
       "summary": null,
-      "webforcore": "packages 0.10.2, webForCore-thirdparty 0.8.0"
+      "webforcore": "packages 0.10.4, webForCore-thirdparty 0.8.0"
     },
     "fetch": {
-      "at": "2026-11-29T20:06:47+00:00",
+      "at": "2026-12-02T22:46:24+00:00",
       "commit": "8ce337990e079950113dae594f9407bf04854ed5",
       "overlay": true,
       "status": "pass"
     },
     "smoke": {
-      "at": "2026-11-29T20:08:43+00:00",
+      "at": "2026-12-02T22:48:23+00:00",
       "checks": [
         {
-          "ms": 143,
+          "ms": 83,
           "ok": true,
           "path": "/",
           "status": 200
         },
         {
-          "ms": 632,
+          "ms": 423,
           "ok": true,
           "path": "/thread/read-me/",
           "status": 200
         },
         {
-          "ms": 266,
+          "ms": 158,
           "ok": true,
           "path": "/cat/example-category/",
           "status": 200
         },
         {
-          "ms": 113,
+          "ms": 59,
           "ok": true,
           "path": "/members/logon/",
           "status": 200
         },
         {
-          "ms": 106,
+          "ms": 39,
           "ok": true,
           "path": "/members/register/",
           "status": 200
         },
         {
-          "ms": 157,
+          "ms": 93,
           "ok": true,
           "path": "/home/latestrss/",
           "status": 200
         },
         {
-          "ms": 48,
+          "ms": 34,
           "ok": true,
           "path": "/api/TinyMce/UploadImage",
           "status": 405
         },
         {
-          "ms": 19,
+          "ms": 13,
           "ok": true,
           "path": "/Themes/Metro/Content/Styles/Theme.min.css",
           "status": 200
         },
         {
-          "ms": 96,
+          "ms": 56,
           "ok": true,
           "path": "/thread/read-me/",
           "status": 200
         },
         {
-          "ms": 42,
+          "ms": 59,
           "ok": true,
           "path": "/members/register/",
           "status": 200
         },
         {
           "method": "POST",
-          "ms": 258,
+          "ms": 182,
           "ok": true,
           "path": "/members/register/",
           "status": 302
         },
         {
-          "ms": 520,
+          "ms": 262,
           "ok": true,
           "path": "/profile/smokemember/",
           "status": 200
         },
         {
-          "ms": 20,
+          "ms": 15,
           "ok": true,
           "path": "/members/logoff/",
           "status": 302
         },
         {
-          "ms": 32,
+          "ms": 25,
           "ok": true,
           "path": "/members/logon/",
           "status": 200
         },
         {
           "method": "POST",
-          "ms": 66,
+          "ms": 73,
           "ok": true,
           "path": "/members/logon/",
           "status": 302
         },
         {
-          "ms": 564,
+          "ms": 563,
           "ok": true,
           "path": "/topic/create/",
           "status": 200
         },
         {
           "method": "POST",
-          "ms": 264,
+          "ms": 204,
           "ok": true,
           "path": "/topic/create/",
           "status": 302
         },
         {
-          "ms": 227,
+          "ms": 146,
           "ok": true,
           "path": "{topic}",
           "status": 200
         },
         {
           "method": "POST",
-          "ms": 104,
+          "ms": 79,
           "ok": true,
           "path": "/post/createpost/",
           "status": 200
         },
         {
-          "ms": 253,
+          "ms": 146,
           "ok": true,
           "path": "{topic}",
           "status": 200
         },
         {
-          "ms": 194,
+          "ms": 128,
           "ok": true,
           "path": "/topic/editposttopic/{post}/",
           "status": 200
         },
         {
           "method": "POST",
-          "ms": 55,
+          "ms": 42,
           "ok": true,
           "path": "/topic/editposttopic/{post}/",
           "status": 302
         },
         {
-          "ms": 118,
+          "ms": 66,
           "ok": true,
           "path": "{topic}",
           "status": 200
         },
         {
           "method": "POST",
-          "ms": 213,
+          "ms": 159,
           "ok": true,
           "path": "/post/deletepost/",
           "status": 302
         },
         {
-          "ms": 100,
+          "ms": 90,
           "ok": true,
           "path": "{topic}",
           "status": 200
         },
         {
-          "ms": 266,
+          "ms": 158,
           "ok": true,
           "path": "/search/?term=Smoke+Probe+Topic",
           "status": 200
         },
         {
           "method": "POST",
-          "ms": 66,
+          "ms": 47,
           "ok": true,
           "path": "/post/deletepost/",
           "status": 302
         },
         {
-          "ms": 9,
+          "ms": 8,
           "ok": true,
           "path": "{topic}",
           "status": 302
         },
         {
-          "ms": 1211,
+          "ms": 713,
           "ok": true,
           "path": "/admin/account/manage/?search=smokemember",
           "status": 200
         },
         {
-          "ms": 151,
+          "ms": 119,
           "ok": true,
           "path": "/admin/account/delete/{member}/?p=1&search=smokemember",
           "status": 302
         },
         {
-          "ms": 38,
+          "ms": 60,
           "ok": true,
           "path": "/admin/account/manage/?search=smokemember",
           "status": 200
@@ -220,7 +220,7 @@
           "status": 302
         },
         {
-          "ms": 9,
+          "ms": 6,
           "ok": true,
           "path": "/web.config",
           "status": 404
@@ -232,31 +232,31 @@
           "status": 404
         },
         {
-          "ms": 2,
+          "ms": 1,
           "ok": true,
           "path": "/Global.asax.cs",
           "status": 404
         },
         {
-          "ms": 2,
+          "ms": 1,
           "ok": true,
           "path": "/obj/",
           "status": 404
         },
         {
-          "ms": 2,
+          "ms": 1,
           "ok": true,
           "path": "/packages.config",
           "status": 404
         },
         {
-          "ms": 2,
+          "ms": 1,
           "ok": true,
           "path": "/bin_dotnet/MvcForum.Web.dll",
           "status": 404
         },
         {
-          "ms": 2,
+          "ms": 1,
           "ok": true,
           "path": "/bin_dotnet/webforcore-host/webforcore-host.dll",
           "status": 404

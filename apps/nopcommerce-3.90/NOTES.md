@@ -1,7 +1,8 @@
 # nopCommerce 3.90: migration notes
 
-Status: blocked until CI shows Windows (F89) passing every time: 37/37 on Linux on webForCore 0.9.0 (F86 and F88 fixed); on
-0.8.0, Windows passed 23/23 in only 2 of 5 runs (F89). An app is migrated only when every probe passes on both platforms every time.
+Status: migrated. On webForCore 0.10.4, 37/37 on Linux and Windows in round 0.10.4 (CI run 46972020266) and in three more
+runs of nopCommerce alone (46977350518, 46979772975, 46982343381). F89, which failed Windows runs intermittently since 0.8.0,
+is fixed in webForCore 0.10.4 (xforcore/webForCore#241).
 Source: https://github.com/nopSolutions/nopCommerce at `12d1f013`
 (tag `release-3.90`, the last MVC 5 release before nopCommerce moved to ASP.NET Core). Licence: the nopCommerce Public
 License 3.0, GPL-3.0 with an attribution term ("powered by nopCommerce" on every page, which the store keeps). The

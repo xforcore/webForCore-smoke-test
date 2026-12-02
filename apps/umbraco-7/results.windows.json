@@ -2,27 +2,27 @@
   "id": "umbraco-7",
   "stages": {
     "build": {
-      "at": "2026-11-29T20:12:29+00:00",
+      "at": "2026-12-02T23:02:53+00:00",
       "error_count": 0,
       "errors": [],
       "log": "apps\\umbraco-7\\logs.windows\\build.log",
-      "seconds": 127,
+      "seconds": 202,
       "status": "pass",
       "summary": null,
-      "webforcore": "packages 0.10.2"
+      "webforcore": "packages 0.10.4"
     },
     "fetch": {
-      "at": "2026-11-29T20:10:21+00:00",
+      "at": "2026-12-02T22:59:30+00:00",
       "commit": "bd60f4e2cea7ace2984dcfb8e61ef6512ea77c73",
       "overlay": true,
       "status": "pass"
     },
     "setup": {
-      "at": "2026-11-29T20:13:23+00:00",
+      "at": "2026-12-02T23:03:38+00:00",
       "created": [
         "umbraco7"
       ],
-      "date": "2026-11-29",
+      "date": "2026-12-02",
       "status": "pass",
       "steps": [
         {
@@ -65,52 +65,52 @@
       "summary": "7/7 steps"
     },
     "smoke": {
-      "at": "2026-11-29T20:13:37+00:00",
+      "at": "2026-12-02T23:03:50+00:00",
       "checks": [
         {
-          "ms": 20,
+          "ms": 17,
           "ok": true,
           "path": "/",
           "status": 200
         },
         {
-          "ms": 1642,
+          "ms": 1351,
           "ok": true,
           "path": "/umbraco/",
           "status": 200
         },
         {
-          "ms": 28,
+          "ms": 27,
           "ok": true,
           "path": "/install/",
           "status": 302
         },
         {
-          "ms": 84,
+          "ms": 30,
           "ok": true,
           "path": "/umbraco/backoffice/UmbracoApi/Authentication/IsAuthenticated",
           "status": 200
         },
         {
-          "ms": 18,
+          "ms": 14,
           "ok": true,
           "path": "/umbraco/backoffice/UmbracoApi/Section/GetSections",
           "status": 401
         },
         {
-          "ms": 83,
+          "ms": 53,
           "ok": true,
           "path": "/umbraco/LocalizedText",
           "status": 200
         },
         {
-          "ms": 78,
+          "ms": 76,
           "ok": true,
           "path": "/umbraco/Application",
           "status": 200
         },
         {
-          "ms": 40,
+          "ms": 41,
           "ok": true,
           "path": "/umbraco/BackOffice/signalr/hubs",
           "status": 200
@@ -122,19 +122,19 @@
           "status": 200
         },
         {
-          "ms": 1013,
+          "ms": 887,
           "ok": true,
           "path": "/umbraco/webservices/legacyAjaxCalls.asmx",
           "status": 200
         },
         {
-          "ms": 28,
+          "ms": 22,
           "ok": true,
           "path": "/umbraco/webservices/CheckForUpgrade.asmx/js",
           "status": 200
         },
         {
-          "ms": 35,
+          "ms": 33,
           "ok": true,
           "path": "/DependencyHandler.axd?s=L3VtYnJhY29fY2xpZW50L21vZGFsL3N0eWxlLmNzczs&t=Css&cdv=1",
           "status": 200
@@ -153,103 +153,103 @@
         },
         {
           "method": "POST",
-          "ms": 755,
+          "ms": 658,
           "ok": true,
           "path": "/umbraco/backoffice/UmbracoApi/Authentication/PostLogin",
           "status": 200
         },
         {
           "method": "POST",
-          "ms": 100,
+          "ms": 96,
           "ok": true,
           "path": "/umbraco/backoffice/UmbracoApi/Content/PostSave",
           "status": 417
         },
         {
           "method": "POST",
-          "ms": 1627,
+          "ms": 1225,
           "ok": true,
           "path": "/umbraco/backoffice/UmbracoApi/Content/PostSave",
           "status": 200
         },
         {
-          "ms": 306,
+          "ms": 199,
           "ok": true,
           "path": "/",
           "status": 200
         },
         {
           "method": "POST",
-          "ms": 336,
+          "ms": 313,
           "ok": true,
           "path": "/umbraco/backoffice/UmbracoApi/Content/PostSave",
           "status": 200
         },
         {
-          "ms": 20,
+          "ms": 28,
           "ok": true,
           "path": "/",
           "status": 200
         },
         {
           "method": "POST",
-          "ms": 138,
+          "ms": 151,
           "ok": true,
           "path": "/umbraco/backoffice/UmbracoApi/Content/PostUnPublish?id={page}",
           "status": 200
         },
         {
-          "ms": 7,
+          "ms": 6,
           "ok": true,
           "path": "/",
           "status": 200
         },
         {
           "method": "DELETE",
-          "ms": 88,
+          "ms": 89,
           "ok": true,
           "path": "/umbraco/backoffice/UmbracoApi/Content/DeleteById?id={page}",
           "status": 200
         },
         {
-          "ms": 26,
+          "ms": 28,
           "ok": true,
           "path": "/umbraco/backoffice/UmbracoApi/Content/GetById?id={page}",
           "status": 200
         },
         {
           "method": "DELETE",
-          "ms": 281,
+          "ms": 231,
           "ok": true,
           "path": "/umbraco/backoffice/UmbracoApi/Content/EmptyRecycleBin",
           "status": 200
         },
         {
-          "ms": 20,
+          "ms": 21,
           "ok": true,
           "path": "/umbraco/backoffice/UmbracoApi/Content/GetById?id={page}",
           "status": 404
         },
         {
-          "ms": 47,
+          "ms": 6,
           "ok": true,
           "path": "/web.config",
           "status": 404
         },
         {
-          "ms": 4,
+          "ms": 3,
           "ok": true,
           "path": "/App_Data/",
           "status": 404
         },
         {
-          "ms": 3,
+          "ms": 2,
           "ok": true,
           "path": "/Global.asax.cs",
           "status": 404
         },
         {
-          "ms": 3,
+          "ms": 2,
           "ok": true,
           "path": "/obj/",
           "status": 404
@@ -267,7 +267,7 @@
           "status": 404
         },
         {
-          "ms": 3,
+          "ms": 2,
           "ok": true,
           "path": "/bin_dotnet/webforcore-host/webforcore-host.dll",
           "status": 404

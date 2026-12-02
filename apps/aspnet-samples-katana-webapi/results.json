@@ -17,26 +17,26 @@
       ]
     },
     "build": {
-      "at": "2026-11-29T19:46:19+00:00",
+      "at": "2026-12-02T22:38:43+00:00",
       "error_count": 0,
       "errors": [],
       "log": "apps/aspnet-samples-katana-webapi/logs/build.log",
-      "seconds": 11,
+      "seconds": 17,
       "status": "pass",
       "summary": null,
-      "webforcore": "packages 0.10.2"
+      "webforcore": "packages 0.10.4"
     },
     "fetch": {
-      "at": "2026-11-29T19:46:08+00:00",
+      "at": "2026-12-02T22:38:25+00:00",
       "commit": "f7d4a776327df09c13b39489b122209c5d04693b",
       "overlay": true,
       "status": "pass"
     },
     "smoke": {
-      "at": "2026-11-29T19:46:27+00:00",
+      "at": "2026-12-02T22:39:01+00:00",
       "checks": [
         {
-          "ms": 47,
+          "ms": 66,
           "ok": true,
           "path": "/Customer/7",
           "status": 200
@@ -49,7 +49,7 @@
         },
         {
           "method": "POST",
-          "ms": 13,
+          "ms": 14,
           "ok": true,
           "path": "/Customer/7",
           "status": 405

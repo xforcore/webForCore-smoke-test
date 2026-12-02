@@ -100,8 +100,8 @@ index b9cdbfa..2ae1991 100644
 -    <Compile Include="Results\OkFileDownloadResult.cs" />
 -    <Compile Include="Results\OkTextPlainResult.cs" />
 +    <!-- webForCore 0.4.0 packages (GitHub release): "webForCore" is the "Always" set. -->
-+    <PackageReference Include="webForCore" Version="0.10.2" />
-+    <PackageReference Include="webForCore.Web.Http.WebHost" Version="0.10.2" />
++    <PackageReference Include="webForCore" Version="0.10.4" />
++    <PackageReference Include="webForCore.Web.Http.WebHost" Version="0.10.4" />
    </ItemGroup>
 +
    <ItemGroup>

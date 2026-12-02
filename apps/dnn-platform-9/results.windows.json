@@ -2,27 +2,27 @@
   "id": "dnn-platform-9",
   "stages": {
     "build": {
-      "at": "2026-11-29T19:59:12+00:00",
+      "at": "2026-12-02T22:49:44+00:00",
       "error_count": 0,
       "errors": [],
       "log": "apps\\dnn-platform-9\\logs.windows\\build.log",
-      "seconds": 97,
+      "seconds": 104,
       "status": "pass",
       "summary": null,
-      "webforcore": "packages 0.10.2"
+      "webforcore": "packages 0.10.4"
     },
     "fetch": {
-      "at": "2026-11-29T19:57:34+00:00",
+      "at": "2026-12-02T22:47:59+00:00",
       "commit": "53cdf4750477293b4e6316b4d91e1d5e43610127",
       "overlay": true,
       "status": "pass"
     },
     "setup": {
-      "at": "2026-11-29T20:00:18+00:00",
+      "at": "2026-12-02T22:50:49+00:00",
       "created": [
         "dnn9"
       ],
-      "date": "2026-11-29",
+      "date": "2026-12-02",
       "status": "pass",
       "steps": [
         {
@@ -34,11 +34,11 @@
       "summary": "1/1 steps"
     },
     "smoke": {
-      "at": "2026-11-29T20:00:45+00:00",
+      "at": "2026-12-02T22:51:15+00:00",
       "checks": [
         {
           "expected_text": "Xcillion",
-          "ms": 5674,
+          "ms": 5324,
           "ok": false,
           "path": "/",
           "stack": [
@@ -49,7 +49,7 @@
         },
         {
           "expected_text": "dnn_ctr_Login",
-          "ms": 5581,
+          "ms": 5313,
           "ok": false,
           "path": "/Login.aspx",
           "status": 404,
@@ -57,32 +57,32 @@
         },
         {
           "expected_text": "Canada",
-          "ms": 5780,
+          "ms": 5384,
           "ok": false,
           "path": "/API/InternalServices/CountryRegion/Countries",
           "status": 404,
           "title": "{0}"
         },
         {
-          "ms": 3355,
+          "ms": 3539,
           "ok": true,
           "path": "/js/dnn.js",
           "status": 200
         },
         {
-          "ms": 76,
+          "ms": 92,
           "ok": true,
           "path": "/web.config",
           "status": 404
         },
         {
-          "ms": 4,
+          "ms": 7,
           "ok": true,
           "path": "/App_Data/",
           "status": 404
         },
         {
-          "ms": 2,
+          "ms": 3,
           "ok": true,
           "path": "/Global.asax.cs",
           "status": 404
@@ -100,7 +100,7 @@
           "status": 404
         },
         {
-          "ms": 2,
+          "ms": 3,
           "ok": true,
           "path": "/bin_dotnet/DotNetNuke.Website.dll",
           "status": 404
