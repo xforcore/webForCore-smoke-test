@@ -18,203 +18,203 @@
       ]
     },
     "build": {
-      "at": "2026-11-29T19:48:06+00:00",
+      "at": "2026-12-02T21:16:02+00:00",
       "error_count": 0,
       "errors": [],
       "log": "apps/aspnetdocs-contoso-university/logs/build.log",
-      "seconds": 8,
+      "seconds": 9,
       "status": "pass",
       "summary": null,
-      "webforcore": "packages 0.10.2"
+      "webforcore": "packages 0.10.4"
     },
     "fetch": {
-      "at": "2026-11-29T19:47:58+00:00",
+      "at": "2026-12-02T21:15:52+00:00",
       "commit": "bbfca35de1c811927fbd019d51969aa878dbd032",
       "overlay": true,
       "status": "pass"
     },
     "smoke": {
-      "at": "2026-11-29T19:48:27+00:00",
+      "at": "2026-12-02T21:16:28+00:00",
       "checks": [
         {
-          "ms": 11,
+          "ms": 10,
           "ok": true,
           "path": "/",
           "status": 200
         },
         {
-          "ms": 12180,
+          "ms": 13089,
           "ok": true,
           "path": "/Student",
           "status": 200
         },
         {
-          "ms": 26,
+          "ms": 24,
           "ok": true,
           "path": "/Student?sortOrder=name_desc&searchString=an",
           "status": 200
         },
         {
-          "ms": 51,
+          "ms": 46,
           "ok": true,
           "path": "/Student/Create",
           "status": 200
         },
         {
-          "ms": 323,
+          "ms": 372,
           "ok": true,
           "path": "/Course",
           "status": 200
         },
         {
-          "ms": 415,
+          "ms": 492,
           "ok": true,
           "path": "/Instructor?id=9&courseID=2042",
           "status": 200
         },
         {
-          "ms": 366,
+          "ms": 304,
           "ok": true,
           "path": "/Department",
           "status": 200
         },
         {
-          "ms": 26,
+          "ms": 27,
           "ok": true,
           "path": "/Home/About",
           "status": 200
         },
         {
-          "ms": 15,
+          "ms": 13,
           "ok": true,
           "path": "/Content/Site.css",
           "status": 200
         },
         {
-          "ms": 8,
+          "ms": 6,
           "ok": true,
           "path": "/Student/Create",
           "status": 200
         },
         {
           "method": "POST",
-          "ms": 24,
+          "ms": 22,
           "ok": true,
           "path": "/Student/Create",
           "status": 200
         },
         {
           "method": "POST",
-          "ms": 10,
+          "ms": 9,
           "ok": true,
           "path": "/Student/Create",
           "status": 302
         },
         {
-          "ms": 15,
+          "ms": 13,
           "ok": true,
           "path": "/Student?searchString=Smokeman",
           "status": 200
         },
         {
-          "ms": 25,
+          "ms": 22,
           "ok": true,
           "path": "/Student/Edit/{student}",
+          "status": 200
+        },
+        {
+          "method": "POST",
+          "ms": 9,
+          "ok": true,
+          "path": "/Student/Edit/{student}",
+          "status": 302
+        },
+        {
+          "ms": 10,
+          "ok": true,
+          "path": "/Student/Details/{student}",
+          "status": 200
+        },
+        {
+          "ms": 9,
+          "ok": true,
+          "path": "/Student/Delete/{student}",
           "status": 200
         },
         {
           "method": "POST",
           "ms": 10,
           "ok": true,
-          "path": "/Student/Edit/{student}",
-          "status": 302
-        },
-        {
-          "ms": 12,
-          "ok": true,
-          "path": "/Student/Details/{student}",
-          "status": 200
-        },
-        {
-          "ms": 11,
-          "ok": true,
-          "path": "/Student/Delete/{student}",
-          "status": 200
-        },
-        {
-          "method": "POST",
-          "ms": 11,
-          "ok": true,
           "path": "/Student/Delete/{student}",
           "status": 302
         },
         {
-          "ms": 4,
+          "ms": 3,
           "ok": true,
           "path": "/Student/Details/{student}",
           "status": 404
         },
         {
-          "ms": 16,
+          "ms": 13,
           "ok": true,
           "path": "/Department/Create",
           "status": 200
         },
         {
           "method": "POST",
-          "ms": 17,
+          "ms": 16,
           "ok": true,
           "path": "/Department/Create",
           "status": 302
         },
         {
-          "ms": 6,
+          "ms": 5,
           "ok": true,
           "path": "/Department",
           "status": 200
         },
         {
-          "ms": 16,
+          "ms": 15,
           "ok": true,
           "path": "/Department/Edit/{department}",
           "status": 200
         },
         {
           "method": "POST",
-          "ms": 15,
+          "ms": 14,
           "ok": true,
           "path": "/Department/Edit/{department}",
           "status": 302
         },
         {
           "method": "POST",
-          "ms": 25,
+          "ms": 24,
           "ok": true,
           "path": "/Department/Edit/{department}",
           "status": 200
         },
         {
-          "ms": 20,
+          "ms": 19,
           "ok": true,
           "path": "/Department/Details/{department}",
           "status": 200
         },
         {
-          "ms": 12,
+          "ms": 9,
           "ok": true,
           "path": "/Department/Delete/{department}",
           "status": 200
         },
         {
           "method": "POST",
-          "ms": 20,
+          "ms": 16,
           "ok": true,
           "path": "/Department/Delete/{department}",
           "status": 302
         },
         {
           "method": "POST",
-          "ms": 6,
+          "ms": 5,
           "ok": true,
           "path": "/Department/Delete/{department}",
           "status": 302
@@ -226,13 +226,13 @@
           "status": 404
         },
         {
-          "ms": 6,
+          "ms": 7,
           "ok": true,
           "path": "/web.config",
           "status": 404
         },
         {
-          "ms": 2,
+          "ms": 1,
           "ok": true,
           "path": "/App_Data/",
           "status": 404
@@ -244,7 +244,7 @@
           "status": 404
         },
         {
-          "ms": 2,
+          "ms": 1,
           "ok": true,
           "path": "/obj/",
           "status": 404

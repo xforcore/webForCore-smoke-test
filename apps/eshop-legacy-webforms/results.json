@@ -17,68 +17,68 @@
       ]
     },
     "build": {
-      "at": "2026-11-29T19:45:03+00:00",
+      "at": "2026-12-02T21:17:20+00:00",
       "error_count": 0,
       "errors": [],
       "log": "apps/eshop-legacy-webforms/logs/build.log",
-      "seconds": 9,
+      "seconds": 13,
       "status": "pass",
       "summary": null,
-      "webforcore": "packages 0.10.2"
+      "webforcore": "packages 0.10.4"
     },
     "fetch": {
-      "at": "2026-11-29T19:44:53+00:00",
+      "at": "2026-12-02T21:17:07+00:00",
       "commit": "63bc9ec4414d7e281dc9f9d7bdcf70030950457d",
       "overlay": true,
       "status": "pass"
     },
     "smoke": {
-      "at": "2026-11-29T19:45:16+00:00",
+      "at": "2026-12-02T21:17:30+00:00",
       "checks": [
         {
-          "ms": 14,
+          "ms": 15,
           "ok": true,
           "path": "/",
           "status": 200
         },
         {
-          "ms": 9,
+          "ms": 12,
           "ok": true,
           "path": "/Default/index/1/size/10",
           "status": 200
         },
         {
-          "ms": 461,
+          "ms": 355,
           "ok": true,
           "path": "/Catalog/Details/1",
           "status": 200
         },
         {
-          "ms": 28,
+          "ms": 31,
           "ok": true,
           "path": "/Catalog/Create",
           "status": 200
         },
         {
-          "ms": 7,
+          "ms": 6,
           "ok": true,
           "path": "/About.aspx",
           "status": 200
         },
         {
-          "ms": 13,
+          "ms": 15,
           "ok": true,
           "path": "/Content/site.css",
           "status": 200
         },
         {
-          "ms": 9,
+          "ms": 11,
           "ok": true,
           "path": "/bundles/MsAjaxJs",
           "status": 200
         },
         {
-          "ms": 11,
+          "ms": 14,
           "ok": true,
           "path": "/Pics/1.png",
           "status": 200
@@ -91,13 +91,13 @@
         },
         {
           "method": "POST",
-          "ms": 26,
+          "ms": 29,
           "ok": true,
           "path": "/Catalog/Create",
           "status": 302
         },
         {
-          "ms": 5,
+          "ms": 6,
           "ok": true,
           "path": "/Default/index/0/size/50",
           "status": 200
@@ -109,7 +109,7 @@
           "status": 200
         },
         {
-          "ms": 9,
+          "ms": 10,
           "ok": true,
           "path": "/Catalog/Edit/{item}",
           "status": 200
@@ -165,7 +165,7 @@
           "status": 404
         },
         {
-          "ms": 2,
+          "ms": 1,
           "ok": true,
           "path": "/Global.asax.cs",
           "status": 404
@@ -177,7 +177,7 @@
           "status": 404
         },
         {
-          "ms": 2,
+          "ms": 1,
           "ok": true,
           "path": "/packages.config",
           "status": 404

@@ -2,153 +2,153 @@
   "id": "odata-samples-compositekey",
   "stages": {
     "build": {
-      "at": "2026-11-29T20:02:20+00:00",
+      "at": "2026-12-02T21:22:59+00:00",
       "error_count": 0,
       "errors": [],
       "log": "apps\\odata-samples-compositekey\\logs.windows\\build.log",
-      "seconds": 30,
+      "seconds": 86,
       "status": "pass",
       "summary": null,
-      "webforcore": "packages 0.10.2"
+      "webforcore": "packages 0.10.4"
     },
     "fetch": {
-      "at": "2026-11-29T20:01:50+00:00",
+      "at": "2026-12-02T21:21:33+00:00",
       "commit": "2e60476b62d411fbac8265b4e23a5d8f414676c7",
       "overlay": true,
       "status": "pass"
     },
     "smoke": {
-      "at": "2026-11-29T20:02:32+00:00",
+      "at": "2026-12-02T21:23:13+00:00",
       "checks": [
         {
-          "ms": 13,
+          "ms": 17,
           "ok": true,
           "path": "/",
           "status": 200
         },
         {
-          "ms": 41,
+          "ms": 52,
           "ok": true,
           "path": "/$metadata",
           "status": 200
         },
         {
-          "ms": 74,
+          "ms": 94,
           "ok": true,
           "path": "/People",
           "status": 200
         },
         {
-          "ms": 36,
+          "ms": 47,
           "ok": true,
           "path": "/People(FirstName='Kate',LastName='Jones')",
           "status": 200
         },
         {
-          "ms": 5,
+          "ms": 7,
           "ok": true,
           "path": "/People(FirstName='Kate',LastName='Nobody')",
           "status": 404
         },
         {
-          "ms": 85,
+          "ms": 117,
           "ok": true,
           "path": "/People?$filter=Age%20gt%205&$orderby=Age%20desc&$select=LastName",
           "status": 200
         },
         {
-          "ms": 9,
+          "ms": 13,
           "ok": true,
           "path": "/People/$count",
           "status": 200
         },
         {
-          "ms": 3,
+          "ms": 5,
           "ok": true,
           "path": "/People?$format=application/xml",
           "status": 200
         },
         {
           "method": "POST",
-          "ms": 70,
+          "ms": 84,
           "ok": true,
           "path": "/People",
           "status": 201
         },
         {
-          "ms": 6,
+          "ms": 10,
           "ok": true,
           "path": "{person}",
           "status": 200
         },
         {
           "method": "PATCH",
-          "ms": 15,
+          "ms": 19,
           "ok": true,
           "path": "{person}",
           "status": 204
         },
         {
-          "ms": 3,
+          "ms": 4,
           "ok": true,
           "path": "{person}",
           "status": 200
         },
         {
           "method": "PUT",
-          "ms": 9,
+          "ms": 12,
           "ok": true,
           "path": "{person}",
           "status": 200
         },
         {
-          "ms": 11,
+          "ms": 14,
           "ok": true,
           "path": "/People?$filter=LastName%20eq%20'Test'&$select=Age",
           "status": 200
         },
         {
           "method": "DELETE",
-          "ms": 4,
+          "ms": 6,
           "ok": true,
           "path": "{person}",
           "status": 204
         },
         {
-          "ms": 5,
+          "ms": 3,
           "ok": true,
           "path": "{person}",
           "status": 404
         },
         {
-          "ms": 3,
+          "ms": 4,
           "ok": true,
           "path": "/People/$count",
           "status": 200
         },
         {
           "method": "POST",
-          "ms": 9,
+          "ms": 13,
           "ok": true,
           "path": "/People",
           "status": 400
         },
         {
           "method": "PATCH",
-          "ms": 3,
+          "ms": 6,
           "ok": true,
           "path": "/People(FirstName='No',LastName='One')",
           "status": 404
         },
         {
           "method": "DELETE",
-          "ms": 2,
+          "ms": 3,
           "ok": true,
           "path": "/People(FirstName='No',LastName='One')",
           "status": 404
         },
         {
-          "ms": 6,
+          "ms": 8,
           "ok": true,
           "path": "/web.config",
           "status": 404
@@ -160,19 +160,19 @@
           "status": 404
         },
         {
-          "ms": 1,
+          "ms": 2,
           "ok": true,
           "path": "/Global.asax.cs",
           "status": 404
         },
         {
-          "ms": 1,
+          "ms": 2,
           "ok": true,
           "path": "/obj/",
           "status": 404
         },
         {
-          "ms": 1,
+          "ms": 2,
           "ok": true,
           "path": "/packages.config",
           "status": 404
@@ -184,7 +184,7 @@
           "status": 404
         },
         {
-          "ms": 1,
+          "ms": 2,
           "ok": true,
           "path": "/bin_dotnet/webforcore-host/webforcore-host.dll",
           "status": 404

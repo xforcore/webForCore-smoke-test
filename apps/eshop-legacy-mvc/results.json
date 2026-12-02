@@ -27,68 +27,68 @@
       ]
     },
     "build": {
-      "at": "2026-11-29T20:04:42+00:00",
+      "at": "2026-12-02T21:20:43+00:00",
       "error_count": 0,
       "errors": [],
       "log": "apps/eshop-legacy-mvc/logs/build.log",
-      "seconds": 12,
+      "seconds": 13,
       "status": "pass",
       "summary": null,
-      "webforcore": "packages 0.10.2"
+      "webforcore": "packages 0.10.4"
     },
     "fetch": {
-      "at": "2026-11-29T20:04:29+00:00",
+      "at": "2026-12-02T21:20:30+00:00",
       "commit": "63bc9ec4414d7e281dc9f9d7bdcf70030950457d",
       "overlay": true,
       "status": "pass"
     },
     "smoke": {
-      "at": "2026-11-29T20:05:05+00:00",
+      "at": "2026-12-02T21:21:08+00:00",
       "checks": [
         {
-          "ms": 20,
+          "ms": 27,
           "ok": true,
           "path": "/",
           "status": 200
         },
         {
-          "ms": 37,
+          "ms": 64,
           "ok": true,
           "path": "/Catalog/Details/1",
           "status": 200
         },
         {
-          "ms": 67,
+          "ms": 96,
           "ok": true,
           "path": "/Catalog/Create",
           "status": 200
         },
         {
-          "ms": 21,
+          "ms": 28,
           "ok": true,
           "path": "/items/1/pic",
           "status": 200
         },
         {
-          "ms": 82,
+          "ms": 105,
           "ok": true,
           "path": "/api/brands",
           "status": 200
         },
         {
-          "ms": 16,
+          "ms": 19,
           "ok": true,
           "path": "/api/brands/1",
           "status": 200
         },
         {
-          "ms": 13,
+          "ms": 19,
           "ok": true,
           "path": "/Content/base.css",
           "status": 200
         },
         {
-          "ms": 9,
+          "ms": 11,
           "ok": true,
           "path": "/Content/css",
           "status": 200
@@ -100,20 +100,20 @@
           "status": 200
         },
         {
-          "ms": 9,
+          "ms": 10,
           "ok": true,
           "path": "/Catalog/Create",
           "status": 200
         },
         {
           "method": "POST",
-          "ms": 31,
+          "ms": 41,
           "ok": true,
           "path": "/Catalog/Create",
           "status": 302
         },
         {
-          "ms": 14,
+          "ms": 21,
           "ok": true,
           "path": "/Catalog/Index?pageSize=100",
           "status": 200
@@ -126,7 +126,7 @@
         },
         {
           "method": "POST",
-          "ms": 16,
+          "ms": 19,
           "ok": true,
           "path": "/Catalog/Edit/{item}",
           "status": 302
@@ -138,34 +138,34 @@
           "status": 200
         },
         {
-          "ms": 13,
+          "ms": 12,
           "ok": true,
           "path": "/Catalog/Delete/{item}",
           "status": 200
         },
         {
           "method": "POST",
-          "ms": 19,
+          "ms": 21,
           "ok": true,
           "path": "/Catalog/Delete/{item}",
           "status": 302
         },
         {
-          "ms": 6,
+          "ms": 5,
           "ok": true,
           "path": "/Catalog/Details/{item}",
           "status": 404
         },
         {
           "method": "POST",
-          "ms": 16,
+          "ms": 21,
           "ok": true,
           "path": "/Catalog/Create",
           "status": 500
         },
         {
           "method": "DELETE",
-          "ms": 6,
+          "ms": 5,
           "ok": true,
           "path": "/api/brands/1",
           "status": 200
@@ -178,14 +178,14 @@
           "status": 404
         },
         {
-          "ms": 5,
+          "ms": 6,
           "ok": true,
           "path": "/api/brands/1",
           "status": 200
         },
         {
           "method": "POST",
-          "ms": 12,
+          "ms": 14,
           "ok": true,
           "path": "/api/brands",
           "status": 405
@@ -215,7 +215,7 @@
           "status": 404
         },
         {
-          "ms": 1,
+          "ms": 2,
           "ok": true,
           "path": "/packages.config",
           "status": 404

@@ -37,27 +37,27 @@
       ]
     },
     "build": {
-      "at": "2026-11-29T20:06:59+00:00",
+      "at": "2026-12-02T21:25:15+00:00",
       "error_count": 0,
       "errors": [],
       "log": "apps/umbraco-8/logs/build.log",
-      "seconds": 42,
+      "seconds": 44,
       "status": "pass",
       "summary": null,
-      "webforcore": "packages 0.10.2"
+      "webforcore": "packages 0.10.4"
     },
     "fetch": {
-      "at": "2026-11-29T20:06:17+00:00",
+      "at": "2026-12-02T21:24:31+00:00",
       "commit": "4fbf8020bf08dc26bf93f01b02bc39852ee36553",
       "overlay": true,
       "status": "pass"
     },
     "setup": {
-      "at": "2026-11-29T20:07:12+00:00",
+      "at": "2026-12-02T21:25:30+00:00",
       "created": [
         "umbraco8"
       ],
-      "date": "2026-11-29",
+      "date": "2026-12-02",
       "status": "pass",
       "steps": [
         {
@@ -93,16 +93,16 @@
       "summary": "6/6 steps"
     },
     "smoke": {
-      "at": "2026-11-29T20:07:59+00:00",
+      "at": "2026-12-02T21:26:17+00:00",
       "checks": [
         {
-          "ms": 13,
+          "ms": 12,
           "ok": true,
           "path": "/",
           "status": 200
         },
         {
-          "ms": 20,
+          "ms": 19,
           "ok": true,
           "path": "/config/splashes/noNodes.aspx",
           "status": 302
@@ -114,25 +114,25 @@
           "status": 302
         },
         {
-          "ms": 371,
+          "ms": 361,
           "ok": true,
           "path": "/umbraco/",
           "status": 200
         },
         {
-          "ms": 18,
+          "ms": 19,
           "ok": true,
           "path": "/umbraco/Application",
           "status": 200
         },
         {
-          "ms": 18,
+          "ms": 17,
           "ok": true,
           "path": "/umbraco/LocalizedText",
           "status": 200
         },
         {
-          "ms": 58,
+          "ms": 56,
           "ok": true,
           "path": "/umbraco/backoffice/UmbracoApi/Authentication/IsAuthenticated",
           "status": 200
@@ -150,7 +150,7 @@
           "status": 200
         },
         {
-          "ms": 14,
+          "ms": 13,
           "ok": true,
           "path": "/umbraco/BackOffice/signalr/negotiate?clientProtocol=1.5",
           "status": 200
@@ -168,7 +168,7 @@
           "status": 200
         },
         {
-          "ms": 8,
+          "ms": 9,
           "ok": true,
           "path": "/Umbraco/assets/img/login.jpg",
           "status": 200
@@ -181,46 +181,46 @@
         },
         {
           "method": "POST",
-          "ms": 210,
+          "ms": 220,
           "ok": true,
           "path": "/umbraco/backoffice/UmbracoApi/Authentication/PostLogin",
           "status": 200
         },
         {
-          "ms": 28,
+          "ms": 27,
           "ok": true,
           "path": "/umbraco/backoffice/UmbracoApi/Authentication/GetCurrentUser",
           "status": 200
         },
         {
           "method": "POST",
-          "ms": 45,
+          "ms": 42,
           "ok": true,
           "path": "/umbraco/backoffice/UmbracoApi/Content/PostSave",
           "status": 417
         },
         {
           "method": "POST",
-          "ms": 319,
+          "ms": 313,
           "ok": true,
           "path": "/umbraco/backoffice/UmbracoApi/Content/PostSave",
           "status": 200
         },
         {
-          "ms": 6,
+          "ms": 7,
           "ok": true,
           "path": "{url}",
           "status": 200
         },
         {
           "method": "POST",
-          "ms": 65,
+          "ms": 61,
           "ok": true,
           "path": "/umbraco/backoffice/UmbracoApi/Content/PostSave",
           "status": 200
         },
         {
-          "ms": 5,
+          "ms": 4,
           "ok": true,
           "path": "{edited}",
           "status": 200
@@ -240,78 +240,78 @@
         },
         {
           "method": "DELETE",
-          "ms": 69,
+          "ms": 60,
           "ok": true,
           "path": "/umbraco/backoffice/UmbracoApi/Content/DeleteById?id={page}",
           "status": 200
         },
         {
-          "ms": 17,
+          "ms": 16,
           "ok": true,
           "path": "/umbraco/backoffice/UmbracoApi/Content/GetById?id={page}",
           "status": 200
         },
         {
           "method": "DELETE",
-          "ms": 91,
+          "ms": 90,
           "ok": true,
           "path": "/umbraco/backoffice/UmbracoApi/Content/EmptyRecycleBin",
           "status": 200
         },
         {
-          "ms": 14,
+          "ms": 71,
           "ok": true,
           "path": "/umbraco/backoffice/UmbracoApi/Content/GetById?id={page}",
           "status": 404
         },
         {
           "method": "POST",
-          "ms": 207,
+          "ms": 146,
           "ok": true,
           "path": "/umbraco/backoffice/UmbracoApi/Media/PostAddFolder",
           "status": 200
         },
         {
-          "ms": 54,
+          "ms": 49,
           "ok": true,
           "path": "/umbraco/backoffice/UmbracoApi/Media/GetChildren?id=-1",
           "status": 200
         },
         {
           "method": "DELETE",
-          "ms": 8,
+          "ms": 9,
           "ok": true,
           "path": "/umbraco/backoffice/UmbracoApi/Media/DeleteById?id={folder}",
           "status": 405
         },
         {
           "method": "POST",
-          "ms": 55,
+          "ms": 58,
           "ok": true,
           "path": "/umbraco/backoffice/UmbracoApi/Media/DeleteById?id={folder}",
           "status": 200
         },
         {
           "method": "DELETE",
-          "ms": 43,
+          "ms": 35,
           "ok": true,
           "path": "/umbraco/backoffice/UmbracoApi/Media/EmptyRecycleBin",
           "status": 200
         },
         {
-          "ms": 12,
+          "ms": 11,
           "ok": true,
           "path": "/umbraco/backoffice/UmbracoApi/Media/GetById?id={folder}",
           "status": 404
         },
         {
-          "ms": 6,
+          "ms": 5,
           "ok": true,
           "path": "/web.config",
           "status": 404
         },
         {
-          "ms": 2,
+          "ms": 1,
           "ok": true,
           "path": "/App_Data/",
           "status": 404

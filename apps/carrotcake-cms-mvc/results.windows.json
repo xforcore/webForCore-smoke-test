@@ -2,27 +2,27 @@
   "id": "carrotcake-cms-mvc",
   "stages": {
     "build": {
-      "at": "2026-11-29T20:04:11+00:00",
+      "at": "2026-12-02T21:21:09+00:00",
       "error_count": 0,
       "errors": [],
       "log": "apps\\carrotcake-cms-mvc\\logs.windows\\build.log",
-      "seconds": 49,
+      "seconds": 42,
       "status": "pass",
       "summary": null,
-      "webforcore": "packages 0.10.2"
+      "webforcore": "packages 0.10.4"
     },
     "fetch": {
-      "at": "2026-11-29T20:03:22+00:00",
+      "at": "2026-12-02T21:20:26+00:00",
       "commit": "bfc5c38eba9564824a1c58d6ccd935a3755a2d61",
       "overlay": true,
       "status": "pass"
     },
     "setup": {
-      "at": "2026-11-29T20:04:36+00:00",
+      "at": "2026-12-02T21:21:29+00:00",
       "created": [
         "CarrotCakeMVC"
       ],
-      "date": "2026-11-29",
+      "date": "2026-12-02",
       "status": "pass",
       "steps": [
         {
@@ -59,46 +59,46 @@
       "summary": "6/6 steps"
     },
     "smoke": {
-      "at": "2026-11-29T20:04:45+00:00",
+      "at": "2026-12-02T21:21:37+00:00",
       "checks": [
         {
-          "ms": 91,
+          "ms": 70,
           "ok": true,
           "path": "/",
           "status": 200
         },
         {
-          "ms": 190,
+          "ms": 158,
           "ok": true,
           "path": "/index",
           "status": 200
         },
         {
-          "ms": 100,
+          "ms": 75,
           "ok": true,
           "path": "/rss.ashx",
           "status": 200
         },
         {
-          "ms": 24,
+          "ms": 14,
           "ok": true,
           "path": "/carrotwarewebresource.ashx?r=Q2Fycm90d2FyZS5XZWIuVUkuQ29tcG9uZW50cy5qcXVlcnliYXNpYy5qcXVlcnktdWktbGlnaHRncmVlbi5jc3M6Q2Fycm90d2FyZS5XZWIuVUkuQ29tcG9uZW50cy5kbGw=",
           "status": 200
         },
         {
-          "ms": 63,
+          "ms": 52,
           "ok": true,
           "path": "/c3-admin/Login",
           "status": 200
         },
         {
-          "ms": 10,
+          "ms": 8,
           "ok": true,
           "path": "/c3-admin/",
           "status": 302
         },
         {
-          "ms": 28,
+          "ms": 21,
           "ok": true,
           "path": "/Assets/Admin/skins/logon.classic.min.css",
           "status": 200
@@ -111,58 +111,39 @@
         },
         {
           "method": "POST",
-          "ms": 1583,
+          "ms": 1162,
           "ok": true,
           "path": "/c3-admin/Login",
           "status": 200
         },
         {
-          "ms": 7,
+          "ms": 5,
           "ok": true,
           "path": "/c3-admin/Login",
           "status": 200
         },
         {
           "method": "POST",
-          "ms": 98,
+          "ms": 77,
           "ok": true,
           "path": "/c3-admin/Login",
           "status": 302
         },
         {
-          "ms": 111,
+          "ms": 104,
           "ok": true,
           "path": "/c3-admin/CategoryAddEdit",
           "status": 200
         },
         {
           "method": "POST",
-          "ms": 64,
+          "ms": 49,
           "ok": true,
           "path": "/c3-admin/CategoryAddEdit",
           "status": 302
         },
         {
-          "ms": 13,
-          "ok": true,
-          "path": "/c3-admin/CategoryAddEdit/{category}",
-          "status": 200
-        },
-        {
-          "method": "POST",
-          "ms": 40,
-          "ok": true,
-          "path": "/c3-admin/CategoryAddEdit/{category}",
-          "status": 302
-        },
-        {
-          "ms": 38,
-          "ok": true,
-          "path": "/c3-admin/CategoryIndex",
-          "status": 200
-        },
-        {
-          "ms": 7,
+          "ms": 9,
           "ok": true,
           "path": "/c3-admin/CategoryAddEdit/{category}",
           "status": 200
@@ -171,99 +152,118 @@
           "method": "POST",
           "ms": 33,
           "ok": true,
-          "path": "/c3-admin/CategoryDelete",
+          "path": "/c3-admin/CategoryAddEdit/{category}",
           "status": 302
         },
         {
-          "ms": 12,
+          "ms": 29,
           "ok": true,
           "path": "/c3-admin/CategoryIndex",
           "status": 200
         },
         {
-          "ms": 194,
+          "ms": 5,
+          "ok": true,
+          "path": "/c3-admin/CategoryAddEdit/{category}",
+          "status": 200
+        },
+        {
+          "method": "POST",
+          "ms": 27,
+          "ok": true,
+          "path": "/c3-admin/CategoryDelete",
+          "status": 302
+        },
+        {
+          "ms": 9,
+          "ok": true,
+          "path": "/c3-admin/CategoryIndex",
+          "status": 200
+        },
+        {
+          "ms": 135,
           "ok": true,
           "path": "/c3-admin/BlogPostAddEdit",
           "status": 200
         },
         {
           "method": "POST",
-          "ms": 153,
+          "ms": 103,
           "ok": true,
           "path": "/c3-admin/BlogPostAddEdit",
           "status": 302
         },
         {
-          "ms": 155,
+          "ms": 133,
           "ok": true,
           "path": "/2026/01/02/smoke-probe-post",
           "status": 200
         },
         {
-          "ms": 95,
+          "ms": 66,
           "ok": true,
           "path": "/c3-admin/BlogPostAddEdit/{post}?mode=html",
           "status": 200
         },
         {
           "method": "POST",
-          "ms": 106,
+          "ms": 85,
           "ok": true,
           "path": "/c3-admin/BlogPostAddEdit/{post}?mode=html",
           "status": 302
         },
         {
-          "ms": 91,
+          "ms": 72,
           "ok": true,
           "path": "/2026/01/02/smoke-probe-post",
           "status": 200
         },
         {
-          "ms": 164,
+          "ms": 143,
           "ok": true,
           "path": "/archive/search?query=probe",
           "status": 200
         },
         {
-          "ms": 55,
+          "ms": 30,
           "ok": true,
           "path": "/c3-admin/BlogPostAddEdit/{post}?mode=html",
           "status": 200
         },
         {
           "method": "POST",
-          "ms": 128,
+          "ms": 115,
           "ok": true,
           "path": "/c3-admin/DeleteContentPage",
           "status": 302
         },
         {
-          "ms": 76,
+          "ms": 55,
           "ok": true,
           "path": "/c3-admin/BlogPostIndex",
           "status": 200
         },
         {
-          "ms": 95,
+          "ms": 77,
           "ok": true,
           "path": "/c3-admin/SiteInfo",
           "status": 200
         },
         {
           "method": "POST",
-          "ms": 7,
+          "ms": 6,
           "ok": true,
           "path": "/c3-admin/LogOff",
           "status": 302
         },
         {
-          "ms": 4,
+          "ms": 3,
           "ok": true,
           "path": "/c3-admin/",
           "status": 302
         },
         {
-          "ms": 9,
+          "ms": 8,
           "ok": true,
           "path": "/web.config",
           "status": 404
@@ -275,19 +275,19 @@
           "status": 404
         },
         {
-          "ms": 2,
+          "ms": 1,
           "ok": true,
           "path": "/Global.asax.cs",
           "status": 404
         },
         {
-          "ms": 2,
+          "ms": 1,
           "ok": true,
           "path": "/obj/",
           "status": 404
         },
         {
-          "ms": 2,
+          "ms": 1,
           "ok": true,
           "path": "/packages.config",
           "status": 404
@@ -299,7 +299,7 @@
           "status": 404
         },
         {
-          "ms": 2,
+          "ms": 1,
           "ok": true,
           "path": "/bin_dotnet/webforcore-host/webforcore-host.dll",
           "status": 404
