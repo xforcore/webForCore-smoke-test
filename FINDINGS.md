@@ -200,6 +200,9 @@ Repro sites are small enough to paste: a `Program.cs` as in
 | [F168](#f168) | Windows, intermittent: Umbraco 7's content save answers "Error mapping types. IContent -> ContentItemDisplay" (AutoMapper 12 through webForCore.AutoMapperLegacy) | not classified (cause not found) | umbraco-7 | - |
 | [F169](#f169) | `HttpResponse.ClientDisconnectedToken` throws `PlatformNotSupportedException` (an integrated-pipeline API): ASP.NET Boilerplate passes it to every EF query, so logging in fails | webForCore bug | abp-mvc5-template | [#252](https://github.com/xforcore/webForCore/issues/252) |
 | [F170](#f170) | NHibernate 4.x on SQL Server: the guide says to move to 5.1 for the batcher (`SqlClientSqlCommandSet`), but `adonet.factory_class` = `NonBatchingBatcherFactory` keeps 4.x running | guide gap | n2cms | [#254](https://github.com/xforcore/webForCore/issues/254) |
+| [F171](#f171) | A web.config that declares `<section name="uri">` as .NET Framework's machine.config does is a Configuration Error ("already defined") | webForCore bug | dasblog | [#255](https://github.com/xforcore/webForCore/issues/255) |
+| [F172](#f172) | A prebuilt control whose `[Designer(typeof(...))]` derives from System.Design fails page parsing (BasicDatePicker in DasBlog's post editor) | webForCore gap | dasblog | [#257](https://github.com/xforcore/webForCore/issues/257) |
+| [F173](#f173) | `licenses.licx` fails the build: .NET's MSBuild has no license compiler (MSB4803) | guide gap | dasblog | [#258](https://github.com/xforcore/webForCore/issues/258) |
 ---
 
 ## F1
@@ -2772,3 +2775,36 @@ gap. Raised as [#254](https://github.com/xforcore/webForCore/issues/254). Found 
   `NHibernate.AdoNet.NonBatchingBatcherFactory, NHibernate` (N2: `<database><hibernateProperties>`); statements go one
   by one. N2 then installs and edits pages on NHibernate 4.0.3 (20/20). N2 builds its own proxies (Castle), not
   NHibernate's, so the lazy-loading proxy failure the guide also lists for 4.x isn't reached.
+
+## F171
+
+**A web.config that declares `<section name="uri">` as .NET Framework's machine.config does is a Configuration Error:
+"Section or group name 'uri' is already defined".** webForCore bug. Raised as
+[#255](https://github.com/xforcore/webForCore/issues/255), fixed in
+[#256](https://github.com/xforcore/webForCore/pull/256) (not merged yet). Found on 0.10.4, on Linux.
+
+- **Apps:** dasblog: every page (7/21 on 0.10.4, only the forbidden paths; 21/21 with #256 packed locally). Its
+  web.config declares `uri` as `System.Configuration.UriSection, System, Version=4.0.0.0, ...` (DotNetOpenAuth's setup).
+- **Cause:** a lower level may declare a section again only as an equivalent one (`FactoryRecord.IsEquivalentSectionFactory`:
+  the same type string, or a type resolving to the same type). .NET Framework's machine.config declares `uri` with that
+  type; webForCore's declared it as `IgnoreSection`, so the application's declaration conflicted.
+
+## F172
+
+**A prebuilt control whose `[Designer(typeof(...))]` designer derives from System.Design fails page parsing: "Could not
+resolve type 'BasicFrame.WebControls.BDPLiteDesigner'" (System.Design 2.0 not found).** webForCore gap. Raised as
+[#257](https://github.com/xforcore/webForCore/issues/257). Found on 0.10.4, on Linux.
+
+- **Apps:** dasblog: the post editor (`EditEntry.aspx`, its `EditEntryBox.ascx` has BasicFrame's BasicDatePicker 1.4, a
+  checked-in .NET Framework DLL), so no post can be written; the rest of the administration works.
+- **Cause (likely):** parsing a control reads its attributes (`TypeDescriptor.GetAttributes`), which constructs
+  `DesignerAttribute(Type)`; the designer type's base, System.Design's `ControlDesigner`, isn't on .NET. MIGRATING.md
+  covers an application's own designer classes (#144), which can be removed; a prebuilt control can't be changed.
+
+## F173
+
+**`licenses.licx` fails the build: `MSB4803: The task "LC" is not supported on the .NET Core version of MSBuild`.**
+Guide gap. Raised as [#258](https://github.com/xforcore/webForCore/issues/258). Found on 0.10.4, on Linux.
+
+- **Apps:** dasblog (its licx lists FreeTextBox). `<EmbeddedResource Remove="licenses.licx" />` builds it; FreeTextBox's
+  free edition needs no compiled license.
