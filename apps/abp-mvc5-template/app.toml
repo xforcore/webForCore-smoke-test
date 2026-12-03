@@ -1,0 +1,160 @@
+# ASP.NET Boilerplate's MVC 5 startup template (module-zero-template), its multi-page site. Fields are described in
+# README.md.
+
+name = "ASP.NET Boilerplate MVC 5 template (module-zero-template, MPA)"
+repo = "https://github.com/aspnetboilerplate/module-zero-template"
+ref = "5b7647636dfb7601147acc1eaae92944223d701f"
+site = "src/AbpCompanyName.AbpProjectName.WebMpa"
+project = "src/AbpCompanyName.AbpProjectName.WebMpa/AbpCompanyName.AbpProjectName.WebMpa.csproj"
+kinds = ["mvc", "webapi", "owin", "signalr", "identity", "ef6"]
+licence = "MIT"
+status = "blocked"
+notes = "Blocked by F169 (webForCore#252, fixed in #253, not released): the log-in POST is a 500 (Response.ClientDisconnectedToken), so 14/27 on webForCore 0.10.4; 27/27 on Linux with #253 packed locally. ABP 7.3 → 8.0 and AutoMapper 10 → 12 (F22), with a migration for ABP 8.0; the template's Migrator (.NET 10) creates and seeds the database in setup. Windows not run yet."
+
+needs = ["mssql"]
+
+# The database, empty; the template's own Migrator (migrated to .NET 10) runs the EF migrations and their seed (the
+# default tenant, its admin user and the languages), as the template's instructions do; then the first request, which
+# must be at the site's root: the template's Application_Start maps "log4net.Production.config" relative to the first
+# request's folder, as it would on IIS.
+[setup]
+databases = ["AbpProjectName"]
+
+[[setup.run]]
+project = "src/Tools/AbpCompanyName.AbpProjectName.Migrator/AbpCompanyName.AbpProjectName.Migrator.csproj"
+args = ["-s"]
+
+[[setup.steps]]
+get = "/"
+timeout = 300
+
+# The first request compiles the site, so it gets 120 s. Anonymous: the home page sends to the log-in; the log-in page,
+# ABP's generated scripts and SignalR's hub proxies, and a static file.
+[[probes]]
+path = "/"
+status = 302
+
+[[probes]]
+path = "/Account/Login"
+cookies = true
+contains = "UsernameOrEmailAddress"
+capture = { xsrf = { cookie = "XSRF-TOKEN" } }
+
+[[probes]]
+path = "/AbpScripts/GetScripts"
+contains = "abp.localization.languages"
+
+[[probes]]
+path = "/signalr/hubs"
+contains = "proxies['abpCommonHub']"
+
+[[probes]]
+path = "/lib/bootstrap/dist/css/bootstrap.min.css"
+contains = "Bootstrap"
+
+# Log-in, as Login.js posts it (abp.ajax: the anti-forgery cookie's value in X-XSRF-TOKEN), as the seeded host admin.
+[[probes]]
+path = "/Account/Login"
+method = "POST"
+cookies = true
+headers = { X-Requested-With = "XMLHttpRequest", X-XSRF-TOKEN = "{xsrf}" }
+form = { UsernameOrEmailAddress = "admin", Password = "123qwe", RememberMe = "false" }
+contains = "\"success\":true"
+
+# Signed in: the dashboard (ABP issues a new anti-forgery token for the user), and the Users, Roles, Tenants and About
+# pages, each with its own modals.
+[[probes]]
+path = "/"
+cookies = true
+contains = "BROWSER USAGE"
+capture = { xsrf2 = { cookie = "XSRF-TOKEN" } }
+
+[[probes]]
+path = "/Users"
+cookies = true
+contains = "id=\"UserCreateModal\""
+
+[[probes]]
+path = "/Roles"
+cookies = true
+contains = "id=\"RoleCreateModal\""
+
+[[probes]]
+path = "/Tenants"
+cookies = true
+contains = "id=\"TenantCreateModal\""
+
+[[probes]]
+path = "/About"
+cookies = true
+contains = "admin@aspnetboilerplate.com"
+
+# ABP's dynamic Web API (application services as POSTs): the session, the users, roles and tenants; a user created and
+# deleted again (Castle interceptors, unit of work, EF6, ASP.NET Identity's password hasher).
+[[probes]]
+path = "/api/services/app/session/getCurrentLoginInformations"
+method = "POST"
+cookies = true
+headers = { X-Requested-With = "XMLHttpRequest", X-XSRF-TOKEN = "{xsrf2}" }
+json = "{}"
+contains = "\"userName\":\"admin\""
+
+[[probes]]
+path = "/api/services/app/role/getAll"
+method = "POST"
+cookies = true
+headers = { X-Requested-With = "XMLHttpRequest", X-XSRF-TOKEN = "{xsrf2}" }
+json = "{}"
+contains = "\"name\":\"Admin\""
+
+[[probes]]
+path = "/api/services/app/tenant/getAll"
+method = "POST"
+cookies = true
+headers = { X-Requested-With = "XMLHttpRequest", X-XSRF-TOKEN = "{xsrf2}" }
+json = "{}"
+contains = "\"tenancyName\":\"Default\""
+
+[[probes]]
+path = "/api/services/app/user/create"
+method = "POST"
+cookies = true
+headers = { X-Requested-With = "XMLHttpRequest", X-XSRF-TOKEN = "{xsrf2}" }
+json = '{"userName":"smoke","name":"Smoke","surname":"Test","emailAddress":"smoke@example.com","isActive":true,"roleNames":[],"password":"Smoke_test_1234"}'
+contains = "\"userName\":\"smoke\""
+capture = { uid = '"id":(\d+)\}' }
+
+[[probes]]
+path = "/api/services/app/user/getAll"
+method = "POST"
+cookies = true
+headers = { X-Requested-With = "XMLHttpRequest", X-XSRF-TOKEN = "{xsrf2}" }
+json = "{}"
+contains = "\"totalCount\":2"
+
+[[probes]]
+path = "/api/services/app/user/delete"
+method = "POST"
+cookies = true
+headers = { X-Requested-With = "XMLHttpRequest", X-XSRF-TOKEN = "{xsrf2}" }
+json = '{"id":{uid}}'
+contains = "\"success\":true"
+
+[[probes]]
+path = "/api/services/app/user/getAll"
+method = "POST"
+cookies = true
+headers = { X-Requested-With = "XMLHttpRequest", X-XSRF-TOKEN = "{xsrf2}" }
+json = "{}"
+contains = "\"totalCount\":1"
+
+# Log-out, and the home page sends to the log-in again.
+[[probes]]
+path = "/Account/Logout"
+cookies = true
+status = 302
+
+[[probes]]
+path = "/"
+cookies = true
+status = 302
