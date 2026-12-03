@@ -7,8 +7,8 @@ site = "src/Mvc/Dinamico"
 project = "src/Mvc/Dinamico/Dinamico.csproj"
 kinds = ["mvc", "webforms"]
 licence = "LGPL-2.1"
-status = "migrating"
-notes = "Dinamico (MVC 5) and N2's Web Forms management, NHibernate 4.0.3 on SQL Server: 20/20 on Linux on webForCore 0.10.4, Windows pending (CI). N2's copy of Castle.Core 3.x replaced by Castle.Core 4.1.1; NHibernate's non-batching batcher (F170); BinaryFormatter through webForCore's port; the management files copied into ~/N2 at build. webForCore.Compat not needed."
+status = "migrated"
+notes = "Dinamico (MVC 5) and N2's Web Forms management, NHibernate 4.0.3 on SQL Server: 20/20 on Linux and Windows on webForCore 0.10.4 (CI run 47179360862). N2's copy of Castle.Core 3.x replaced by Castle.Core 4.1.1; NHibernate's non-batching batcher (F170); BinaryFormatter through webForCore's port; the management files copied into ~/N2 at build. webForCore.Compat not needed."
 
 needs = ["mssql"]
 

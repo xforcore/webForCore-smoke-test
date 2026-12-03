@@ -1,6 +1,6 @@
 # N2 CMS: migration notes
 
-Status: migrating. 20/20 on Linux on webForCore 0.10.4 (from a clean checkout with the overlay); Windows pending (CI).
+Status: migrated. 20/20 on Linux and Windows on webForCore 0.10.4 (CI run 47179360862), and locally from a clean checkout with the overlay.
 https://github.com/n2cms/n2cms at `db0ec9d1` (master, 2018-11-20, the last commit). Licence: LGPL-2.1 (LICENSE.md,
 checked on 2026-12-03). The site is Dinamico (`src/Mvc/Dinamico`), N2's MVC 5 site; its management interface (`~/N2`)
 is Web Forms. webForCore 0.10.4 packages.
@@ -70,7 +70,7 @@ export, the proxy cache), SmtpClient configuration.
   dashboard, the content tree, a page's editor, the users.
 - Checked by hand, not probed: editing a page's title in the editor and "Save and publish" (a postback of the whole
   editor form): the public page shows the new title.
-- Windows: not run yet (CI).
+- **CI (run 47179360862):** 20/20 on Linux and on Windows, setup 3/3 on both.
 
 ## Open problems
 
