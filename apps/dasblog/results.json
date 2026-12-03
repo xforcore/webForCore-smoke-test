@@ -1,0 +1,228 @@
+{
+  "id": "dasblog",
+  "stages": {
+    "assess": {
+      "at": "2026-12-03T18:56:27+00:00",
+      "blockers": {
+        "appdomain-thread-abort": [
+          "Global.asax.cs:192",
+          "Global.asax.cs:198",
+          "Global.asax.cs:204"
+        ],
+        "windows-auth": [
+          "Global.asax.cs:115",
+          "source/newtelligence.DasBlog.Runtime.Proxies/ImpersonationSharing.cs:22",
+          "source/newtelligence.DasBlog.Runtime.Proxies/ImpersonationSharing.cs:27",
+          "source/newtelligence.DasBlog.Runtime.Proxies/ImpersonationSharing.cs:28",
+          "source/newtelligence.DasBlog.Runtime.Proxies/ImpersonationSharing.cs:33",
+          "source/newtelligence.DasBlog.Runtime.Proxies/ImpersonationSharing.cs:49",
+          "source/newtelligence.DasBlog.Runtime.Proxies/ImpersonationSharing.cs:50"
+        ]
+      },
+      "kinds": [
+        "webforms"
+      ],
+      "libraries": [
+        "source/Lesnikowski.Pawel.Mail.Pop3",
+        "source/Subtext.Akismet",
+        "source/WebControlCaptcha",
+        "source/newtelligence.DasBlog.Runtime",
+        "source/newtelligence.DasBlog.Runtime.Proxies",
+        "source/newtelligence.DasBlog.Util",
+        "source/newtelligence.DasBlog.Web.Core",
+        "source/newtelligence.DasBlog.Web.Services"
+      ],
+      "notices": {},
+      "status": "blocked",
+      "summary": "appdomain-thread-abort, windows-auth",
+      "target_frameworks": [
+        "v3.5",
+        "v4.0",
+        "v4.5"
+      ]
+    },
+    "build": {
+      "at": "2026-12-03T19:11:56+00:00",
+      "error_count": 0,
+      "errors": [],
+      "log": "apps/dasblog/logs/build.log",
+      "seconds": 29,
+      "status": "pass",
+      "summary": null,
+      "webforcore": "packages 0.10.4"
+    },
+    "fetch": {
+      "at": "2026-12-03T19:11:27+00:00",
+      "commit": "036f9f29c2056124d4e976ede2c9d75e8c026ea2",
+      "status": "pass",
+      "summary": "existing checkout"
+    },
+    "smoke": {
+      "at": "2026-12-03T19:12:05+00:00",
+      "checks": [
+        {
+          "expected_text": "Congratulations, you've installed dasBlog!",
+          "ms": 432,
+          "ok": false,
+          "path": "/",
+          "status": 500,
+          "title": "Configuration Error"
+        },
+        {
+          "expected_text": "<title>Congratulations, you've installed dasBlog!",
+          "ms": 491,
+          "ok": false,
+          "path": "/CongratulationsYouveInstalledDasBlog.aspx",
+          "status": 500,
+          "title": "Configuration Error"
+        },
+        {
+          "expected_text": "<title>Archives - My DasBlog!",
+          "ms": 433,
+          "ok": false,
+          "path": "/Archives.aspx",
+          "status": 500,
+          "title": "Configuration Error"
+        },
+        {
+          "expected_text": "<title>DasBlog - My DasBlog!",
+          "ms": 487,
+          "ok": false,
+          "path": "/CategoryView.aspx?category=DasBlog",
+          "status": 500,
+          "title": "Configuration Error"
+        },
+        {
+          "expected_text": "Congratulations, you've installed dasBlog!",
+          "ms": 448,
+          "ok": false,
+          "path": "/SearchView.aspx?q=dasblog",
+          "status": 500,
+          "title": "Configuration Error"
+        },
+        {
+          "expected_text": "<rss",
+          "ms": 460,
+          "ok": false,
+          "path": "/SyndicationService.asmx/GetRss",
+          "status": 500,
+          "title": "Configuration Error"
+        },
+        {
+          "expected_text": "<feed",
+          "ms": 448,
+          "ok": false,
+          "path": "/SyndicationService.asmx/GetAtom",
+          "status": 500,
+          "title": "Configuration Error"
+        },
+        {
+          "expected_text": ".blogRollCellStyle",
+          "ms": 448,
+          "ok": false,
+          "path": "/themes/dasBlog/dasBlog.css",
+          "status": 500,
+          "title": "Configuration Error"
+        },
+        {
+          "expected_text": "LoginBox$doSignIn",
+          "ms": 465,
+          "not_captured": [
+            "viewstate",
+            "generator",
+            "validation"
+          ],
+          "ok": false,
+          "path": "/Login.aspx",
+          "status": 500,
+          "title": "Configuration Error"
+        },
+        {
+          "method": "POST",
+          "ms": 438,
+          "ok": false,
+          "path": "/Login.aspx",
+          "status": 500,
+          "title": "Configuration Error"
+        },
+        {
+          "expected_text": "id=\"EditConfigBox_textTitle\"",
+          "ms": 471,
+          "ok": false,
+          "path": "/EditConfig.aspx",
+          "status": 500,
+          "title": "Configuration Error"
+        },
+        {
+          "expected_text": "id=\"EditUserBox_textDisplayName\"",
+          "ms": 443,
+          "ok": false,
+          "path": "/EditUser.aspx",
+          "status": 500,
+          "title": "Configuration Error"
+        },
+        {
+          "expected_text": "My DasBlog!",
+          "ms": 472,
+          "ok": false,
+          "path": "/Eventlog.aspx",
+          "status": 500,
+          "title": "Configuration Error"
+        },
+        {
+          "expected_text": "My DasBlog!",
+          "ms": 439,
+          "ok": false,
+          "path": "/Referrers.aspx",
+          "status": 500,
+          "title": "Configuration Error"
+        },
+        {
+          "ms": 78,
+          "ok": true,
+          "path": "/web.config",
+          "status": 404
+        },
+        {
+          "ms": 4,
+          "ok": true,
+          "path": "/App_Data/",
+          "status": 404
+        },
+        {
+          "ms": 3,
+          "ok": true,
+          "path": "/Global.asax.cs",
+          "status": 404
+        },
+        {
+          "ms": 2,
+          "ok": true,
+          "path": "/obj/",
+          "status": 404
+        },
+        {
+          "ms": 2,
+          "ok": true,
+          "path": "/packages.config",
+          "status": 404
+        },
+        {
+          "ms": 2,
+          "ok": true,
+          "path": "/bin_dotnet/newtelligence.DasBlog.Web.dll",
+          "status": 404
+        },
+        {
+          "ms": 2,
+          "ok": true,
+          "path": "/bin_dotnet/webforcore-host/webforcore-host.dll",
+          "status": 404
+        }
+      ],
+      "log": "apps/dasblog/logs/server.log",
+      "status": "fail",
+      "summary": "7/21 probes"
+    }
+  }
+}

@@ -1,0 +1,770 @@
+info: WebFormsForCore.Host.WorkerPool[0]
+      Started worker 1 (process 3868474) for <repo>/apps/dasblog/src/source/newtelligence.DasBlog.Web/bin_dotnet/newtelligence.DasBlog.Web.dll: the host started.
+info: Microsoft.Hosting.Lifetime[14]
+      Now listening on: http://127.0.0.1:41077
+info: Microsoft.Hosting.Lifetime[0]
+      Application started. Press Ctrl+C to shut down.
+info: Microsoft.Hosting.Lifetime[0]
+      Hosting environment: Production
+info: Microsoft.Hosting.Lifetime[0]
+      Content root path: <repo>/apps/dasblog/src/source/newtelligence.DasBlog.Web
+info: Microsoft.AspNetCore.DataProtection.KeyManagement.XmlKeyManager[62]
+      User profile is available. Using '~/.aspnet/DataProtection-Keys' as key repository; keys will not be encrypted at rest.
+info: Microsoft.AspNetCore.Builder.WebFormsMiddleware[0]
+      Started application /LM/W3SVC/1/ROOT in process 3868474 (worker 1 of webforcore-host).
+fail: Microsoft.AspNetCore.Builder.WebFormsMiddleware[0]
+      Application /LM/W3SVC/1/ROOT didn't start: Section or group name 'uri' is already defined. Updates to this may only occur at the configuration level where it is defined. (<repo>/apps/dasblog/src/source/newtelligence.DasBlog.Web/Web.config line 9) Each request shows this error and restarts the application.
+      System.Configuration.ConfigurationErrorsException: Section or group name 'uri' is already defined. Updates to this may only occur at the configuration level where it is defined. (<repo>/apps/dasblog/src/source/newtelligence.DasBlog.Web/Web.config line 9)
+         at System.Web.HttpRuntime.HostingInit(HostingEnvironmentFlags hostingFlags, PolicyLevel policyLevel, Exception appDomainCreationException)
+info: Microsoft.Hosting.Lifetime[14]
+      Now listening on: http://unix:/tmp/webforcore-OOSj4J/worker-1.sock
+info: WebFormsForCore.Host.WorkerPool[0]
+      Worker 1 (process 3868474) is serving (0.4 s after it started).
+info: Microsoft.Hosting.Lifetime[0]
+      Application started. Press Ctrl+C to shut down.
+info: Microsoft.Hosting.Lifetime[0]
+      Hosting environment: Production
+info: Microsoft.Hosting.Lifetime[0]
+      Content root path: <repo>/apps/dasblog/src/source/newtelligence.DasBlog.Web
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://127.0.0.1:41077/ - - -
+info: Yarp.ReverseProxy.Forwarder.HttpForwarder[9]
+      Proxying to http://localhost/ HTTP/1.1 RequestVersionExact 
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://127.0.0.1:41077/ - - -
+info: Microsoft.AspNetCore.Builder.WebFormsMiddleware[0]
+      Application /LM/W3SVC/1/ROOT is shutting down (HostingEnvironment).
+info: WebFormsForCore.Host.WorkerPool[0]
+      Recycling worker 1 (process 3868474): HostingEnvironment.
+info: WebFormsForCore.Host.WorkerPool[0]
+      Started worker 2 (process 3868562) for <repo>/apps/dasblog/src/source/newtelligence.DasBlog.Web/bin_dotnet/newtelligence.DasBlog.Web.dll: worker 1 recycled.
+info: Yarp.ReverseProxy.Forwarder.HttpForwarder[56]
+      Received HTTP/1.1 response 500.
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://127.0.0.1:41077/default.aspx - 500 5180 text/html;+charset=utf-8 101.8609ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://127.0.0.1:41077/ - 500 5180 text/html;+charset=utf-8 170.9061ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://127.0.0.1:41077/ - - -
+info: Microsoft.AspNetCore.DataProtection.KeyManagement.XmlKeyManager[62]
+      User profile is available. Using '~/.aspnet/DataProtection-Keys' as key repository; keys will not be encrypted at rest.
+info: Microsoft.Hosting.Lifetime[0]
+      Application is shutting down...
+info: Microsoft.AspNetCore.Builder.WebFormsMiddleware[0]
+      Started application /LM/W3SVC/1/ROOT in process 3868562 (worker 2 of webforcore-host).
+info: WebFormsForCore.Host.WorkerPool[0]
+      Worker 1 (process 3868474) exited (0).
+fail: Microsoft.AspNetCore.Builder.WebFormsMiddleware[0]
+      Application /LM/W3SVC/1/ROOT didn't start: Section or group name 'uri' is already defined. Updates to this may only occur at the configuration level where it is defined. (<repo>/apps/dasblog/src/source/newtelligence.DasBlog.Web/Web.config line 9) Each request shows this error and restarts the application.
+      System.Configuration.ConfigurationErrorsException: Section or group name 'uri' is already defined. Updates to this may only occur at the configuration level where it is defined. (<repo>/apps/dasblog/src/source/newtelligence.DasBlog.Web/Web.config line 9)
+         at System.Web.HttpRuntime.HostingInit(HostingEnvironmentFlags hostingFlags, PolicyLevel policyLevel, Exception appDomainCreationException)
+info: Microsoft.Hosting.Lifetime[14]
+      Now listening on: http://unix:/tmp/webforcore-OOSj4J/worker-2.sock
+info: WebFormsForCore.Host.WorkerPool[0]
+      Worker 2 (process 3868562) is serving (0.3 s after it started).
+info: Yarp.ReverseProxy.Forwarder.HttpForwarder[9]
+      Proxying to http://localhost/ HTTP/1.1 RequestVersionExact 
+info: Microsoft.Hosting.Lifetime[0]
+      Application started. Press Ctrl+C to shut down.
+info: Microsoft.Hosting.Lifetime[0]
+      Hosting environment: Production
+info: Microsoft.Hosting.Lifetime[0]
+      Content root path: <repo>/apps/dasblog/src/source/newtelligence.DasBlog.Web
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://127.0.0.1:41077/ - - -
+info: Yarp.ReverseProxy.Forwarder.HttpForwarder[56]
+      Received HTTP/1.1 response 500.
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://127.0.0.1:41077/ - 500 5180 text/html;+charset=utf-8 426.2358ms
+info: Microsoft.AspNetCore.Builder.WebFormsMiddleware[0]
+      Application /LM/W3SVC/1/ROOT is shutting down (HostingEnvironment).
+info: WebFormsForCore.Host.WorkerPool[0]
+      Recycling worker 2 (process 3868562): HostingEnvironment.
+info: WebFormsForCore.Host.WorkerPool[0]
+      Started worker 3 (process 3868639) for <repo>/apps/dasblog/src/source/newtelligence.DasBlog.Web/bin_dotnet/newtelligence.DasBlog.Web.dll: worker 2 recycled.
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://127.0.0.1:41077/CongratulationsYouveInstalledDasBlog.aspx - - -
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://127.0.0.1:41077/default.aspx - 500 5180 text/html;+charset=utf-8 104.4843ms
+info: Microsoft.AspNetCore.DataProtection.KeyManagement.XmlKeyManager[62]
+      User profile is available. Using '~/.aspnet/DataProtection-Keys' as key repository; keys will not be encrypted at rest.
+info: Microsoft.Hosting.Lifetime[0]
+      Application is shutting down...
+info: WebFormsForCore.Host.WorkerPool[0]
+      Worker 2 (process 3868562) exited (0).
+info: Microsoft.AspNetCore.Builder.WebFormsMiddleware[0]
+      Started application /LM/W3SVC/1/ROOT in process 3868639 (worker 3 of webforcore-host).
+fail: Microsoft.AspNetCore.Builder.WebFormsMiddleware[0]
+      Application /LM/W3SVC/1/ROOT didn't start: Section or group name 'uri' is already defined. Updates to this may only occur at the configuration level where it is defined. (<repo>/apps/dasblog/src/source/newtelligence.DasBlog.Web/Web.config line 9) Each request shows this error and restarts the application.
+      System.Configuration.ConfigurationErrorsException: Section or group name 'uri' is already defined. Updates to this may only occur at the configuration level where it is defined. (<repo>/apps/dasblog/src/source/newtelligence.DasBlog.Web/Web.config line 9)
+         at System.Web.HttpRuntime.HostingInit(HostingEnvironmentFlags hostingFlags, PolicyLevel policyLevel, Exception appDomainCreationException)
+info: Microsoft.Hosting.Lifetime[14]
+      Now listening on: http://unix:/tmp/webforcore-OOSj4J/worker-3.sock
+info: WebFormsForCore.Host.WorkerPool[0]
+      Worker 3 (process 3868639) is serving (0.4 s after it started).
+info: Yarp.ReverseProxy.Forwarder.HttpForwarder[9]
+      Proxying to http://localhost/CongratulationsYouveInstalledDasBlog.aspx HTTP/1.1 RequestVersionExact 
+info: Microsoft.Hosting.Lifetime[0]
+      Application started. Press Ctrl+C to shut down.
+info: Microsoft.Hosting.Lifetime[0]
+      Hosting environment: Production
+info: Microsoft.Hosting.Lifetime[0]
+      Content root path: <repo>/apps/dasblog/src/source/newtelligence.DasBlog.Web
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://127.0.0.1:41077/CongratulationsYouveInstalledDasBlog.aspx - - -
+info: Yarp.ReverseProxy.Forwarder.HttpForwarder[56]
+      Received HTTP/1.1 response 500.
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://127.0.0.1:41077/CongratulationsYouveInstalledDasBlog.aspx - 500 5180 text/html;+charset=utf-8 489.2172ms
+info: Microsoft.AspNetCore.Builder.WebFormsMiddleware[0]
+      Application /LM/W3SVC/1/ROOT is shutting down (HostingEnvironment).
+info: WebFormsForCore.Host.WorkerPool[0]
+      Recycling worker 3 (process 3868639): HostingEnvironment.
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://127.0.0.1:41077/Archives.aspx - - -
+info: WebFormsForCore.Host.WorkerPool[0]
+      Started worker 4 (process 3868801) for <repo>/apps/dasblog/src/source/newtelligence.DasBlog.Web/bin_dotnet/newtelligence.DasBlog.Web.dll: worker 3 recycled.
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://127.0.0.1:41077/CongratulationsYouveInstalledDasBlog.aspx - 500 5180 text/html;+charset=utf-8 99.6114ms
+info: Microsoft.AspNetCore.DataProtection.KeyManagement.XmlKeyManager[62]
+      User profile is available. Using '~/.aspnet/DataProtection-Keys' as key repository; keys will not be encrypted at rest.
+info: Microsoft.Hosting.Lifetime[0]
+      Application is shutting down...
+info: WebFormsForCore.Host.WorkerPool[0]
+      Worker 3 (process 3868639) exited (0).
+info: Microsoft.AspNetCore.Builder.WebFormsMiddleware[0]
+      Started application /LM/W3SVC/1/ROOT in process 3868801 (worker 4 of webforcore-host).
+fail: Microsoft.AspNetCore.Builder.WebFormsMiddleware[0]
+      Application /LM/W3SVC/1/ROOT didn't start: Section or group name 'uri' is already defined. Updates to this may only occur at the configuration level where it is defined. (<repo>/apps/dasblog/src/source/newtelligence.DasBlog.Web/Web.config line 9) Each request shows this error and restarts the application.
+      System.Configuration.ConfigurationErrorsException: Section or group name 'uri' is already defined. Updates to this may only occur at the configuration level where it is defined. (<repo>/apps/dasblog/src/source/newtelligence.DasBlog.Web/Web.config line 9)
+         at System.Web.HttpRuntime.HostingInit(HostingEnvironmentFlags hostingFlags, PolicyLevel policyLevel, Exception appDomainCreationException)
+info: Microsoft.Hosting.Lifetime[14]
+      Now listening on: http://unix:/tmp/webforcore-OOSj4J/worker-4.sock
+info: WebFormsForCore.Host.WorkerPool[0]
+      Worker 4 (process 3868801) is serving (0.3 s after it started).
+info: Yarp.ReverseProxy.Forwarder.HttpForwarder[9]
+      Proxying to http://localhost/Archives.aspx HTTP/1.1 RequestVersionExact 
+info: Microsoft.Hosting.Lifetime[0]
+      Application started. Press Ctrl+C to shut down.
+info: Microsoft.Hosting.Lifetime[0]
+      Hosting environment: Production
+info: Microsoft.Hosting.Lifetime[0]
+      Content root path: <repo>/apps/dasblog/src/source/newtelligence.DasBlog.Web
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://127.0.0.1:41077/Archives.aspx - - -
+info: Yarp.ReverseProxy.Forwarder.HttpForwarder[56]
+      Received HTTP/1.1 response 500.
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://127.0.0.1:41077/Archives.aspx - 500 5180 text/html;+charset=utf-8 430.6588ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://127.0.0.1:41077/CategoryView.aspx?category=DasBlog - - -
+info: Yarp.ReverseProxy.Forwarder.HttpForwarder[9]
+      Proxying to http://localhost/CategoryView.aspx?category=DasBlog HTTP/1.1 RequestVersionExact 
+info: Microsoft.AspNetCore.Builder.WebFormsMiddleware[0]
+      Application /LM/W3SVC/1/ROOT is shutting down (HostingEnvironment).
+info: WebFormsForCore.Host.WorkerPool[0]
+      Recycling worker 4 (process 3868801): HostingEnvironment.
+info: WebFormsForCore.Host.WorkerPool[0]
+      Started worker 5 (process 3868833) for <repo>/apps/dasblog/src/source/newtelligence.DasBlog.Web/bin_dotnet/newtelligence.DasBlog.Web.dll: worker 4 recycled.
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://127.0.0.1:41077/Archives.aspx - 500 5180 text/html;+charset=utf-8 94.7373ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://127.0.0.1:41077/CategoryView.aspx?category=DasBlog - - -
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://127.0.0.1:41077/CategoryView.aspx?category=DasBlog - 503 0 - 1.2805ms
+info: Yarp.ReverseProxy.Forwarder.HttpForwarder[56]
+      Received HTTP/1.1 response 503.
+info: Microsoft.AspNetCore.DataProtection.KeyManagement.XmlKeyManager[62]
+      User profile is available. Using '~/.aspnet/DataProtection-Keys' as key repository; keys will not be encrypted at rest.
+info: Microsoft.Hosting.Lifetime[0]
+      Application is shutting down...
+info: WebFormsForCore.Host.WorkerPool[0]
+      Worker 4 (process 3868801) exited (0).
+info: Microsoft.AspNetCore.Builder.WebFormsMiddleware[0]
+      Started application /LM/W3SVC/1/ROOT in process 3868833 (worker 5 of webforcore-host).
+fail: Microsoft.AspNetCore.Builder.WebFormsMiddleware[0]
+      Application /LM/W3SVC/1/ROOT didn't start: Section or group name 'uri' is already defined. Updates to this may only occur at the configuration level where it is defined. (<repo>/apps/dasblog/src/source/newtelligence.DasBlog.Web/Web.config line 9) Each request shows this error and restarts the application.
+      System.Configuration.ConfigurationErrorsException: Section or group name 'uri' is already defined. Updates to this may only occur at the configuration level where it is defined. (<repo>/apps/dasblog/src/source/newtelligence.DasBlog.Web/Web.config line 9)
+         at System.Web.HttpRuntime.HostingInit(HostingEnvironmentFlags hostingFlags, PolicyLevel policyLevel, Exception appDomainCreationException)
+info: Microsoft.Hosting.Lifetime[14]
+      Now listening on: http://unix:/tmp/webforcore-OOSj4J/worker-5.sock
+info: WebFormsForCore.Host.WorkerPool[0]
+      Worker 5 (process 3868833) is serving (0.3 s after it started).
+info: Yarp.ReverseProxy.Forwarder.HttpForwarder[9]
+      Proxying to http://localhost/CategoryView.aspx?category=DasBlog HTTP/1.1 RequestVersionExact 
+info: Microsoft.Hosting.Lifetime[0]
+      Application started. Press Ctrl+C to shut down.
+info: Microsoft.Hosting.Lifetime[0]
+      Hosting environment: Production
+info: Microsoft.Hosting.Lifetime[0]
+      Content root path: <repo>/apps/dasblog/src/source/newtelligence.DasBlog.Web
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://127.0.0.1:41077/CategoryView.aspx?category=DasBlog - - -
+info: Yarp.ReverseProxy.Forwarder.HttpForwarder[56]
+      Received HTTP/1.1 response 500.
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://127.0.0.1:41077/CategoryView.aspx?category=DasBlog - 500 5180 text/html;+charset=utf-8 485.3643ms
+info: Microsoft.AspNetCore.Builder.WebFormsMiddleware[0]
+      Application /LM/W3SVC/1/ROOT is shutting down (HostingEnvironment).
+info: WebFormsForCore.Host.WorkerPool[0]
+      Recycling worker 5 (process 3868833): HostingEnvironment.
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://127.0.0.1:41077/SearchView.aspx?q=dasblog - - -
+info: WebFormsForCore.Host.WorkerPool[0]
+      Started worker 6 (process 3868962) for <repo>/apps/dasblog/src/source/newtelligence.DasBlog.Web/bin_dotnet/newtelligence.DasBlog.Web.dll: worker 5 recycled.
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://127.0.0.1:41077/CategoryView.aspx?category=DasBlog - 500 5180 text/html;+charset=utf-8 124.7075ms
+info: Microsoft.AspNetCore.DataProtection.KeyManagement.XmlKeyManager[62]
+      User profile is available. Using '~/.aspnet/DataProtection-Keys' as key repository; keys will not be encrypted at rest.
+info: Microsoft.Hosting.Lifetime[0]
+      Application is shutting down...
+info: WebFormsForCore.Host.WorkerPool[0]
+      Worker 5 (process 3868833) exited (0).
+info: Microsoft.AspNetCore.Builder.WebFormsMiddleware[0]
+      Started application /LM/W3SVC/1/ROOT in process 3868962 (worker 6 of webforcore-host).
+fail: Microsoft.AspNetCore.Builder.WebFormsMiddleware[0]
+      Application /LM/W3SVC/1/ROOT didn't start: Section or group name 'uri' is already defined. Updates to this may only occur at the configuration level where it is defined. (<repo>/apps/dasblog/src/source/newtelligence.DasBlog.Web/Web.config line 9) Each request shows this error and restarts the application.
+      System.Configuration.ConfigurationErrorsException: Section or group name 'uri' is already defined. Updates to this may only occur at the configuration level where it is defined. (<repo>/apps/dasblog/src/source/newtelligence.DasBlog.Web/Web.config line 9)
+         at System.Web.HttpRuntime.HostingInit(HostingEnvironmentFlags hostingFlags, PolicyLevel policyLevel, Exception appDomainCreationException)
+info: Microsoft.Hosting.Lifetime[14]
+      Now listening on: http://unix:/tmp/webforcore-OOSj4J/worker-6.sock
+info: WebFormsForCore.Host.WorkerPool[0]
+      Worker 6 (process 3868962) is serving (0.3 s after it started).
+info: Yarp.ReverseProxy.Forwarder.HttpForwarder[9]
+      Proxying to http://localhost/SearchView.aspx?q=dasblog HTTP/1.1 RequestVersionExact 
+info: Microsoft.Hosting.Lifetime[0]
+      Application started. Press Ctrl+C to shut down.
+info: Microsoft.Hosting.Lifetime[0]
+      Hosting environment: Production
+info: Microsoft.Hosting.Lifetime[0]
+      Content root path: <repo>/apps/dasblog/src/source/newtelligence.DasBlog.Web
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://127.0.0.1:41077/SearchView.aspx?q=dasblog - - -
+info: Yarp.ReverseProxy.Forwarder.HttpForwarder[56]
+      Received HTTP/1.1 response 500.
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://127.0.0.1:41077/SearchView.aspx?q=dasblog - 500 5180 text/html;+charset=utf-8 444.8062ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://127.0.0.1:41077/SyndicationService.asmx/GetRss - - -
+info: Yarp.ReverseProxy.Forwarder.HttpForwarder[9]
+      Proxying to http://localhost/SyndicationService.asmx/GetRss HTTP/1.1 RequestVersionExact 
+info: Microsoft.AspNetCore.Builder.WebFormsMiddleware[0]
+      Application /LM/W3SVC/1/ROOT is shutting down (HostingEnvironment).
+info: WebFormsForCore.Host.WorkerPool[0]
+      Recycling worker 6 (process 3868962): HostingEnvironment.
+info: WebFormsForCore.Host.WorkerPool[0]
+      Started worker 7 (process 3868993) for <repo>/apps/dasblog/src/source/newtelligence.DasBlog.Web/bin_dotnet/newtelligence.DasBlog.Web.dll: worker 6 recycled.
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://127.0.0.1:41077/SearchView.aspx?q=dasblog - 500 5180 text/html;+charset=utf-8 97.1283ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://127.0.0.1:41077/SyndicationService.asmx/GetRss - - -
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://127.0.0.1:41077/SyndicationService.asmx/GetRss - 503 0 - 1.5582ms
+info: Yarp.ReverseProxy.Forwarder.HttpForwarder[56]
+      Received HTTP/1.1 response 503.
+info: Microsoft.AspNetCore.DataProtection.KeyManagement.XmlKeyManager[62]
+      User profile is available. Using '~/.aspnet/DataProtection-Keys' as key repository; keys will not be encrypted at rest.
+info: Microsoft.Hosting.Lifetime[0]
+      Application is shutting down...
+info: WebFormsForCore.Host.WorkerPool[0]
+      Worker 6 (process 3868962) exited (0).
+info: Microsoft.AspNetCore.Builder.WebFormsMiddleware[0]
+      Started application /LM/W3SVC/1/ROOT in process 3868993 (worker 7 of webforcore-host).
+fail: Microsoft.AspNetCore.Builder.WebFormsMiddleware[0]
+      Application /LM/W3SVC/1/ROOT didn't start: Section or group name 'uri' is already defined. Updates to this may only occur at the configuration level where it is defined. (<repo>/apps/dasblog/src/source/newtelligence.DasBlog.Web/Web.config line 9) Each request shows this error and restarts the application.
+      System.Configuration.ConfigurationErrorsException: Section or group name 'uri' is already defined. Updates to this may only occur at the configuration level where it is defined. (<repo>/apps/dasblog/src/source/newtelligence.DasBlog.Web/Web.config line 9)
+         at System.Web.HttpRuntime.HostingInit(HostingEnvironmentFlags hostingFlags, PolicyLevel policyLevel, Exception appDomainCreationException)
+info: Microsoft.Hosting.Lifetime[14]
+      Now listening on: http://unix:/tmp/webforcore-OOSj4J/worker-7.sock
+info: WebFormsForCore.Host.WorkerPool[0]
+      Worker 7 (process 3868993) is serving (0.3 s after it started).
+info: Yarp.ReverseProxy.Forwarder.HttpForwarder[9]
+      Proxying to http://localhost/SyndicationService.asmx/GetRss HTTP/1.1 RequestVersionExact 
+info: Microsoft.Hosting.Lifetime[0]
+      Application started. Press Ctrl+C to shut down.
+info: Microsoft.Hosting.Lifetime[0]
+      Hosting environment: Production
+info: Microsoft.Hosting.Lifetime[0]
+      Content root path: <repo>/apps/dasblog/src/source/newtelligence.DasBlog.Web
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://127.0.0.1:41077/SyndicationService.asmx/GetRss - - -
+info: Yarp.ReverseProxy.Forwarder.HttpForwarder[56]
+      Received HTTP/1.1 response 500.
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://127.0.0.1:41077/SyndicationService.asmx/GetRss - 500 5180 text/html;+charset=utf-8 458.0728ms
+info: Microsoft.AspNetCore.Builder.WebFormsMiddleware[0]
+      Application /LM/W3SVC/1/ROOT is shutting down (HostingEnvironment).
+info: WebFormsForCore.Host.WorkerPool[0]
+      Recycling worker 7 (process 3868993): HostingEnvironment.
+info: WebFormsForCore.Host.WorkerPool[0]
+      Started worker 8 (process 3869055) for <repo>/apps/dasblog/src/source/newtelligence.DasBlog.Web/bin_dotnet/newtelligence.DasBlog.Web.dll: worker 7 recycled.
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://127.0.0.1:41077/SyndicationService.asmx/GetAtom - - -
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://127.0.0.1:41077/SyndicationService.asmx/GetRss - 500 5180 text/html;+charset=utf-8 112.1447ms
+info: Microsoft.AspNetCore.DataProtection.KeyManagement.XmlKeyManager[62]
+      User profile is available. Using '~/.aspnet/DataProtection-Keys' as key repository; keys will not be encrypted at rest.
+info: Microsoft.Hosting.Lifetime[0]
+      Application is shutting down...
+info: WebFormsForCore.Host.WorkerPool[0]
+      Worker 7 (process 3868993) exited (0).
+info: Microsoft.AspNetCore.Builder.WebFormsMiddleware[0]
+      Started application /LM/W3SVC/1/ROOT in process 3869055 (worker 8 of webforcore-host).
+fail: Microsoft.AspNetCore.Builder.WebFormsMiddleware[0]
+      Application /LM/W3SVC/1/ROOT didn't start: Section or group name 'uri' is already defined. Updates to this may only occur at the configuration level where it is defined. (<repo>/apps/dasblog/src/source/newtelligence.DasBlog.Web/Web.config line 9) Each request shows this error and restarts the application.
+      System.Configuration.ConfigurationErrorsException: Section or group name 'uri' is already defined. Updates to this may only occur at the configuration level where it is defined. (<repo>/apps/dasblog/src/source/newtelligence.DasBlog.Web/Web.config line 9)
+         at System.Web.HttpRuntime.HostingInit(HostingEnvironmentFlags hostingFlags, PolicyLevel policyLevel, Exception appDomainCreationException)
+info: Microsoft.Hosting.Lifetime[14]
+      Now listening on: http://unix:/tmp/webforcore-OOSj4J/worker-8.sock
+info: WebFormsForCore.Host.WorkerPool[0]
+      Worker 8 (process 3869055) is serving (0.3 s after it started).
+info: Yarp.ReverseProxy.Forwarder.HttpForwarder[9]
+      Proxying to http://localhost/SyndicationService.asmx/GetAtom HTTP/1.1 RequestVersionExact 
+info: Microsoft.Hosting.Lifetime[0]
+      Application started. Press Ctrl+C to shut down.
+info: Microsoft.Hosting.Lifetime[0]
+      Hosting environment: Production
+info: Microsoft.Hosting.Lifetime[0]
+      Content root path: <repo>/apps/dasblog/src/source/newtelligence.DasBlog.Web
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://127.0.0.1:41077/SyndicationService.asmx/GetAtom - - -
+info: Yarp.ReverseProxy.Forwarder.HttpForwarder[56]
+      Received HTTP/1.1 response 500.
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://127.0.0.1:41077/SyndicationService.asmx/GetAtom - 500 5180 text/html;+charset=utf-8 443.0241ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://127.0.0.1:41077/themes/dasBlog/dasBlog.css - - -
+info: Yarp.ReverseProxy.Forwarder.HttpForwarder[9]
+      Proxying to http://localhost/themes/dasBlog/dasBlog.css HTTP/1.1 RequestVersionExact 
+info: Microsoft.AspNetCore.Builder.WebFormsMiddleware[0]
+      Application /LM/W3SVC/1/ROOT is shutting down (HostingEnvironment).
+info: WebFormsForCore.Host.WorkerPool[0]
+      Recycling worker 8 (process 3869055): HostingEnvironment.
+info: WebFormsForCore.Host.WorkerPool[0]
+      Started worker 9 (process 3869094) for <repo>/apps/dasblog/src/source/newtelligence.DasBlog.Web/bin_dotnet/newtelligence.DasBlog.Web.dll: worker 8 recycled.
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://127.0.0.1:41077/SyndicationService.asmx/GetAtom - 500 5180 text/html;+charset=utf-8 98.5680ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://127.0.0.1:41077/themes/dasBlog/dasBlog.css - - -
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://127.0.0.1:41077/themes/dasBlog/dasBlog.css - 503 0 - 1.9684ms
+info: Yarp.ReverseProxy.Forwarder.HttpForwarder[56]
+      Received HTTP/1.1 response 503.
+info: Microsoft.AspNetCore.DataProtection.KeyManagement.XmlKeyManager[62]
+      User profile is available. Using '~/.aspnet/DataProtection-Keys' as key repository; keys will not be encrypted at rest.
+info: Microsoft.Hosting.Lifetime[0]
+      Application is shutting down...
+info: WebFormsForCore.Host.WorkerPool[0]
+      Worker 8 (process 3869055) exited (0).
+info: Microsoft.AspNetCore.Builder.WebFormsMiddleware[0]
+      Started application /LM/W3SVC/1/ROOT in process 3869094 (worker 9 of webforcore-host).
+fail: Microsoft.AspNetCore.Builder.WebFormsMiddleware[0]
+      Application /LM/W3SVC/1/ROOT didn't start: Section or group name 'uri' is already defined. Updates to this may only occur at the configuration level where it is defined. (<repo>/apps/dasblog/src/source/newtelligence.DasBlog.Web/Web.config line 9) Each request shows this error and restarts the application.
+      System.Configuration.ConfigurationErrorsException: Section or group name 'uri' is already defined. Updates to this may only occur at the configuration level where it is defined. (<repo>/apps/dasblog/src/source/newtelligence.DasBlog.Web/Web.config line 9)
+         at System.Web.HttpRuntime.HostingInit(HostingEnvironmentFlags hostingFlags, PolicyLevel policyLevel, Exception appDomainCreationException)
+info: Microsoft.Hosting.Lifetime[14]
+      Now listening on: http://unix:/tmp/webforcore-OOSj4J/worker-9.sock
+info: WebFormsForCore.Host.WorkerPool[0]
+      Worker 9 (process 3869094) is serving (0.3 s after it started).
+info: Yarp.ReverseProxy.Forwarder.HttpForwarder[9]
+      Proxying to http://localhost/themes/dasBlog/dasBlog.css HTTP/1.1 RequestVersionExact 
+info: Microsoft.Hosting.Lifetime[0]
+      Application started. Press Ctrl+C to shut down.
+info: Microsoft.Hosting.Lifetime[0]
+      Hosting environment: Production
+info: Microsoft.Hosting.Lifetime[0]
+      Content root path: <repo>/apps/dasblog/src/source/newtelligence.DasBlog.Web
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://127.0.0.1:41077/themes/dasBlog/dasBlog.css - - -
+info: Yarp.ReverseProxy.Forwarder.HttpForwarder[56]
+      Received HTTP/1.1 response 500.
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://127.0.0.1:41077/themes/dasBlog/dasBlog.css - 500 5180 text/html;+charset=utf-8 445.7031ms
+info: Microsoft.AspNetCore.Builder.WebFormsMiddleware[0]
+      Application /LM/W3SVC/1/ROOT is shutting down (HostingEnvironment).
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://127.0.0.1:41077/Login.aspx - - -
+info: WebFormsForCore.Host.WorkerPool[0]
+      Recycling worker 9 (process 3869094): HostingEnvironment.
+info: WebFormsForCore.Host.WorkerPool[0]
+      Started worker 10 (process 3869132) for <repo>/apps/dasblog/src/source/newtelligence.DasBlog.Web/bin_dotnet/newtelligence.DasBlog.Web.dll: worker 9 recycled.
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://127.0.0.1:41077/themes/dasBlog/dasBlog.css - 500 5180 text/html;+charset=utf-8 111.8556ms
+info: Microsoft.AspNetCore.DataProtection.KeyManagement.XmlKeyManager[62]
+      User profile is available. Using '~/.aspnet/DataProtection-Keys' as key repository; keys will not be encrypted at rest.
+info: Microsoft.Hosting.Lifetime[0]
+      Application is shutting down...
+info: WebFormsForCore.Host.WorkerPool[0]
+      Worker 9 (process 3869094) exited (0).
+info: Microsoft.AspNetCore.Builder.WebFormsMiddleware[0]
+      Started application /LM/W3SVC/1/ROOT in process 3869132 (worker 10 of webforcore-host).
+fail: Microsoft.AspNetCore.Builder.WebFormsMiddleware[0]
+      Application /LM/W3SVC/1/ROOT didn't start: Section or group name 'uri' is already defined. Updates to this may only occur at the configuration level where it is defined. (<repo>/apps/dasblog/src/source/newtelligence.DasBlog.Web/Web.config line 9) Each request shows this error and restarts the application.
+      System.Configuration.ConfigurationErrorsException: Section or group name 'uri' is already defined. Updates to this may only occur at the configuration level where it is defined. (<repo>/apps/dasblog/src/source/newtelligence.DasBlog.Web/Web.config line 9)
+         at System.Web.HttpRuntime.HostingInit(HostingEnvironmentFlags hostingFlags, PolicyLevel policyLevel, Exception appDomainCreationException)
+info: Microsoft.Hosting.Lifetime[14]
+      Now listening on: http://unix:/tmp/webforcore-OOSj4J/worker-10.sock
+info: WebFormsForCore.Host.WorkerPool[0]
+      Worker 10 (process 3869132) is serving (0.3 s after it started).
+info: Yarp.ReverseProxy.Forwarder.HttpForwarder[9]
+      Proxying to http://localhost/Login.aspx HTTP/1.1 RequestVersionExact 
+info: Microsoft.Hosting.Lifetime[0]
+      Application started. Press Ctrl+C to shut down.
+info: Microsoft.Hosting.Lifetime[0]
+      Hosting environment: Production
+info: Microsoft.Hosting.Lifetime[0]
+      Content root path: <repo>/apps/dasblog/src/source/newtelligence.DasBlog.Web
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://127.0.0.1:41077/Login.aspx - - -
+info: Yarp.ReverseProxy.Forwarder.HttpForwarder[56]
+      Received HTTP/1.1 response 500.
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://127.0.0.1:41077/Login.aspx - 500 5180 text/html;+charset=utf-8 461.8773ms
+info: Microsoft.AspNetCore.Builder.WebFormsMiddleware[0]
+      Application /LM/W3SVC/1/ROOT is shutting down (HostingEnvironment).
+info: WebFormsForCore.Host.WorkerPool[0]
+      Recycling worker 10 (process 3869132): HostingEnvironment.
+info: WebFormsForCore.Host.WorkerPool[0]
+      Started worker 11 (process 3869163) for <repo>/apps/dasblog/src/source/newtelligence.DasBlog.Web/bin_dotnet/newtelligence.DasBlog.Web.dll: worker 10 recycled.
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 POST http://127.0.0.1:41077/Login.aspx - application/x-www-form-urlencoded 179
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://127.0.0.1:41077/Login.aspx - 500 5180 text/html;+charset=utf-8 98.4766ms
+info: Microsoft.AspNetCore.DataProtection.KeyManagement.XmlKeyManager[62]
+      User profile is available. Using '~/.aspnet/DataProtection-Keys' as key repository; keys will not be encrypted at rest.
+info: Microsoft.Hosting.Lifetime[0]
+      Application is shutting down...
+info: WebFormsForCore.Host.WorkerPool[0]
+      Worker 10 (process 3869132) exited (0).
+info: Microsoft.AspNetCore.Builder.WebFormsMiddleware[0]
+      Started application /LM/W3SVC/1/ROOT in process 3869163 (worker 11 of webforcore-host).
+fail: Microsoft.AspNetCore.Builder.WebFormsMiddleware[0]
+      Application /LM/W3SVC/1/ROOT didn't start: Section or group name 'uri' is already defined. Updates to this may only occur at the configuration level where it is defined. (<repo>/apps/dasblog/src/source/newtelligence.DasBlog.Web/Web.config line 9) Each request shows this error and restarts the application.
+      System.Configuration.ConfigurationErrorsException: Section or group name 'uri' is already defined. Updates to this may only occur at the configuration level where it is defined. (<repo>/apps/dasblog/src/source/newtelligence.DasBlog.Web/Web.config line 9)
+         at System.Web.HttpRuntime.HostingInit(HostingEnvironmentFlags hostingFlags, PolicyLevel policyLevel, Exception appDomainCreationException)
+info: Microsoft.Hosting.Lifetime[14]
+      Now listening on: http://unix:/tmp/webforcore-OOSj4J/worker-11.sock
+info: WebFormsForCore.Host.WorkerPool[0]
+      Worker 11 (process 3869163) is serving (0.3 s after it started).
+info: Yarp.ReverseProxy.Forwarder.HttpForwarder[9]
+      Proxying to http://localhost/Login.aspx HTTP/1.1 RequestVersionExact 
+info: Microsoft.Hosting.Lifetime[0]
+      Application started. Press Ctrl+C to shut down.
+info: Microsoft.Hosting.Lifetime[0]
+      Hosting environment: Production
+info: Microsoft.Hosting.Lifetime[0]
+      Content root path: <repo>/apps/dasblog/src/source/newtelligence.DasBlog.Web
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 POST http://127.0.0.1:41077/Login.aspx - application/x-www-form-urlencoded 179
+info: Yarp.ReverseProxy.Forwarder.HttpForwarder[56]
+      Received HTTP/1.1 response 500.
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 POST http://127.0.0.1:41077/Login.aspx - 500 5180 text/html;+charset=utf-8 433.1985ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://127.0.0.1:41077/EditConfig.aspx - - -
+info: Yarp.ReverseProxy.Forwarder.HttpForwarder[9]
+      Proxying to http://localhost/EditConfig.aspx HTTP/1.1 RequestVersionExact 
+info: Microsoft.AspNetCore.Builder.WebFormsMiddleware[0]
+      Application /LM/W3SVC/1/ROOT is shutting down (HostingEnvironment).
+info: WebFormsForCore.Host.WorkerPool[0]
+      Recycling worker 11 (process 3869163): HostingEnvironment.
+info: WebFormsForCore.Host.WorkerPool[0]
+      Started worker 12 (process 3869215) for <repo>/apps/dasblog/src/source/newtelligence.DasBlog.Web/bin_dotnet/newtelligence.DasBlog.Web.dll: worker 11 recycled.
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 POST http://127.0.0.1:41077/Login.aspx - 500 5180 text/html;+charset=utf-8 97.1235ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://127.0.0.1:41077/EditConfig.aspx - - -
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://127.0.0.1:41077/EditConfig.aspx - 503 0 - 1.3094ms
+info: Yarp.ReverseProxy.Forwarder.HttpForwarder[56]
+      Received HTTP/1.1 response 503.
+info: Microsoft.AspNetCore.DataProtection.KeyManagement.XmlKeyManager[62]
+      User profile is available. Using '~/.aspnet/DataProtection-Keys' as key repository; keys will not be encrypted at rest.
+info: Microsoft.Hosting.Lifetime[0]
+      Application is shutting down...
+info: WebFormsForCore.Host.WorkerPool[0]
+      Worker 11 (process 3869163) exited (0).
+info: Microsoft.AspNetCore.Builder.WebFormsMiddleware[0]
+      Started application /LM/W3SVC/1/ROOT in process 3869215 (worker 12 of webforcore-host).
+fail: Microsoft.AspNetCore.Builder.WebFormsMiddleware[0]
+      Application /LM/W3SVC/1/ROOT didn't start: Section or group name 'uri' is already defined. Updates to this may only occur at the configuration level where it is defined. (<repo>/apps/dasblog/src/source/newtelligence.DasBlog.Web/Web.config line 9) Each request shows this error and restarts the application.
+      System.Configuration.ConfigurationErrorsException: Section or group name 'uri' is already defined. Updates to this may only occur at the configuration level where it is defined. (<repo>/apps/dasblog/src/source/newtelligence.DasBlog.Web/Web.config line 9)
+         at System.Web.HttpRuntime.HostingInit(HostingEnvironmentFlags hostingFlags, PolicyLevel policyLevel, Exception appDomainCreationException)
+info: Microsoft.Hosting.Lifetime[14]
+      Now listening on: http://unix:/tmp/webforcore-OOSj4J/worker-12.sock
+info: WebFormsForCore.Host.WorkerPool[0]
+      Worker 12 (process 3869215) is serving (0.4 s after it started).
+info: Yarp.ReverseProxy.Forwarder.HttpForwarder[9]
+      Proxying to http://localhost/EditConfig.aspx HTTP/1.1 RequestVersionExact 
+info: Microsoft.Hosting.Lifetime[0]
+      Application started. Press Ctrl+C to shut down.
+info: Microsoft.Hosting.Lifetime[0]
+      Hosting environment: Production
+info: Microsoft.Hosting.Lifetime[0]
+      Content root path: <repo>/apps/dasblog/src/source/newtelligence.DasBlog.Web
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://127.0.0.1:41077/EditConfig.aspx - - -
+info: Yarp.ReverseProxy.Forwarder.HttpForwarder[56]
+      Received HTTP/1.1 response 500.
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://127.0.0.1:41077/EditConfig.aspx - 500 5180 text/html;+charset=utf-8 469.1000ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://127.0.0.1:41077/EditUser.aspx - - -
+info: Yarp.ReverseProxy.Forwarder.HttpForwarder[9]
+      Proxying to http://localhost/EditUser.aspx HTTP/1.1 RequestVersionExact 
+info: Microsoft.AspNetCore.Builder.WebFormsMiddleware[0]
+      Application /LM/W3SVC/1/ROOT is shutting down (HostingEnvironment).
+info: WebFormsForCore.Host.WorkerPool[0]
+      Recycling worker 12 (process 3869215): HostingEnvironment.
+info: WebFormsForCore.Host.WorkerPool[0]
+      Started worker 13 (process 3869268) for <repo>/apps/dasblog/src/source/newtelligence.DasBlog.Web/bin_dotnet/newtelligence.DasBlog.Web.dll: worker 12 recycled.
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://127.0.0.1:41077/EditConfig.aspx - 500 5180 text/html;+charset=utf-8 94.9504ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://127.0.0.1:41077/EditUser.aspx - - -
+info: Yarp.ReverseProxy.Forwarder.HttpForwarder[56]
+      Received HTTP/1.1 response 503.
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://127.0.0.1:41077/EditUser.aspx - 503 0 - 1.2305ms
+info: Microsoft.AspNetCore.DataProtection.KeyManagement.XmlKeyManager[62]
+      User profile is available. Using '~/.aspnet/DataProtection-Keys' as key repository; keys will not be encrypted at rest.
+info: Microsoft.Hosting.Lifetime[0]
+      Application is shutting down...
+info: WebFormsForCore.Host.WorkerPool[0]
+      Worker 12 (process 3869215) exited (0).
+info: Microsoft.AspNetCore.Builder.WebFormsMiddleware[0]
+      Started application /LM/W3SVC/1/ROOT in process 3869268 (worker 13 of webforcore-host).
+fail: Microsoft.AspNetCore.Builder.WebFormsMiddleware[0]
+      Application /LM/W3SVC/1/ROOT didn't start: Section or group name 'uri' is already defined. Updates to this may only occur at the configuration level where it is defined. (<repo>/apps/dasblog/src/source/newtelligence.DasBlog.Web/Web.config line 9) Each request shows this error and restarts the application.
+      System.Configuration.ConfigurationErrorsException: Section or group name 'uri' is already defined. Updates to this may only occur at the configuration level where it is defined. (<repo>/apps/dasblog/src/source/newtelligence.DasBlog.Web/Web.config line 9)
+         at System.Web.HttpRuntime.HostingInit(HostingEnvironmentFlags hostingFlags, PolicyLevel policyLevel, Exception appDomainCreationException)
+info: Microsoft.Hosting.Lifetime[14]
+      Now listening on: http://unix:/tmp/webforcore-OOSj4J/worker-13.sock
+info: WebFormsForCore.Host.WorkerPool[0]
+      Worker 13 (process 3869268) is serving (0.3 s after it started).
+info: Yarp.ReverseProxy.Forwarder.HttpForwarder[9]
+      Proxying to http://localhost/EditUser.aspx HTTP/1.1 RequestVersionExact 
+info: Microsoft.Hosting.Lifetime[0]
+      Application started. Press Ctrl+C to shut down.
+info: Microsoft.Hosting.Lifetime[0]
+      Hosting environment: Production
+info: Microsoft.Hosting.Lifetime[0]
+      Content root path: <repo>/apps/dasblog/src/source/newtelligence.DasBlog.Web
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://127.0.0.1:41077/EditUser.aspx - - -
+info: Yarp.ReverseProxy.Forwarder.HttpForwarder[56]
+      Received HTTP/1.1 response 500.
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://127.0.0.1:41077/EditUser.aspx - 500 5180 text/html;+charset=utf-8 440.2607ms
+info: Microsoft.AspNetCore.Builder.WebFormsMiddleware[0]
+      Application /LM/W3SVC/1/ROOT is shutting down (HostingEnvironment).
+info: WebFormsForCore.Host.WorkerPool[0]
+      Recycling worker 13 (process 3869268): HostingEnvironment.
+info: WebFormsForCore.Host.WorkerPool[0]
+      Started worker 14 (process 3869339) for <repo>/apps/dasblog/src/source/newtelligence.DasBlog.Web/bin_dotnet/newtelligence.DasBlog.Web.dll: worker 13 recycled.
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://127.0.0.1:41077/Eventlog.aspx - - -
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://127.0.0.1:41077/EditUser.aspx - 500 5180 text/html;+charset=utf-8 97.6773ms
+info: Microsoft.AspNetCore.DataProtection.KeyManagement.XmlKeyManager[62]
+      User profile is available. Using '~/.aspnet/DataProtection-Keys' as key repository; keys will not be encrypted at rest.
+info: Microsoft.Hosting.Lifetime[0]
+      Application is shutting down...
+info: WebFormsForCore.Host.WorkerPool[0]
+      Worker 13 (process 3869268) exited (0).
+info: Microsoft.AspNetCore.Builder.WebFormsMiddleware[0]
+      Started application /LM/W3SVC/1/ROOT in process 3869339 (worker 14 of webforcore-host).
+fail: Microsoft.AspNetCore.Builder.WebFormsMiddleware[0]
+      Application /LM/W3SVC/1/ROOT didn't start: Section or group name 'uri' is already defined. Updates to this may only occur at the configuration level where it is defined. (<repo>/apps/dasblog/src/source/newtelligence.DasBlog.Web/Web.config line 9) Each request shows this error and restarts the application.
+      System.Configuration.ConfigurationErrorsException: Section or group name 'uri' is already defined. Updates to this may only occur at the configuration level where it is defined. (<repo>/apps/dasblog/src/source/newtelligence.DasBlog.Web/Web.config line 9)
+         at System.Web.HttpRuntime.HostingInit(HostingEnvironmentFlags hostingFlags, PolicyLevel policyLevel, Exception appDomainCreationException)
+info: Microsoft.Hosting.Lifetime[14]
+      Now listening on: http://unix:/tmp/webforcore-OOSj4J/worker-14.sock
+info: WebFormsForCore.Host.WorkerPool[0]
+      Worker 14 (process 3869339) is serving (0.4 s after it started).
+info: Yarp.ReverseProxy.Forwarder.HttpForwarder[9]
+      Proxying to http://localhost/Eventlog.aspx HTTP/1.1 RequestVersionExact 
+info: Microsoft.Hosting.Lifetime[0]
+      Application started. Press Ctrl+C to shut down.
+info: Microsoft.Hosting.Lifetime[0]
+      Hosting environment: Production
+info: Microsoft.Hosting.Lifetime[0]
+      Content root path: <repo>/apps/dasblog/src/source/newtelligence.DasBlog.Web
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://127.0.0.1:41077/Eventlog.aspx - - -
+info: Yarp.ReverseProxy.Forwarder.HttpForwarder[56]
+      Received HTTP/1.1 response 500.
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://127.0.0.1:41077/Eventlog.aspx - 500 5180 text/html;+charset=utf-8 470.0198ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://127.0.0.1:41077/Referrers.aspx - - -
+info: Yarp.ReverseProxy.Forwarder.HttpForwarder[9]
+      Proxying to http://localhost/Referrers.aspx HTTP/1.1 RequestVersionExact 
+info: Microsoft.AspNetCore.Builder.WebFormsMiddleware[0]
+      Application /LM/W3SVC/1/ROOT is shutting down (HostingEnvironment).
+info: WebFormsForCore.Host.WorkerPool[0]
+      Recycling worker 14 (process 3869339): HostingEnvironment.
+info: WebFormsForCore.Host.WorkerPool[0]
+      Started worker 15 (process 3869384) for <repo>/apps/dasblog/src/source/newtelligence.DasBlog.Web/bin_dotnet/newtelligence.DasBlog.Web.dll: worker 14 recycled.
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://127.0.0.1:41077/Eventlog.aspx - 500 5180 text/html;+charset=utf-8 96.7828ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://127.0.0.1:41077/Referrers.aspx - - -
+info: Yarp.ReverseProxy.Forwarder.HttpForwarder[56]
+      Received HTTP/1.1 response 503.
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://127.0.0.1:41077/Referrers.aspx - 503 0 - 1.5217ms
+info: Microsoft.AspNetCore.DataProtection.KeyManagement.XmlKeyManager[62]
+      User profile is available. Using '~/.aspnet/DataProtection-Keys' as key repository; keys will not be encrypted at rest.
+info: Microsoft.Hosting.Lifetime[0]
+      Application is shutting down...
+info: WebFormsForCore.Host.WorkerPool[0]
+      Worker 14 (process 3869339) exited (0).
+info: Microsoft.AspNetCore.Builder.WebFormsMiddleware[0]
+      Started application /LM/W3SVC/1/ROOT in process 3869384 (worker 15 of webforcore-host).
+fail: Microsoft.AspNetCore.Builder.WebFormsMiddleware[0]
+      Application /LM/W3SVC/1/ROOT didn't start: Section or group name 'uri' is already defined. Updates to this may only occur at the configuration level where it is defined. (<repo>/apps/dasblog/src/source/newtelligence.DasBlog.Web/Web.config line 9) Each request shows this error and restarts the application.
+      System.Configuration.ConfigurationErrorsException: Section or group name 'uri' is already defined. Updates to this may only occur at the configuration level where it is defined. (<repo>/apps/dasblog/src/source/newtelligence.DasBlog.Web/Web.config line 9)
+         at System.Web.HttpRuntime.HostingInit(HostingEnvironmentFlags hostingFlags, PolicyLevel policyLevel, Exception appDomainCreationException)
+info: Microsoft.Hosting.Lifetime[14]
+      Now listening on: http://unix:/tmp/webforcore-OOSj4J/worker-15.sock
+info: WebFormsForCore.Host.WorkerPool[0]
+      Worker 15 (process 3869384) is serving (0.3 s after it started).
+info: Yarp.ReverseProxy.Forwarder.HttpForwarder[9]
+      Proxying to http://localhost/Referrers.aspx HTTP/1.1 RequestVersionExact 
+info: Microsoft.Hosting.Lifetime[0]
+      Application started. Press Ctrl+C to shut down.
+info: Microsoft.Hosting.Lifetime[0]
+      Hosting environment: Production
+info: Microsoft.Hosting.Lifetime[0]
+      Content root path: <repo>/apps/dasblog/src/source/newtelligence.DasBlog.Web
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://127.0.0.1:41077/Referrers.aspx - - -
+info: Yarp.ReverseProxy.Forwarder.HttpForwarder[56]
+      Received HTTP/1.1 response 500.
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://127.0.0.1:41077/Referrers.aspx - 500 5180 text/html;+charset=utf-8 438.4170ms
+info: Microsoft.AspNetCore.Builder.WebFormsMiddleware[0]
+      Application /LM/W3SVC/1/ROOT is shutting down (HostingEnvironment).
+info: WebFormsForCore.Host.WorkerPool[0]
+      Recycling worker 15 (process 3869384): HostingEnvironment.
+info: WebFormsForCore.Host.WorkerPool[0]
+      Started worker 16 (process 3869423) for <repo>/apps/dasblog/src/source/newtelligence.DasBlog.Web/bin_dotnet/newtelligence.DasBlog.Web.dll: worker 15 recycled.
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://127.0.0.1:41077/Referrers.aspx - 500 5180 text/html;+charset=utf-8 94.5761ms
+info: Microsoft.AspNetCore.DataProtection.KeyManagement.XmlKeyManager[62]
+      User profile is available. Using '~/.aspnet/DataProtection-Keys' as key repository; keys will not be encrypted at rest.
+info: Microsoft.Hosting.Lifetime[0]
+      Application is shutting down...
+info: WebFormsForCore.Host.WorkerPool[0]
+      Worker 15 (process 3869384) exited (0).
+info: Microsoft.AspNetCore.Builder.WebFormsMiddleware[0]
+      Started application /LM/W3SVC/1/ROOT in process 3869423 (worker 16 of webforcore-host).
+fail: Microsoft.AspNetCore.Builder.WebFormsMiddleware[0]
+      Application /LM/W3SVC/1/ROOT didn't start: Section or group name 'uri' is already defined. Updates to this may only occur at the configuration level where it is defined. (<repo>/apps/dasblog/src/source/newtelligence.DasBlog.Web/Web.config line 9) Each request shows this error and restarts the application.
+      System.Configuration.ConfigurationErrorsException: Section or group name 'uri' is already defined. Updates to this may only occur at the configuration level where it is defined. (<repo>/apps/dasblog/src/source/newtelligence.DasBlog.Web/Web.config line 9)
+         at System.Web.HttpRuntime.HostingInit(HostingEnvironmentFlags hostingFlags, PolicyLevel policyLevel, Exception appDomainCreationException)
+info: Microsoft.Hosting.Lifetime[14]
+      Now listening on: http://unix:/tmp/webforcore-OOSj4J/worker-16.sock
+info: WebFormsForCore.Host.WorkerPool[0]
+      Worker 16 (process 3869423) is serving (0.3 s after it started).
+info: Microsoft.Hosting.Lifetime[0]
+      Application started. Press Ctrl+C to shut down.
+info: Microsoft.Hosting.Lifetime[0]
+      Hosting environment: Production
+info: Microsoft.Hosting.Lifetime[0]
+      Content root path: <repo>/apps/dasblog/src/source/newtelligence.DasBlog.Web
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://127.0.0.1:41077/web.config - - -
+info: Yarp.ReverseProxy.Forwarder.HttpForwarder[9]
+      Proxying to http://localhost/web.config HTTP/1.1 RequestVersionExact 
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://127.0.0.1:41077/web.config - - -
+info: Yarp.ReverseProxy.Forwarder.HttpForwarder[56]
+      Received HTTP/1.1 response 404.
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://127.0.0.1:41077/web.config - 404 252 text/html 76.9103ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://127.0.0.1:41077/App_Data/ - - -
+info: Yarp.ReverseProxy.Forwarder.HttpForwarder[9]
+      Proxying to http://localhost/App_Data/ HTTP/1.1 RequestVersionExact 
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://127.0.0.1:41077/web.config - 404 252 text/html 40.9474ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://127.0.0.1:41077/App_Data/ - - -
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://127.0.0.1:41077/App_Data/ - 404 252 text/html 1.2750ms
+info: Yarp.ReverseProxy.Forwarder.HttpForwarder[56]
+      Received HTTP/1.1 response 404.
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://127.0.0.1:41077/App_Data/ - 404 252 text/html 3.1299ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://127.0.0.1:41077/Global.asax.cs - - -
+info: Yarp.ReverseProxy.Forwarder.HttpForwarder[9]
+      Proxying to http://localhost/Global.asax.cs HTTP/1.1 RequestVersionExact 
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://127.0.0.1:41077/Global.asax.cs - - -
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://127.0.0.1:41077/Global.asax.cs - 404 215 text/html 1.1888ms
+info: Yarp.ReverseProxy.Forwarder.HttpForwarder[56]
+      Received HTTP/1.1 response 404.
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://127.0.0.1:41077/Global.asax.cs - 404 215 text/html 2.2661ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://127.0.0.1:41077/obj/ - - -
+info: Yarp.ReverseProxy.Forwarder.HttpForwarder[9]
+      Proxying to http://localhost/obj/ HTTP/1.1 RequestVersionExact 
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://127.0.0.1:41077/obj/ - - -
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://127.0.0.1:41077/obj/ - 404 252 text/html 0.7798ms
+info: Yarp.ReverseProxy.Forwarder.HttpForwarder[56]
+      Received HTTP/1.1 response 404.
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://127.0.0.1:41077/obj/ - 404 252 text/html 1.2703ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://127.0.0.1:41077/packages.config - - -
+info: Yarp.ReverseProxy.Forwarder.HttpForwarder[9]
+      Proxying to http://localhost/packages.config HTTP/1.1 RequestVersionExact 
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://127.0.0.1:41077/packages.config - - -
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://127.0.0.1:41077/packages.config - 404 215 text/html 0.9645ms
+info: Yarp.ReverseProxy.Forwarder.HttpForwarder[56]
+      Received HTTP/1.1 response 404.
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://127.0.0.1:41077/packages.config - 404 215 text/html 1.3859ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://127.0.0.1:41077/bin_dotnet/newtelligence.DasBlog.Web.dll - - -
+info: Yarp.ReverseProxy.Forwarder.HttpForwarder[9]
+      Proxying to http://localhost/bin_dotnet/newtelligence.DasBlog.Web.dll HTTP/1.1 RequestVersionExact 
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://127.0.0.1:41077/bin_dotnet/newtelligence.DasBlog.Web.dll - - -
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://127.0.0.1:41077/bin_dotnet/newtelligence.DasBlog.Web.dll - 404 252 text/html 1.2237ms
+info: Yarp.ReverseProxy.Forwarder.HttpForwarder[56]
+      Received HTTP/1.1 response 404.
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://127.0.0.1:41077/bin_dotnet/newtelligence.DasBlog.Web.dll - 404 252 text/html 1.6991ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://127.0.0.1:41077/bin_dotnet/webforcore-host/webforcore-host.dll - - -
+info: Yarp.ReverseProxy.Forwarder.HttpForwarder[9]
+      Proxying to http://localhost/bin_dotnet/webforcore-host/webforcore-host.dll HTTP/1.1 RequestVersionExact 
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://127.0.0.1:41077/bin_dotnet/webforcore-host/webforcore-host.dll - - -
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://127.0.0.1:41077/bin_dotnet/webforcore-host/webforcore-host.dll - 404 252 text/html 1.0138ms
+info: Yarp.ReverseProxy.Forwarder.HttpForwarder[56]
+      Received HTTP/1.1 response 404.
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://127.0.0.1:41077/bin_dotnet/webforcore-host/webforcore-host.dll - 404 252 text/html 1.5149ms
+info: Microsoft.Hosting.Lifetime[0]
+      Application is shutting down...
+info: WebFormsForCore.Hosting.WorkerProcess.WorkerLifetime[0]
+      Worker 16: the host closed its connection: stopping.
+info: Microsoft.Hosting.Lifetime[0]
+      Application is shutting down...
+info: Microsoft.AspNetCore.Builder.WebFormsMiddleware[0]
+      Application /LM/W3SVC/1/ROOT is shutting down (HostingEnvironment).
+info: WebFormsForCore.Host.WorkerPool[0]
+      Worker 16 (process 3869423) exited (0).

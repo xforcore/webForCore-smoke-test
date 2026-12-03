@@ -1,0 +1,82 @@
+# DasBlog, the Web Forms blog engine (newtelligence, later Scott Hanselman's). Fields are described in README.md.
+
+name = "DasBlog"
+repo = "https://github.com/shanselman/dasblog"
+ref = "036f9f29c2056124d4e976ede2c9d75e8c026ea2"
+site = "source/newtelligence.DasBlog.Web"
+project = "source/newtelligence.DasBlog.Web/newtelligence.DasBlog.Web.csproj"
+kinds = ["webforms"]
+licence = "MIT"
+status = "blocked"
+notes = "Blocked by F171 (webForCore#255, fixed in #256, not merged): every page is a Configuration Error on webForCore 0.10.4 (7/21); 21/21 on Linux with #256 packed locally. The post editor fails parsing too (F172, #257: BasicDatePicker's System.Design designer), not probed. Impersonation of its own identity made a no-op on .NET; VB captcha project by hand. Windows not run yet."
+
+# The first request compiles the site, so it gets 120 s. The blog (posts are XML files in content/, no database): the
+# home page with the sample post, its permalink (DasBlog's TitleMapper module rewrites the title URL), the archives,
+# a category, a search, the RSS and Atom feeds (ASMX), a theme's stylesheet.
+[[probes]]
+path = "/"
+contains = "Congratulations, you've installed dasBlog!"
+
+[[probes]]
+path = "/CongratulationsYouveInstalledDasBlog.aspx"
+contains = "<title>Congratulations, you've installed dasBlog!"
+
+[[probes]]
+path = "/Archives.aspx"
+contains = "<title>Archives - My DasBlog!"
+
+[[probes]]
+path = "/CategoryView.aspx?category=DasBlog"
+contains = "<title>DasBlog - My DasBlog!"
+
+[[probes]]
+path = "/SearchView.aspx?q=dasblog"
+contains = "Congratulations, you've installed dasBlog!"
+
+[[probes]]
+path = "/SyndicationService.asmx/GetRss"
+contains = "<rss"
+
+[[probes]]
+path = "/SyndicationService.asmx/GetAtom"
+contains = "<feed"
+
+[[probes]]
+path = "/themes/dasBlog/dasBlog.css"
+contains = ".blogRollCellStyle"
+
+# Signing in (the LoginBox control, posted with its view state; it answers 302 to the configured <Root>), then the
+# administration's pages: the site's configuration, the user's settings, the event log and the referrers. The post
+# editor (EditEntry.aspx) isn't probed: F172.
+[[probes]]
+path = "/Login.aspx"
+cookies = true
+contains = "LoginBox$doSignIn"
+capture = { viewstate = 'id="__VIEWSTATE" value="([^"]*)"', generator = 'id="__VIEWSTATEGENERATOR" value="([^"]*)"', validation = 'id="__EVENTVALIDATION" value="([^"]*)"' }
+
+[[probes]]
+path = "/Login.aspx"
+method = "POST"
+cookies = true
+status = 302
+form = { "__VIEWSTATE" = "{viewstate}", "__VIEWSTATEGENERATOR" = "{generator}", "__EVENTVALIDATION" = "{validation}", "LoginBox$username" = "admin", "LoginBox$password" = "admin", "LoginBox$doSignIn" = "Sign In" }
+
+[[probes]]
+path = "/EditConfig.aspx"
+cookies = true
+contains = "id=\"EditConfigBox_textTitle\""
+
+[[probes]]
+path = "/EditUser.aspx"
+cookies = true
+contains = "id=\"EditUserBox_textDisplayName\""
+
+[[probes]]
+path = "/Eventlog.aspx"
+cookies = true
+contains = "My DasBlog!"
+
+[[probes]]
+path = "/Referrers.aspx"
+cookies = true
+contains = "My DasBlog!"
