@@ -682,6 +682,8 @@ static class Wfc
     // What an app's database needs before the probes mean anything, from app.toml's [setup] (README.md):
     //   databases  SQL Server databases to create, empty, in services/compose.yml's SQL Server
     //   sql_files  scripts in the checkout run against the first of them, when setup has just created it
+    //   run        projects in the checkout to `dotnet run` next, in order (an app's own database tool, such as ABP's
+    //              Migrator): {project = path, args = [...]}, with an empty standard input; a non-zero exit fails setup
     //   steps      requests made to the running app, in order, with cookies kept and redirects followed (an install
     //              wizard): {get = path} or {post = path, fields = {...}}, and with button = name (and value) a Web Forms
     //              postback, whose hidden fields come from a GET of the page first; {post = path, json = "<body>"} posts
@@ -842,6 +844,15 @@ static class Wfc
             var (code, output) = Sqlcmd(["-d", databases[0]], script: Files.Join(Checkout(app), f));
             if (code != 0)
                 return Record(id, "setup", "fail", new() { ["summary"] = $"{f} failed", ["error"] = Py.Tail(output, 2000) });
+        }
+        foreach (var run in Toml.Tables(s, "run"))
+        {
+            var project = Files.Join(Checkout(app), Toml.Str(run, "project"));
+            var args = Toml.List(run, "args");
+            var r = Proc.Run("dotnet", ["run", "--project", project, "-c", "Release", "--", .. args], cwd: Path.GetDirectoryName(project),
+                env: Wfc.Env(), timeout: TimeSpan.FromMinutes(30), stdin: []);
+            if (r.Code != 0 || r.TimedOut)
+                return Record(id, "setup", "fail", new() { ["summary"] = $"{Toml.Str(run, "project")} exited with {(r.TimedOut ? "a timeout" : r.Code.ToString())}", ["error"] = Py.Tail(r.Out + r.Err, 2000) });
         }
         var steps = new List<JsonObject>();
         var stepTables = Toml.Tables(s, "steps");

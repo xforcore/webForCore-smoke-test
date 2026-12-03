@@ -1,0 +1,353 @@
+{
+  "id": "abp-mvc5-template",
+  "stages": {
+    "assess": {
+      "at": "2026-12-03T18:06:33+00:00",
+      "blockers": {},
+      "kinds": [
+        "ef6",
+        "identity",
+        "mvc",
+        "owin",
+        "signalr",
+        "webapi",
+        "webpages"
+      ],
+      "libraries": [
+        "src/AbpCompanyName.AbpProjectName.Application",
+        "src/AbpCompanyName.AbpProjectName.Core",
+        "src/AbpCompanyName.AbpProjectName.EntityFramework",
+        "src/AbpCompanyName.AbpProjectName.WebApi"
+      ],
+      "notices": {},
+      "status": "pass",
+      "summary": "no blockers found",
+      "target_frameworks": [
+        "v4.6.1"
+      ]
+    },
+    "build": {
+      "at": "2026-12-03T18:36:17+00:00",
+      "error_count": 0,
+      "errors": [],
+      "log": "apps/abp-mvc5-template/logs/build.log",
+      "seconds": 13,
+      "status": "pass",
+      "summary": null,
+      "webforcore": "packages 0.10.4"
+    },
+    "fetch": {
+      "at": "2026-12-03T18:36:04+00:00",
+      "commit": "5b7647636dfb7601147acc1eaae92944223d701f",
+      "status": "pass",
+      "summary": "existing checkout"
+    },
+    "setup": {
+      "at": "2026-12-03T18:36:31+00:00",
+      "created": [
+        "AbpProjectName"
+      ],
+      "date": "2026-12-03",
+      "status": "pass",
+      "steps": [
+        {
+          "ok": true,
+          "status": 200,
+          "step": "/"
+        }
+      ],
+      "summary": "1/1 steps"
+    },
+    "smoke": {
+      "at": "2026-12-03T18:36:39+00:00",
+      "checks": [
+        {
+          "ms": 13,
+          "ok": true,
+          "path": "/",
+          "status": 302
+        },
+        {
+          "ms": 1114,
+          "ok": true,
+          "path": "/Account/Login",
+          "status": 200
+        },
+        {
+          "ms": 60,
+          "ok": true,
+          "path": "/AbpScripts/GetScripts",
+          "status": 200
+        },
+        {
+          "ms": 546,
+          "ok": true,
+          "path": "/signalr/hubs",
+          "status": 200
+        },
+        {
+          "ms": 15,
+          "ok": true,
+          "path": "/lib/bootstrap/dist/css/bootstrap.min.css",
+          "status": 200
+        },
+        {
+          "expected_text": "\"success\":true",
+          "method": "POST",
+          "ms": 114,
+          "ok": false,
+          "path": "/Account/Login",
+          "stack": [
+            "[PlatformNotSupportedException: This operation requires IIS version 7.5 or higher running in integrated pipeline mode.]",
+            "   at Abp.Domain.Uow.UnitOfWorkManagerExtensions.WithUnitOfWorkAsync[TResult](IUnitOfWorkManager manager, Func`1 action, UnitOfWorkOptions options)",
+            "   at Abp.Authorization.Users.AbpUserStore`2.FindByNameOrEmailAsync(String userNameOrEmailAddress)",
+            "   at Abp.Authorization.Users.AbpUserStore`2.<>c__DisplayClass25_0.b__0>d.MoveNext()",
+            "   at Abp.Domain.Uow.UnitOfWorkManagerExtensions.WithUnitOfWorkAsync[TResult](IUnitOfWorkManager manager, Func`1 action, UnitOfWorkOptions options)",
+            "   at Abp.Authorization.Users.AbpUserStore`2.FindByNameOrEmailAsync(Nullable`1 tenantId, String userNameOrEmailAddress)",
+            "   at Abp.Authorization.AbpLogInManager`3.LoginAsyncInternal(String userNameOrEmailAddress, String plainPassword, String tenancyName, Boolean shouldLockout)",
+            "   at AbpCompanyName.AbpProjectName.Authorization.LogInManager.<>c__DisplayClass1_0.b__0>d.MoveNext() in <repo>/apps/abp-mvc5-template/src/src/AbpCompanyName.AbpProjectName.Core/Authorization/LoginMan",
+            "   at Abp.Domain.Uow.UnitOfWorkManagerExtensions.WithUnitOfWorkAsync[TResult](IUnitOfWorkManager manager, Func`1 action, UnitOfWorkOptions options)",
+            "   at AbpCompanyName.AbpProjectName.Authorization.LogInManager.LoginAsync(String userNameOrEmailAddress, String plainPassword, String tenancyName, Boolean shouldLockout) in <repo>/apps/abp-mvc5-templa",
+            "   at AbpCompanyName.AbpProjectName.WebMpa.Controllers.AccountController.GetLoginResultAsync(String usernameOrEmailAddress, String password, String tenancyName) in <repo>/apps/abp-mvc5-template/src/sr",
+            "   at AbpCompanyName.AbpProjectName.WebMpa.Controllers.AccountController.Login(LoginViewModel loginModel, String returnUrl, String returnUrlHash) in <repo>/apps/abp-mvc5-template/src/src/AbpCompanyNam",
+            "   at System.Threading.Tasks.TaskHelpersExtensions.ThrowIfFaulted(Task task)",
+            "   at System.Web.Mvc.Async.TaskAsyncActionDescriptor.EndExecute(IAsyncResult asyncResult)",
+            "   at System.Web.Mvc.Async.AsyncControllerActionInvoker.<>c__DisplayClass8_0.b__1(IAsyncResult asyncResult)",
+            "   at System.Web.Mvc.Async.AsyncResultWrapper.WrappedAsyncResult`1.CallEndDelegate(IAsyncResult asyncResult)",
+            "   at System.Web.Mvc.Async.AsyncResultWrapper.WrappedAsyncResultBase`1.End()",
+            "   at System.Web.Mvc.Async.AsyncResultWrapper.End[TResult](IAsyncResult asyncResult, Object tag)",
+            "   at System.Web.Mvc.Async.AsyncControllerActionInvoker.EndInvokeActionMethod(IAsyncResult asyncResult)",
+            "   at System.Web.Mvc.Async.AsyncControllerActionInvoker.AsyncInvocationWithFilters.<>c__DisplayClass11_0.b__0()",
+            "   at System.Web.Mvc.Async.AsyncControllerActionInvoker.AsyncInvocationWithFilters.<>c__DisplayClass11_2.b__2()",
+            "   at System.Web.Mvc.Async.AsyncControllerActionInvoker.AsyncInvocationWithFilters.<>c__DisplayClass11_2.b__2()",
+            "   at System.Web.Mvc.Async.AsyncControllerActionInvoker.AsyncInvocationWithFilters.<>c__DisplayClass11_2.b__2()",
+            "   at System.Web.Mvc.Async.AsyncControllerActionInvoker.AsyncInvocationWithFilters.<>c__DisplayClass11_2.b__2()",
+            "   at System.Web.Mvc.Async.AsyncControllerActionInvoker.<>c__DisplayClass7_0.b__1(IAsyncResult asyncResult)",
+            "   at System.Web.Mvc.Async.AsyncResultWrapper.WrappedAsyncResult`1.CallEndDelegate(IAsyncResult asyncResult)",
+            "   at System.Web.Mvc.Async.AsyncResultWrapper.WrappedAsyncResultBase`1.End()",
+            "   at System.Web.Mvc.Async.AsyncResultWrapper.End[TResult](IAsyncResult asyncResult, Object tag)",
+            "   at System.Web.Mvc.Async.AsyncControllerActionInvoker.EndInvokeActionMethodWithFilters(IAsyncResult asyncResult)",
+            "   at System.Web.Mvc.Async.AsyncControllerActionInvoker.<>c__DisplayClass3_5.b__4()",
+            "   at System.Web.Mvc.Async.AsyncControllerActionInvoker.<>c__DisplayClass3_0.b__1(IAsyncResult asyncResult)",
+            "   at System.Web.Mvc.Async.AsyncResultWrapper.WrappedAsyncResult`1.CallEndDelegate(IAsyncResult asyncResult)",
+            "   at System.Web.Mvc.Async.AsyncResultWrapper.WrappedAsyncResultBase`1.End()",
+            "   at System.Web.Mvc.Async.AsyncResultWrapper.End[TResult](IAsyncResult asyncResult, Object tag)",
+            "   at System.Web.Mvc.Async.AsyncControllerActionInvoker.EndInvokeAction(IAsyncResult asyncResult)",
+            "   at System.Web.Mvc.Controller.<>c.b__152_1(IAsyncResult asyncResult, ExecuteCoreState innerState)",
+            "   at System.Web.Mvc.Async.AsyncResultWrapper.WrappedAsyncVoid`1.CallEndDelegate(IAsyncResult asyncResult)",
+            "   at System.Web.Mvc.Async.AsyncResultWrapper.WrappedAsyncResultBase`1.End()",
+            "   at System.Web.Mvc.Async.AsyncResultWrapper.End[TResult](IAsyncResult asyncResult, Object tag)",
+            "   at System.Web.Mvc.Async.AsyncResultWrapper.End(IAsyncResult asyncResult, Object tag)"
+          ],
+          "status": 500,
+          "title": "This operation requires IIS version 7.5 or higher running in integrated pipeline mode."
+        },
+        {
+          "expected_text": "BROWSER USAGE",
+          "ms": 9,
+          "ok": false,
+          "path": "/",
+          "status": 302,
+          "title": ""
+        },
+        {
+          "expected_text": "id=\"UserCreateModal\"",
+          "ms": 54,
+          "ok": false,
+          "path": "/Users",
+          "status": 302,
+          "title": ""
+        },
+        {
+          "expected_text": "id=\"RoleCreateModal\"",
+          "ms": 50,
+          "ok": false,
+          "path": "/Roles",
+          "status": 302,
+          "title": ""
+        },
+        {
+          "expected_text": "id=\"TenantCreateModal\"",
+          "ms": 57,
+          "ok": false,
+          "path": "/Tenants",
+          "status": 302,
+          "title": ""
+        },
+        {
+          "expected_text": "admin@aspnetboilerplate.com",
+          "ms": 1183,
+          "ok": false,
+          "path": "/About",
+          "stack": [
+            "[NullReferenceException: Object reference not set to an instance of an object.]",
+            "[HttpException (0x80004005): Error executing child request for handler 'System.Web.Mvc.HttpHandlerUtil+ServerExecuteHttpHandlerAsyncWrapper'.]",
+            "   at System.Web.Mvc.Async.AsyncControllerActionInvoker.<>c__DisplayClass3_0.b__1(IAsyncResult asyncResult)",
+            "   at System.Web.Mvc.Async.AsyncResultWrapper.WrappedAsyncResult`1.CallEndDelegate(IAsyncResult asyncResult)",
+            "   at System.Web.Mvc.Async.AsyncResultWrapper.WrappedAsyncResultBase`1.End()",
+            "   at System.Web.Mvc.Async.AsyncResultWrapper.End[TResult](IAsyncResult asyncResult, Object tag)",
+            "   at System.Web.Mvc.Async.AsyncControllerActionInvoker.EndInvokeAction(IAsyncResult asyncResult)",
+            "   at System.Web.Mvc.Controller.<>c.b__152_1(IAsyncResult asyncResult, ExecuteCoreState innerState)",
+            "   at System.Web.Mvc.Async.AsyncResultWrapper.WrappedAsyncVoid`1.CallEndDelegate(IAsyncResult asyncResult)",
+            "   at System.Web.Mvc.Async.AsyncResultWrapper.WrappedAsyncResultBase`1.End()",
+            "   at System.Web.Mvc.Async.AsyncResultWrapper.End[TResult](IAsyncResult asyncResult, Object tag)",
+            "   at System.Web.Mvc.Async.AsyncResultWrapper.End(IAsyncResult asyncResult, Object tag)",
+            "   at System.Web.Mvc.Controller.EndExecuteCore(IAsyncResult asyncResult)",
+            "   at System.Web.Mvc.Controller.<>c.b__151_2(IAsyncResult asyncResult, Controller controller)",
+            "   at System.Web.Mvc.Async.AsyncResultWrapper.WrappedAsyncVoid`1.CallEndDelegate(IAsyncResult asyncResult)",
+            "   at System.Web.Mvc.Async.AsyncResultWrapper.WrappedAsyncResultBase`1.End()",
+            "   at System.Web.Mvc.Async.AsyncResultWrapper.End[TResult](IAsyncResult asyncResult, Object tag)",
+            "   at System.Web.Mvc.Async.AsyncResultWrapper.End(IAsyncResult asyncResult, Object tag)",
+            "   at System.Web.Mvc.Controller.EndExecute(IAsyncResult asyncResult)",
+            "   at System.Web.Mvc.Controller.System.Web.Mvc.Async.IAsyncController.EndExecute(IAsyncResult asyncResult)",
+            "   at System.Web.Mvc.MvcHandler.<>c.b__20_1(IAsyncResult asyncResult, ProcessRequestState innerState)",
+            "   at System.Web.Mvc.Async.AsyncResultWrapper.WrappedAsyncVoid`1.CallEndDelegate(IAsyncResult asyncResult)",
+            "   at System.Web.Mvc.Async.AsyncResultWrapper.WrappedAsyncResultBase`1.End()",
+            "   at System.Web.Mvc.Async.AsyncResultWrapper.End[TResult](IAsyncResult asyncResult, Object tag)",
+            "   at System.Web.Mvc.Async.AsyncResultWrapper.End(IAsyncResult asyncResult, Object tag)",
+            "   at System.Web.Mvc.MvcHandler.EndProcessRequest(IAsyncResult asyncResult)",
+            "   at System.Web.Mvc.MvcHandler.System.Web.IHttpAsyncHandler.EndProcessRequest(IAsyncResult result)",
+            "   at System.Web.Mvc.HttpHandlerUtil.ServerExecuteHttpHandlerAsyncWrapper.<>c__DisplayClass3_0.b__0()",
+            "   at System.Web.Mvc.HttpHandlerUtil.ServerExecuteHttpHandlerWrapper.<>c__DisplayClass5_0.b__0()",
+            "   at System.Web.Mvc.HttpHandlerUtil.ServerExecuteHttpHandlerWrapper.Wrap[TResult](Func`1 func)",
+            "   at System.Web.Mvc.HttpHandlerUtil.ServerExecuteHttpHandlerWrapper.Wrap(Action action)",
+            "   at System.Web.Mvc.HttpHandlerUtil.ServerExecuteHttpHandlerAsyncWrapper.EndProcessRequest(IAsyncResult result)",
+            "   at System.Web.HttpServerUtility.ExecuteInternal(IHttpHandler handler, TextWriter writer, Boolean preserveForm, Boolean setPreviousPage, VirtualPath path, VirtualPath filePath, String physPath, Exce",
+            "[HttpException]: Error executing child request for handler 'System.Web.Mvc.HttpHandlerUtil+ServerExecuteHttpHandlerAsyncWrapper'.",
+            "   at System.Web.HttpServerUtility.ExecuteInternal(IHttpHandler handler, TextWriter writer, Boolean preserveForm, Boolean setPreviousPage, VirtualPath path, VirtualPath filePath, String physPath, Exce",
+            "   at System.Web.HttpServerUtility.Execute(IHttpHandler handler, TextWriter writer, Boolean preserveForm, Boolean setPreviousPage)",
+            "   at System.Web.HttpServerUtility.Execute(IHttpHandler handler, TextWriter writer, Boolean preserveForm)",
+            "   at System.Web.HttpServerUtilityWrapper.Execute(IHttpHandler handler, TextWriter writer, Boolean preserveForm)",
+            "   at System.Web.Mvc.Html.ChildActionExtensions.ActionHelper(HtmlHelper htmlHelper, String actionName, String controllerName, RouteValueDictionary routeValues, TextWriter textWriter)",
+            "   at System.Web.Mvc.Html.ChildActionExtensions.Action(HtmlHelper htmlHelper, String actionName, String controllerName, RouteValueDictionary routeValues)"
+          ],
+          "status": 500,
+          "title": "Object reference not set to an instance of an object."
+        },
+        {
+          "expected_text": "\"userName\":\"admin\"",
+          "method": "POST",
+          "ms": 105,
+          "ok": false,
+          "path": "/api/services/app/session/getCurrentLoginInformations",
+          "status": 200,
+          "title": "{\"result\":{\"user\":null,\"tenant\":null},\"targetUrl\":null,\"success\":true,\"error\":null,\"unAuthorizedRequest\":false,\"__abp\":true}"
+        },
+        {
+          "expected_text": "\"name\":\"Admin\"",
+          "method": "POST",
+          "ms": 129,
+          "ok": false,
+          "path": "/api/services/app/role/getAll",
+          "status": 401,
+          "title": "{\"result\":null,\"targetUrl\":null,\"success\":false,\"error\":{\"code\":0,\"message\":\"Current user did not login to the application!\",\"details\":null,\"validationErrors\":null},\"unAuthorizedRequest\":true,\"__abp\":true}"
+        },
+        {
+          "expected_text": "\"tenancyName\":\"Default\"",
+          "method": "POST",
+          "ms": 65,
+          "ok": false,
+          "path": "/api/services/app/tenant/getAll",
+          "status": 401,
+          "title": "{\"result\":null,\"targetUrl\":null,\"success\":false,\"error\":{\"code\":0,\"message\":\"Current user did not login to the application!\",\"details\":null,\"validationErrors\":null},\"unAuthorizedRequest\":true,\"__abp\":true}"
+        },
+        {
+          "expected_text": "\"userName\":\"smoke\"",
+          "method": "POST",
+          "ms": 72,
+          "not_captured": [
+            "uid"
+          ],
+          "ok": false,
+          "path": "/api/services/app/user/create",
+          "status": 401,
+          "title": "{\"result\":null,\"targetUrl\":null,\"success\":false,\"error\":{\"code\":0,\"message\":\"Current user did not login to the application!\",\"details\":null,\"validationErrors\":null},\"unAuthorizedRequest\":true,\"__abp\":true}"
+        },
+        {
+          "expected_text": "\"totalCount\":2",
+          "method": "POST",
+          "ms": 34,
+          "ok": false,
+          "path": "/api/services/app/user/getAll",
+          "status": 401,
+          "title": "{\"result\":null,\"targetUrl\":null,\"success\":false,\"error\":{\"code\":0,\"message\":\"Current user did not login to the application!\",\"details\":null,\"validationErrors\":null},\"unAuthorizedRequest\":true,\"__abp\":true}"
+        },
+        {
+          "expected_text": "\"success\":true",
+          "method": "POST",
+          "ms": 32,
+          "ok": false,
+          "path": "/api/services/app/user/delete",
+          "status": 400,
+          "title": "{\"result\":null,\"targetUrl\":null,\"success\":false,\"error\":{\"code\":0,\"message\":\"Your request is not valid!\",\"details\":\"The following errors were detected during validation.\\n - \\n\",\"validationErrors\":[{\"message\":\"\",\"members\":[\"input.id\"]}]},\"unAuthorizedRequest\":false,\"__abp\":true}"
+        },
+        {
+          "expected_text": "\"totalCount\":1",
+          "method": "POST",
+          "ms": 37,
+          "ok": false,
+          "path": "/api/services/app/user/getAll",
+          "status": 401,
+          "title": "{\"result\":null,\"targetUrl\":null,\"success\":false,\"error\":{\"code\":0,\"message\":\"Current user did not login to the application!\",\"details\":null,\"validationErrors\":null},\"unAuthorizedRequest\":true,\"__abp\":true}"
+        },
+        {
+          "ms": 47,
+          "ok": true,
+          "path": "/Account/Logout",
+          "status": 302
+        },
+        {
+          "ms": 8,
+          "ok": true,
+          "path": "/",
+          "status": 302
+        },
+        {
+          "ms": 4,
+          "ok": true,
+          "path": "/web.config",
+          "status": 404
+        },
+        {
+          "ms": 4,
+          "ok": true,
+          "path": "/App_Data/",
+          "status": 404
+        },
+        {
+          "ms": 2,
+          "ok": true,
+          "path": "/Global.asax.cs",
+          "status": 404
+        },
+        {
+          "ms": 2,
+          "ok": true,
+          "path": "/obj/",
+          "status": 404
+        },
+        {
+          "ms": 2,
+          "ok": true,
+          "path": "/packages.config",
+          "status": 404
+        },
+        {
+          "ms": 3,
+          "ok": true,
+          "path": "/bin_dotnet/AbpCompanyName.AbpProjectName.WebMpa.dll",
+          "status": 404
+        },
+        {
+          "ms": 2,
+          "ok": true,
+          "path": "/bin_dotnet/webforcore-host/webforcore-host.dll",
+          "status": 404
+        }
+      ],
+      "log": "apps/abp-mvc5-template/logs/server.log",
+      "status": "fail",
+      "summary": "14/27 probes"
+    }
+  }
+}
