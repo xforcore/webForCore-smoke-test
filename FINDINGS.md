@@ -199,6 +199,7 @@ Repro sites are small enough to paste: a `Program.cs` as in
 | [F167](#f167) | Windows: a long request (DNN's install) is cut about 5 s after its own change to `bin` recycles the worker; .NET Framework drains in-flight requests for `<httpRuntime shutdownTimeout>` (DNN: 120 s) | webForCore bug (cause not confirmed) | dnn-platform-9 | [#181](https://github.com/xforcore/webForCore/issues/181) |
 | [F168](#f168) | Windows, intermittent: Umbraco 7's content save answers "Error mapping types. IContent -> ContentItemDisplay" (AutoMapper 12 through webForCore.AutoMapperLegacy) | not classified (cause not found) | umbraco-7 | - |
 | [F169](#f169) | `HttpResponse.ClientDisconnectedToken` throws `PlatformNotSupportedException` (an integrated-pipeline API): ASP.NET Boilerplate passes it to every EF query, so logging in fails | webForCore bug | abp-mvc5-template | [#252](https://github.com/xforcore/webForCore/issues/252) |
+| [F170](#f170) | NHibernate 4.x on SQL Server: the guide says to move to 5.1 for the batcher (`SqlClientSqlCommandSet`), but `adonet.factory_class` = `NonBatchingBatcherFactory` keeps 4.x running | guide gap | n2cms | [#254](https://github.com/xforcore/webForCore/issues/254) |
 ---
 
 ## F1
@@ -2745,7 +2746,7 @@ ContentItemDisplay".** Not classified: the cause isn't found. Found on webForCor
 **`HttpResponse.ClientDisconnectedToken` throws `PlatformNotSupportedException`: "This operation requires IIS version
 7.5 or higher running in integrated pipeline mode."** webForCore bug. Raised as
 [#252](https://github.com/xforcore/webForCore/issues/252), fixed in [#253](https://github.com/xforcore/webForCore/pull/253)
-(not released yet). Found on 0.10.4, on Linux.
+(merged, not released yet). Found on 0.10.4, on Linux.
 
 - **Apps:** abp-mvc5-template: ABP's `HttpContextCancellationTokenProvider` passes the token to every Entity Framework
   query through its repositories (`EfRepositoryBase.FirstOrDefaultAsync`), so logging in failed with a 500, and with it
@@ -2756,3 +2757,18 @@ ContentItemDisplay".** Not classified: the cause isn't found. Found on webForCor
 - **Fix (#253):** on webForCore it is the request's ASP.NET Core `HttpContext.RequestAborted`, which
   `AspNetCoreWorkerRequest.IsClientConnected()` already read; the IIS gate's `ClientDisconnectedTokenIsCanceledWhenTheClientDisconnects`
   checks it, a client that gives up on a request included.
+
+## F170
+
+**NHibernate 4.x on SQL Server runs with NHibernate's non-batching batcher; the guide only says to move to 5.1.** Guide
+gap. Raised as [#254](https://github.com/xforcore/webForCore/issues/254). Found on 0.10.4, on Linux.
+
+- **Apps:** n2cms (N2 2.9, NHibernate 4.0.3): every save failed, installing included: `Value cannot be null.
+  (Parameter 'type')` at `Activator.CreateInstance` in `NHibernate.AdoNet.SqlClientSqlCommandSet..ctor`, from
+  `SqlClientBatchingBatcher`'s constructor, which the SQL Server driver creates whatever `adonet.batch_size` is.
+- **Cause:** `SqlClientSqlCommandSet` reflects into `System.Data.SqlClient`'s internal `SqlCommandSet`, which .NET's
+  SqlClient doesn't have (webForCore's MIGRATING.md lists the symptom under NHibernate 4.x, with 5.1 as the fix).
+- **Workaround in the app's configuration:** `adonet.factory_class` =
+  `NHibernate.AdoNet.NonBatchingBatcherFactory, NHibernate` (N2: `<database><hibernateProperties>`); statements go one
+  by one. N2 then installs and edits pages on NHibernate 4.0.3 (20/20). N2 builds its own proxies (Castle), not
+  NHibernate's, so the lazy-loading proxy failure the guide also lists for 4.x isn't reached.

@@ -2,14 +2,105 @@
 
 name = "N2 CMS"
 repo = "https://github.com/n2cms/n2cms"
-ref = ""
-site = ""
+ref = "db0ec9d193040e64ccbec65604c4599da67a4271"
+site = "src/Mvc/Dinamico"
+project = "src/Mvc/Dinamico/Dinamico.csproj"
 kinds = ["mvc", "webforms"]
 licence = "LGPL-2.1"
-status = "candidate"
+status = "migrated"
+notes = "Dinamico (MVC 5) and N2's Web Forms management, NHibernate 4.0.3 on SQL Server: 20/20 on Linux and Windows on webForCore 0.10.4 (CI run 47179360862). N2's copy of Castle.Core 3.x replaced by Castle.Core 4.1.1; NHibernate's non-batching batcher (F170); BinaryFormatter through webForCore's port; the management files copied into ~/N2 at build. webForCore.Compat not needed."
 
-# The first request compiles the site, so it gets 120 s.
-# [[probes]]
-# path = "/"
-# status = 200
-# contains = ""
+needs = ["mssql"]
+
+# N2's web installer (/N2/Installation, Web Forms), as its first page sends a new site there: log in with web.config's
+# credentials (admin/changeme) through the Login control, create the tables (NHibernate's schema export), then import
+# Dinamico's sample content package (155 items, in five languages).
+[setup]
+databases = ["N2CMS"]
+
+[[setup.steps]]
+post = "/n2/login.aspx?ReturnUrl=%2fN2%2fInstallation%2fDefault.aspx"
+button = "Login1$LoginButton"
+value = "Log In"
+fields = { "Login1$UserName" = "admin", "Login1$Password" = "changeme" }
+contains = "Install N2"
+timeout = 300
+
+[[setup.steps]]
+post = "/N2/Installation/Default.aspx"
+button = "btnInstall"
+value = "Create tables"
+timeout = 300
+
+[[setup.steps]]
+post = "/N2/Installation/Default.aspx"
+button = "btnInsertExport"
+value = "Please import this"
+fields = { "rblExports" = "SampleContent.n2.xml.gz" }
+contains = "Root and start page inserted."
+timeout = 300
+
+# The first request compiles the site, so it gets 120 s. The site: its root sends to the English start page; start
+# pages in two languages, a content page, the site map, the theme's stylesheet.
+[[probes]]
+path = "/"
+status = 302
+
+[[probes]]
+path = "/en"
+contains = "<title>Home"
+
+[[probes]]
+path = "/sv/"
+contains = "<title>Hem"
+
+[[probes]]
+path = "/en/dinamico"
+contains = "<h1>Dinamico"
+
+[[probes]]
+path = "/en/SiteMap"
+contains = "/en/nifty-search"
+
+[[probes]]
+path = "/Dinamico/Themes/Default/Content/Site.css"
+contains = "ul.nav li a.logotype"
+
+# The management interface (Web Forms): anonymous, it sends to its log-in page; the Login control posted with its view
+# state; then the dashboard, the content tree, a page's editor and the users.
+[[probes]]
+path = "/N2/"
+status = 302
+
+[[probes]]
+path = "/n2/login.aspx?ReturnUrl=%2fN2%2f"
+cookies = true
+contains = "Login1$LoginButton"
+capture = { viewstate = 'id="__VIEWSTATE" value="([^"]*)"', generator = 'id="__VIEWSTATEGENERATOR" value="([^"]*)"', validation = 'id="__EVENTVALIDATION" value="([^"]*)"' }
+
+[[probes]]
+path = "/n2/login.aspx?ReturnUrl=%2fN2%2f"
+method = "POST"
+cookies = true
+status = 302
+form = { "__VIEWSTATE" = "{viewstate}", "__VIEWSTATEGENERATOR" = "{generator}", "__EVENTVALIDATION" = "{validation}", "Login1$UserName" = "admin", "Login1$Password" = "changeme", "Login1$LoginButton" = "Log In" }
+
+[[probes]]
+path = "/N2/"
+cookies = true
+contains = "<title>N2 Management"
+
+[[probes]]
+path = "/N2/Content/Navigation/Tree.aspx"
+cookies = true
+contains = "data-path=\"/languages/en/\""
+
+[[probes]]
+path = "/N2/Content/Edit.aspx?selected=%2flanguages%2fen%2fdinamico%2f"
+cookies = true
+contains = "Edit \"Dinamico\""
+
+[[probes]]
+path = "/N2/Users/Users.aspx"
+cookies = true
+contains = "action=\"./Users.aspx\""

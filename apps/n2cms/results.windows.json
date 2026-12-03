@@ -1,0 +1,176 @@
+{
+  "id": "n2cms",
+  "stages": {
+    "build": {
+      "at": "2026-12-03T19:05:12+00:00",
+      "error_count": 0,
+      "errors": [],
+      "log": "apps\\n2cms\\logs.windows\\build.log",
+      "seconds": 66,
+      "status": "pass",
+      "summary": null,
+      "webforcore": "packages 0.10.4"
+    },
+    "fetch": {
+      "at": "2026-12-03T19:04:05+00:00",
+      "commit": "db0ec9d193040e64ccbec65604c4599da67a4271",
+      "overlay": true,
+      "status": "pass"
+    },
+    "setup": {
+      "at": "2026-12-03T19:05:30+00:00",
+      "created": [
+        "N2CMS"
+      ],
+      "date": "2026-12-03",
+      "status": "pass",
+      "steps": [
+        {
+          "ok": true,
+          "status": 200,
+          "step": "/n2/login.aspx?ReturnUrl=%2fN2%2fInstallation%2fDefault.aspx"
+        },
+        {
+          "ok": true,
+          "status": 200,
+          "step": "/N2/Installation/Default.aspx"
+        },
+        {
+          "ok": true,
+          "status": 200,
+          "step": "/N2/Installation/Default.aspx"
+        }
+      ],
+      "summary": "3/3 steps"
+    },
+    "smoke": {
+      "at": "2026-12-03T19:05:59+00:00",
+      "checks": [
+        {
+          "ms": 19,
+          "ok": true,
+          "path": "/",
+          "status": 302
+        },
+        {
+          "ms": 7103,
+          "ok": true,
+          "path": "/en",
+          "status": 200
+        },
+        {
+          "ms": 346,
+          "ok": true,
+          "path": "/sv/",
+          "status": 200
+        },
+        {
+          "ms": 874,
+          "ok": true,
+          "path": "/en/dinamico",
+          "status": 200
+        },
+        {
+          "ms": 19,
+          "ok": true,
+          "path": "/en/SiteMap",
+          "status": 200
+        },
+        {
+          "ms": 11,
+          "ok": true,
+          "path": "/Dinamico/Themes/Default/Content/Site.css",
+          "status": 200
+        },
+        {
+          "ms": 14,
+          "ok": true,
+          "path": "/N2/",
+          "status": 302
+        },
+        {
+          "ms": 168,
+          "ok": true,
+          "path": "/n2/login.aspx?ReturnUrl=%2fN2%2f",
+          "status": 200
+        },
+        {
+          "method": "POST",
+          "ms": 46,
+          "ok": true,
+          "path": "/n2/login.aspx?ReturnUrl=%2fN2%2f",
+          "status": 302
+        },
+        {
+          "ms": 17,
+          "ok": true,
+          "path": "/N2/",
+          "status": 200
+        },
+        {
+          "ms": 2932,
+          "ok": true,
+          "path": "/N2/Content/Navigation/Tree.aspx",
+          "status": 200
+        },
+        {
+          "ms": 9164,
+          "ok": true,
+          "path": "/N2/Content/Edit.aspx?selected=%2flanguages%2fen%2fdinamico%2f",
+          "status": 200
+        },
+        {
+          "ms": 1861,
+          "ok": true,
+          "path": "/N2/Users/Users.aspx",
+          "status": 200
+        },
+        {
+          "ms": 8,
+          "ok": true,
+          "path": "/web.config",
+          "status": 404
+        },
+        {
+          "ms": 3,
+          "ok": true,
+          "path": "/App_Data/",
+          "status": 404
+        },
+        {
+          "ms": 5,
+          "ok": true,
+          "path": "/Global.asax.cs",
+          "status": 404
+        },
+        {
+          "ms": 2,
+          "ok": true,
+          "path": "/obj/",
+          "status": 404
+        },
+        {
+          "ms": 2,
+          "ok": true,
+          "path": "/packages.config",
+          "status": 404
+        },
+        {
+          "ms": 2,
+          "ok": true,
+          "path": "/bin_dotnet/Dinamico.dll",
+          "status": 404
+        },
+        {
+          "ms": 2,
+          "ok": true,
+          "path": "/bin_dotnet/webforcore-host/webforcore-host.dll",
+          "status": 404
+        }
+      ],
+      "log": "apps\\n2cms\\logs.windows\\server.log",
+      "status": "pass",
+      "summary": "20/20 probes"
+    }
+  }
+}
