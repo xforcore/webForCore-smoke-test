@@ -343,9 +343,9 @@ index 03f47a6..9b5979b 100644
 +  </ItemGroup>
 +
 +  <ItemGroup>
-+    <!-- webForCore 0.10.4 packages (GitHub release): "webForCore" is the "Always" set. -->
-+    <PackageReference Include="webForCore" Version="0.10.4" />
-+    <PackageReference Include="webForCore.Microsoft.AspNet.Identity.Core" Version="0.10.4" />
++    <!-- webForCore 0.10.5 packages (GitHub release): "webForCore" is the "Always" set. -->
++    <PackageReference Include="webForCore" Version="0.10.5" />
++    <PackageReference Include="webForCore.Microsoft.AspNet.Identity.Core" Version="0.10.5" />
 +  </ItemGroup>
 +
 +  <ItemGroup>
@@ -1072,9 +1072,9 @@ index ea2f549..bfba44d 100644
 +  </ItemGroup>
 +
 +  <ItemGroup>
-+    <!-- webForCore 0.10.4 packages (GitHub release): "webForCore" is the "Always" set. -->
-+    <PackageReference Include="webForCore" Version="0.10.4" />
-+    <PackageReference Include="webForCore.Microsoft.AspNet.Identity.Core" Version="0.10.4" />
++    <!-- webForCore 0.10.5 packages (GitHub release): "webForCore" is the "Always" set. -->
++    <PackageReference Include="webForCore" Version="0.10.5" />
++    <PackageReference Include="webForCore.Microsoft.AspNet.Identity.Core" Version="0.10.5" />
 +  </ItemGroup>
 +
 +  <ItemGroup>
@@ -1888,9 +1888,9 @@ index 914344a..3ae0229 100644
 +  </ItemGroup>
 +
 +  <ItemGroup>
-+    <!-- webForCore 0.10.4 packages (GitHub release): "webForCore" is the "Always" set. -->
-+    <PackageReference Include="webForCore" Version="0.10.4" />
-+    <PackageReference Include="webForCore.Microsoft.AspNet.Identity.Core" Version="0.10.4" />
++    <!-- webForCore 0.10.5 packages (GitHub release): "webForCore" is the "Always" set. -->
++    <PackageReference Include="webForCore" Version="0.10.5" />
++    <PackageReference Include="webForCore.Microsoft.AspNet.Identity.Core" Version="0.10.5" />
 +  </ItemGroup>
 +
 +  <ItemGroup>
@@ -2922,12 +2922,12 @@ index 2811587..ba72f19 100644
 +  </ItemGroup>
 +
 +  <ItemGroup>
-+    <!-- webForCore 0.10.4 packages (GitHub release): "webForCore" is the "Always" set. -->
-+    <PackageReference Include="webForCore" Version="0.10.4" />
-+    <PackageReference Include="webForCore.Web.Http.WebHost" Version="0.10.4" />
-+    <PackageReference Include="webForCore.Web.Http.Owin" Version="0.10.4" />
-+    <PackageReference Include="webForCore.Microsoft.Owin.Security.OAuth" Version="0.10.4" />
-+    <PackageReference Include="webForCore.Microsoft.AspNet.Identity.Core" Version="0.10.4" />
++    <!-- webForCore 0.10.5 packages (GitHub release): "webForCore" is the "Always" set. -->
++    <PackageReference Include="webForCore" Version="0.10.5" />
++    <PackageReference Include="webForCore.Web.Http.WebHost" Version="0.10.5" />
++    <PackageReference Include="webForCore.Web.Http.Owin" Version="0.10.5" />
++    <PackageReference Include="webForCore.Microsoft.Owin.Security.OAuth" Version="0.10.5" />
++    <PackageReference Include="webForCore.Microsoft.AspNet.Identity.Core" Version="0.10.5" />
 +  </ItemGroup>
 +
 +  <ItemGroup>
@@ -6430,19 +6430,19 @@ index 376466d..c6bae79 100644
 +  </ItemGroup>
 +
 +  <ItemGroup>
-+    <!-- webForCore 0.10.4 packages (GitHub release): "webForCore" is the "Always" set. -->
-+    <PackageReference Include="webForCore" Version="0.10.4" />
-+    <PackageReference Include="webForCore.Web.Mvc" Version="0.10.4" />
-+    <PackageReference Include="webForCore.Web.Http.WebHost" Version="0.10.4" />
-+    <PackageReference Include="webForCore.Web.WebPages.Deployment" Version="0.10.4" />
-+    <PackageReference Include="webForCore.Web.Optimization" Version="0.10.4" />
-+    <PackageReference Include="webForCore.Microsoft.Owin.Host.SystemWeb" Version="0.10.4" />
-+    <PackageReference Include="webForCore.Microsoft.Owin.Security.Cookies" Version="0.10.4" />
-+    <PackageReference Include="webForCore.Microsoft.Owin.Security.OAuth" Version="0.10.4" />
-+    <PackageReference Include="webForCore.Microsoft.AspNet.Identity.Owin" Version="0.10.4" />
-+    <PackageReference Include="webForCore.Microsoft.AspNet.Identity.Core" Version="0.10.4" />
-+    <PackageReference Include="webForCore.Microsoft.AspNet.SignalR.SystemWeb" Version="0.10.4" />
-+    <PackageReference Include="webForCore.WebGrease" Version="0.10.4" />
++    <!-- webForCore 0.10.5 packages (GitHub release): "webForCore" is the "Always" set. -->
++    <PackageReference Include="webForCore" Version="0.10.5" />
++    <PackageReference Include="webForCore.Web.Mvc" Version="0.10.5" />
++    <PackageReference Include="webForCore.Web.Http.WebHost" Version="0.10.5" />
++    <PackageReference Include="webForCore.Web.WebPages.Deployment" Version="0.10.5" />
++    <PackageReference Include="webForCore.Web.Optimization" Version="0.10.5" />
++    <PackageReference Include="webForCore.Microsoft.Owin.Host.SystemWeb" Version="0.10.5" />
++    <PackageReference Include="webForCore.Microsoft.Owin.Security.Cookies" Version="0.10.5" />
++    <PackageReference Include="webForCore.Microsoft.Owin.Security.OAuth" Version="0.10.5" />
++    <PackageReference Include="webForCore.Microsoft.AspNet.Identity.Owin" Version="0.10.5" />
++    <PackageReference Include="webForCore.Microsoft.AspNet.Identity.Core" Version="0.10.5" />
++    <PackageReference Include="webForCore.Microsoft.AspNet.SignalR.SystemWeb" Version="0.10.5" />
++    <PackageReference Include="webForCore.WebGrease" Version="0.10.5" />
 +  </ItemGroup>
 +
 +  <ItemGroup>

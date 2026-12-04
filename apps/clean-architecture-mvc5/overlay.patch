@@ -145,8 +145,8 @@ index e4d9d2a..67e307c 100644
 -    </Compile>
 -    <Compile Include="Properties\AssemblyInfo.cs" />
 +    <!-- webForCore 0.4.0 packages (GitHub release): "webForCore" is the "Always" set. -->
-+    <PackageReference Include="webForCore" Version="0.10.4" />
-+    <PackageReference Include="webForCore.Web.Mvc" Version="0.10.4" />
++    <PackageReference Include="webForCore" Version="0.10.5" />
++    <PackageReference Include="webForCore.Web.Mvc" Version="0.10.5" />
    </ItemGroup>
 -  <ItemGroup>
 -    <Content Include="packages.config" />
