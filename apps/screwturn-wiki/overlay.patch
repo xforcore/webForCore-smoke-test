@@ -93,7 +93,7 @@ index 2304b8e..92662d8 100644
 +
 +  <ItemGroup>
 +    <!-- webForCore 0.8.0 packages (GitHub release): "webForCore" is the "Always" set. -->
-+    <PackageReference Include="webForCore" Version="0.10.4" />
++    <PackageReference Include="webForCore" Version="0.10.5" />
 +  </ItemGroup>
 +
 +  <ItemGroup>
@@ -349,7 +349,7 @@ index 4aae6ec..ddeda58 100644
 +
 +  <ItemGroup>
 +    <!-- webForCore 0.8.0 packages (GitHub release): "webForCore" is the "Always" set. -->
-+    <PackageReference Include="webForCore" Version="0.10.4" />
++    <PackageReference Include="webForCore" Version="0.10.5" />
 +  </ItemGroup>
 +
 +  <ItemGroup>
@@ -666,7 +666,7 @@ index 575a651..f092217 100644
 +
 +  <ItemGroup>
 +    <!-- webForCore 0.8.0 packages (GitHub release): "webForCore" is the "Always" set. -->
-+    <PackageReference Include="webForCore" Version="0.10.4" />
++    <PackageReference Include="webForCore" Version="0.10.5" />
 +  </ItemGroup>
 +
 +  <ItemGroup>
@@ -957,7 +957,7 @@ index e134915..762edfd 100644
 +
 +  <ItemGroup>
 +    <!-- webForCore 0.8.0 packages (GitHub release): "webForCore" is the "Always" set. -->
-+    <PackageReference Include="webForCore" Version="0.10.4" />
++    <PackageReference Include="webForCore" Version="0.10.5" />
 +  </ItemGroup>
 +
 +  <ItemGroup>
@@ -3825,7 +3825,7 @@ index 6341f31..e659d14 100644
 +
 +  <ItemGroup>
 +    <!-- webForCore 0.8.0 packages (GitHub release): "webForCore" is the "Always" set. -->
-+    <PackageReference Include="webForCore" Version="0.10.4" />
++    <PackageReference Include="webForCore" Version="0.10.5" />
 +  </ItemGroup>
 +
 +  <ItemGroup>

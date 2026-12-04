@@ -121,12 +121,12 @@ index 692da18..d999e05 100644
    <ItemGroup>
 -    <None Include="packages.config" />
 +    <!-- webForCore 0.4.0 packages (GitHub release): "webForCore" is the "Always" set. -->
-+    <PackageReference Include="webForCore" Version="0.10.4" />
-+    <PackageReference Include="webForCore.Microsoft.Owin.Security.Cookies" Version="0.10.4" />
-+    <PackageReference Include="webForCore.Microsoft.Owin.Security.OAuth" Version="0.10.4" />
-+    <PackageReference Include="webForCore.Microsoft.AspNet.Identity.Owin" Version="0.10.4" />
-+    <PackageReference Include="webForCore.Microsoft.AspNet.Identity.EntityFramework" Version="0.10.4" />
-+    <PackageReference Include="webForCore.Microsoft.AspNet.Identity.Core" Version="0.10.4" />
++    <PackageReference Include="webForCore" Version="0.10.5" />
++    <PackageReference Include="webForCore.Microsoft.Owin.Security.Cookies" Version="0.10.5" />
++    <PackageReference Include="webForCore.Microsoft.Owin.Security.OAuth" Version="0.10.5" />
++    <PackageReference Include="webForCore.Microsoft.AspNet.Identity.Owin" Version="0.10.5" />
++    <PackageReference Include="webForCore.Microsoft.AspNet.Identity.EntityFramework" Version="0.10.5" />
++    <PackageReference Include="webForCore.Microsoft.AspNet.Identity.Core" Version="0.10.5" />
    </ItemGroup>
 +
    <ItemGroup>
@@ -379,7 +379,7 @@ index 14ef59a..f877a89 100644
 -    <Folder Include="Enums\" />
 -    <Folder Include="ViewModels\" />
 +    <!-- webForCore 0.4.0 packages (GitHub release): "webForCore" is the "Always" set. -->
-+    <PackageReference Include="webForCore" Version="0.10.4" />
++    <PackageReference Include="webForCore" Version="0.10.5" />
    </ItemGroup>
 -  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
 -  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
@@ -687,16 +687,16 @@ index 70da1d2..445fb0d 100644
 -    <Compile Include="Properties\AssemblyInfo.cs" />
 -    <Compile Include="Startup.cs" />
 +    <!-- webForCore 0.4.0 packages (GitHub release): "webForCore" is the "Always" set. -->
-+    <PackageReference Include="webForCore" Version="0.10.4" />
-+    <PackageReference Include="webForCore.Web.Mvc" Version="0.10.4" />
-+    <PackageReference Include="webForCore.Web.WebPages.Deployment" Version="0.10.4" />
-+    <PackageReference Include="webForCore.Web.Optimization" Version="0.10.4" />
-+    <PackageReference Include="webForCore.Microsoft.Owin.Host.SystemWeb" Version="0.10.4" />
-+    <PackageReference Include="webForCore.Microsoft.Owin.Security.Cookies" Version="0.10.4" />
-+    <PackageReference Include="webForCore.Microsoft.Owin.Security.OAuth" Version="0.10.4" />
-+    <PackageReference Include="webForCore.Microsoft.AspNet.Identity.Owin" Version="0.10.4" />
-+    <PackageReference Include="webForCore.Microsoft.AspNet.Identity.EntityFramework" Version="0.10.4" />
-+    <PackageReference Include="webForCore.Microsoft.AspNet.Identity.Core" Version="0.10.4" />
++    <PackageReference Include="webForCore" Version="0.10.5" />
++    <PackageReference Include="webForCore.Web.Mvc" Version="0.10.5" />
++    <PackageReference Include="webForCore.Web.WebPages.Deployment" Version="0.10.5" />
++    <PackageReference Include="webForCore.Web.Optimization" Version="0.10.5" />
++    <PackageReference Include="webForCore.Microsoft.Owin.Host.SystemWeb" Version="0.10.5" />
++    <PackageReference Include="webForCore.Microsoft.Owin.Security.Cookies" Version="0.10.5" />
++    <PackageReference Include="webForCore.Microsoft.Owin.Security.OAuth" Version="0.10.5" />
++    <PackageReference Include="webForCore.Microsoft.AspNet.Identity.Owin" Version="0.10.5" />
++    <PackageReference Include="webForCore.Microsoft.AspNet.Identity.EntityFramework" Version="0.10.5" />
++    <PackageReference Include="webForCore.Microsoft.AspNet.Identity.Core" Version="0.10.5" />
    </ItemGroup>
 +
    <ItemGroup>

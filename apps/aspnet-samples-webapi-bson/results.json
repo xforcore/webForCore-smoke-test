@@ -19,102 +19,102 @@
       ]
     },
     "build": {
-      "at": "2026-12-02T22:40:33+00:00",
+      "at": "2026-12-04T08:40:05+00:00",
       "error_count": 0,
       "errors": [],
       "log": "apps/aspnet-samples-webapi-bson/logs/build.log",
-      "seconds": 11,
+      "seconds": 9,
       "status": "pass",
       "summary": null,
-      "webforcore": "packages 0.10.4"
+      "webforcore": "packages 0.10.5"
     },
     "fetch": {
-      "at": "2026-12-02T22:40:22+00:00",
+      "at": "2026-12-04T08:39:56+00:00",
       "commit": "f7d4a776327df09c13b39489b122209c5d04693b",
       "overlay": true,
       "status": "pass"
     },
     "smoke": {
-      "at": "2026-12-02T22:40:57+00:00",
+      "at": "2026-12-04T08:40:29+00:00",
       "checks": [
         {
-          "ms": 15,
+          "ms": 10,
           "ok": true,
           "path": "/",
           "status": 200
         },
         {
-          "ms": 1065,
+          "ms": 761,
           "ok": true,
           "path": "/Help",
           "status": 200
         },
         {
           "method": "POST",
-          "ms": 11438,
+          "ms": 10905,
           "ok": true,
           "path": "/api/MyData",
           "status": 201
         },
         {
-          "ms": 279,
+          "ms": 162,
           "ok": true,
           "path": "/api/MyData/{item}",
           "status": 200
         },
         {
-          "ms": 15,
+          "ms": 11,
           "ok": true,
           "path": "/api/MyData/{item}",
           "status": 200
         },
         {
           "method": "PUT",
-          "ms": 21,
+          "ms": 14,
           "ok": true,
           "path": "/api/MyData/{item}",
           "status": 204
         },
         {
-          "ms": 14,
+          "ms": 10,
           "ok": true,
           "path": "/api/MyData",
           "status": 200
         },
         {
           "method": "PUT",
-          "ms": 4,
+          "ms": 3,
           "ok": true,
           "path": "/api/MyData/{item}",
           "status": 400
         },
         {
           "method": "DELETE",
-          "ms": 12,
+          "ms": 8,
           "ok": true,
           "path": "/api/MyData/{item}",
           "status": 200
         },
         {
-          "ms": 5,
+          "ms": 3,
           "ok": true,
           "path": "/api/MyData/{item}",
           "status": 404
         },
         {
-          "ms": 4,
+          "ms": 3,
           "ok": true,
           "path": "/api/MyData",
           "status": 200
         },
         {
-          "ms": 5,
+          "ms": 6,
           "ok": true,
           "path": "/web.config",
           "status": 404
         },
         {
-          "ms": 1,
+          "ms": 2,
           "ok": true,
           "path": "/App_Data/",
           "status": 404
@@ -126,7 +126,7 @@
           "status": 404
         },
         {
-          "ms": 1,
+          "ms": 2,
           "ok": true,
           "path": "/obj/",
           "status": 404
@@ -144,7 +144,7 @@
           "status": 404
         },
         {
-          "ms": 2,
+          "ms": 1,
           "ok": true,
           "path": "/bin_dotnet/webforcore-host/webforcore-host.dll",
           "status": 404

@@ -84,7 +84,7 @@ index 53e81b8..03cf5bf 100644
 -    <Analyzer Include="..\..\packages\StyleCop.Analyzers.1.0.0\analyzers\dotnet\cs\StyleCop.Analyzers.CodeFixes.dll" />
 -    <Analyzer Include="..\..\packages\StyleCop.Analyzers.1.0.0\analyzers\dotnet\cs\StyleCop.Analyzers.dll" />
 +    <!-- webForCore 0.4.0 packages (GitHub release): "webForCore" is the "Always" set. -->
-+    <PackageReference Include="webForCore" Version="0.10.4" />
++    <PackageReference Include="webForCore" Version="0.10.5" />
    </ItemGroup>
 +
    <ItemGroup>
@@ -312,9 +312,9 @@ index eab343c..2f92f05 100644
 -      <Name>ReaLocate.Data.Common</Name>
 -    </ProjectReference>
 +    <!-- webForCore 0.4.0 packages (GitHub release): "webForCore" is the "Always" set. -->
-+    <PackageReference Include="webForCore" Version="0.10.4" />
-+    <PackageReference Include="webForCore.Microsoft.AspNet.Identity.EntityFramework" Version="0.10.4" />
-+    <PackageReference Include="webForCore.Microsoft.AspNet.Identity.Core" Version="0.10.4" />
++    <PackageReference Include="webForCore" Version="0.10.5" />
++    <PackageReference Include="webForCore.Microsoft.AspNet.Identity.EntityFramework" Version="0.10.5" />
++    <PackageReference Include="webForCore.Microsoft.AspNet.Identity.Core" Version="0.10.5" />
    </ItemGroup>
 +
    <ItemGroup>
@@ -559,9 +559,9 @@ index 3b2c9d5..d5708b4 100644
 -    <Analyzer Include="..\..\packages\StyleCop.Analyzers.1.0.0\analyzers\dotnet\cs\StyleCop.Analyzers.CodeFixes.dll" />
 -    <Analyzer Include="..\..\packages\StyleCop.Analyzers.1.0.0\analyzers\dotnet\cs\StyleCop.Analyzers.dll" />
 +    <!-- webForCore 0.4.0 packages (GitHub release): "webForCore" is the "Always" set. -->
-+    <PackageReference Include="webForCore" Version="0.10.4" />
-+    <PackageReference Include="webForCore.Microsoft.AspNet.Identity.EntityFramework" Version="0.10.4" />
-+    <PackageReference Include="webForCore.Microsoft.AspNet.Identity.Core" Version="0.10.4" />
++    <PackageReference Include="webForCore" Version="0.10.5" />
++    <PackageReference Include="webForCore.Microsoft.AspNet.Identity.EntityFramework" Version="0.10.5" />
++    <PackageReference Include="webForCore.Microsoft.AspNet.Identity.Core" Version="0.10.5" />
    </ItemGroup>
 +
    <ItemGroup>
@@ -803,7 +803,7 @@ index d0ff088..29fbf1e 100644
 -    <Analyzer Include="..\..\packages\StyleCop.Analyzers.1.0.0\analyzers\dotnet\cs\StyleCop.Analyzers.CodeFixes.dll" />
 -    <Analyzer Include="..\..\packages\StyleCop.Analyzers.1.0.0\analyzers\dotnet\cs\StyleCop.Analyzers.dll" />
 +    <!-- webForCore 0.4.0 packages (GitHub release): "webForCore" is the "Always" set. -->
-+    <PackageReference Include="webForCore" Version="0.10.4" />
++    <PackageReference Include="webForCore" Version="0.10.5" />
    </ItemGroup>
 +
    <ItemGroup>
@@ -1044,7 +1044,7 @@ index 01799dc..582ab2c 100644
 -    <Analyzer Include="..\..\packages\StyleCop.Analyzers.1.0.0\analyzers\dotnet\cs\StyleCop.Analyzers.CodeFixes.dll" />
 -    <Analyzer Include="..\..\packages\StyleCop.Analyzers.1.0.0\analyzers\dotnet\cs\StyleCop.Analyzers.dll" />
 +    <!-- webForCore 0.4.0 packages (GitHub release): "webForCore" is the "Always" set. -->
-+    <PackageReference Include="webForCore" Version="0.10.4" />
++    <PackageReference Include="webForCore" Version="0.10.5" />
    </ItemGroup>
 +
    <ItemGroup>
@@ -1278,7 +1278,7 @@ index 04a33c3..b86cbb7 100644
 -    <Analyzer Include="..\..\packages\StyleCop.Analyzers.1.0.0\analyzers\dotnet\cs\StyleCop.Analyzers.CodeFixes.dll" />
 -    <Analyzer Include="..\..\packages\StyleCop.Analyzers.1.0.0\analyzers\dotnet\cs\StyleCop.Analyzers.dll" />
 +    <!-- webForCore 0.4.0 packages (GitHub release): "webForCore" is the "Always" set. -->
-+    <PackageReference Include="webForCore" Version="0.10.4" />
++    <PackageReference Include="webForCore" Version="0.10.5" />
    </ItemGroup>
 +
    <ItemGroup>
@@ -1947,17 +1947,17 @@ index 32ba153..da56aa9 100644
    <ItemGroup>
 -    <Content Include="packages.config" />
 +    <!-- webForCore 0.4.0 packages (GitHub release): "webForCore" is the "Always" set. -->
-+    <PackageReference Include="webForCore" Version="0.10.4" />
-+    <PackageReference Include="webForCore.Web.Mvc" Version="0.10.4" />
-+    <PackageReference Include="webForCore.Web.WebPages.Deployment" Version="0.10.4" />
-+    <PackageReference Include="webForCore.Web.Optimization" Version="0.10.4" />
-+    <PackageReference Include="webForCore.Microsoft.Owin.Host.SystemWeb" Version="0.10.4" />
-+    <PackageReference Include="webForCore.Microsoft.Owin.Security.Cookies" Version="0.10.4" />
-+    <PackageReference Include="webForCore.Microsoft.Owin.Security.OAuth" Version="0.10.4" />
-+    <PackageReference Include="webForCore.Microsoft.AspNet.Identity.Owin" Version="0.10.4" />
-+    <PackageReference Include="webForCore.Microsoft.AspNet.Identity.EntityFramework" Version="0.10.4" />
-+    <PackageReference Include="webForCore.Microsoft.AspNet.Identity.Core" Version="0.10.4" />
-+    <PackageReference Include="webForCore.Microsoft.AspNet.SignalR.SystemWeb" Version="0.10.4" />
++    <PackageReference Include="webForCore" Version="0.10.5" />
++    <PackageReference Include="webForCore.Web.Mvc" Version="0.10.5" />
++    <PackageReference Include="webForCore.Web.WebPages.Deployment" Version="0.10.5" />
++    <PackageReference Include="webForCore.Web.Optimization" Version="0.10.5" />
++    <PackageReference Include="webForCore.Microsoft.Owin.Host.SystemWeb" Version="0.10.5" />
++    <PackageReference Include="webForCore.Microsoft.Owin.Security.Cookies" Version="0.10.5" />
++    <PackageReference Include="webForCore.Microsoft.Owin.Security.OAuth" Version="0.10.5" />
++    <PackageReference Include="webForCore.Microsoft.AspNet.Identity.Owin" Version="0.10.5" />
++    <PackageReference Include="webForCore.Microsoft.AspNet.Identity.EntityFramework" Version="0.10.5" />
++    <PackageReference Include="webForCore.Microsoft.AspNet.Identity.Core" Version="0.10.5" />
++    <PackageReference Include="webForCore.Microsoft.AspNet.SignalR.SystemWeb" Version="0.10.5" />
    </ItemGroup>
 +
    <ItemGroup>

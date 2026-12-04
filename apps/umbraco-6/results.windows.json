@@ -2,27 +2,27 @@
   "id": "umbraco-6",
   "stages": {
     "build": {
-      "at": "2026-12-02T22:59:12+00:00",
+      "at": "2026-12-04T08:52:21+00:00",
       "error_count": 0,
       "errors": [],
       "log": "apps\\umbraco-6\\logs.windows\\build.log",
-      "seconds": 71,
+      "seconds": 60,
       "status": "pass",
       "summary": null,
-      "webforcore": "packages 0.10.4"
+      "webforcore": "packages 0.10.5"
     },
     "fetch": {
-      "at": "2026-12-02T22:58:01+00:00",
+      "at": "2026-12-04T08:51:21+00:00",
       "commit": "026805e4c126a1cb984cb0a25c95872b57ae4ddb",
       "overlay": true,
       "status": "pass"
     },
     "setup": {
-      "at": "2026-12-02T22:59:41+00:00",
+      "at": "2026-12-04T08:52:41+00:00",
       "created": [
         "umbraco6"
       ],
-      "date": "2026-12-02",
+      "date": "2026-12-04",
       "status": "pass",
       "steps": [
         {
@@ -80,166 +80,166 @@
       "summary": "10/10 steps"
     },
     "smoke": {
-      "at": "2026-12-02T22:59:49+00:00",
+      "at": "2026-12-04T08:52:48+00:00",
       "checks": [
         {
-          "ms": 14,
+          "ms": 10,
           "ok": true,
           "path": "/",
           "status": 200
         },
         {
-          "ms": 114,
+          "ms": 80,
           "ok": true,
           "path": "/umbraco/login.aspx",
           "status": 200
         },
         {
-          "ms": 478,
+          "ms": 361,
           "ok": true,
           "path": "/umbraco/",
           "status": 302
         },
         {
-          "ms": 117,
+          "ms": 98,
           "ok": true,
           "path": "/umbraco/ping.aspx",
           "status": 200
         },
         {
-          "ms": 568,
+          "ms": 412,
           "ok": true,
           "path": "/umbraco/BackOffice/Api/ExamineManagementApi/GetIndexerDetails",
           "status": 401
         },
         {
-          "ms": 26,
+          "ms": 19,
           "ok": true,
           "path": "/umbraco/webservices/CheckForUpgrade.asmx/js",
           "status": 200
         },
         {
-          "ms": 600,
+          "ms": 436,
           "ok": true,
           "path": "/umbraco/webservices/legacyAjaxCalls.asmx",
           "status": 200
         },
         {
-          "ms": 28,
+          "ms": 21,
           "ok": true,
           "path": "/DependencyHandler.axd?s=L3VtYnJhY29fY2xpZW50L3VpL2RlZmF1bHQuY3NzOw&t=Css&cdv=1",
           "status": 200
         },
         {
-          "ms": 16,
+          "ms": 11,
           "ok": true,
           "path": "/umbraco_client/ui/default.css",
           "status": 200
         },
         {
-          "ms": 7,
+          "ms": 5,
           "ok": true,
           "path": "/umbraco/login.aspx",
           "status": 200
         },
         {
           "method": "POST",
-          "ms": 119,
+          "ms": 85,
           "ok": true,
           "path": "/umbraco/login.aspx",
           "status": 302
         },
         {
-          "ms": 104,
+          "ms": 82,
           "ok": true,
           "path": "/umbraco/create.aspx?nodeId=-1&nodeType=content&nodeName=Content&rnd=1",
           "status": 200
         },
         {
           "method": "POST",
-          "ms": 258,
+          "ms": 176,
           "ok": true,
           "path": "/umbraco/create.aspx?nodeId=-1&nodeType=content&nodeName=Content&rnd=1",
           "status": 200
         },
         {
-          "ms": 94,
+          "ms": 93,
           "ok": true,
           "path": "/umbraco/editContent.aspx?id={page}",
           "status": 200
         },
         {
           "method": "POST",
-          "ms": 78,
+          "ms": 62,
           "ok": true,
           "path": "/umbraco/editContent.aspx?id={page}",
           "status": 200
         },
         {
-          "ms": 5,
+          "ms": 4,
           "ok": true,
           "path": "/smoke-probe-page.aspx",
           "status": 200
         },
         {
-          "ms": 21,
+          "ms": 14,
           "ok": true,
           "path": "/umbraco/editContent.aspx?id={page}",
           "status": 200
         },
         {
           "method": "POST",
-          "ms": 52,
+          "ms": 37,
           "ok": true,
           "path": "/umbraco/editContent.aspx?id={page}",
           "status": 200
         },
         {
-          "ms": 5,
+          "ms": 4,
           "ok": true,
           "path": "/smoke-probe-page-edited.aspx",
           "status": 200
         },
         {
-          "ms": 186,
+          "ms": 136,
           "ok": true,
           "path": "/umbraco/webservices/TreeDataService.ashx?rnd=1&id=-1&treeType=content&contextMenu=true&isDialog=false&app=content",
           "status": 200
         },
         {
           "method": "POST",
-          "ms": 125,
+          "ms": 96,
           "ok": true,
           "path": "/umbraco/webservices/legacyAjaxCalls.asmx/Delete",
           "status": 200
         },
         {
-          "ms": 45,
+          "ms": 35,
           "ok": true,
           "path": "/smoke-probe-page-edited.aspx",
           "status": 500
         },
         {
-          "ms": 25,
+          "ms": 21,
           "ok": true,
           "path": "/umbraco/webservices/TreeDataService.ashx?rnd=1&id=-20&treeType=contentRecycleBin&contextMenu=true&isDialog=false",
           "status": 200
         },
         {
           "method": "POST",
-          "ms": 174,
+          "ms": 128,
           "ok": true,
           "path": "/umbraco/webservices/trashcan.asmx/EmptyTrashcan",
           "status": 200
         },
         {
-          "ms": 9,
+          "ms": 7,
           "ok": true,
           "path": "/umbraco/webservices/TreeDataService.ashx?rnd=1&id=-20&treeType=contentRecycleBin&contextMenu=true&isDialog=false",
           "status": 200
         },
         {
-          "ms": 8,
+          "ms": 7,
           "ok": true,
           "path": "/web.config",
           "status": 404
@@ -263,7 +263,7 @@
           "status": 404
         },
         {
-          "ms": 2,
+          "ms": 1,
           "ok": true,
           "path": "/packages.config",
           "status": 404

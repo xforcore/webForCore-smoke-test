@@ -47,27 +47,27 @@
       ]
     },
     "build": {
-      "at": "2026-12-03T18:54:29+00:00",
+      "at": "2026-12-04T08:39:29+00:00",
       "error_count": 0,
       "errors": [],
       "log": "apps/n2cms/logs/build.log",
-      "seconds": 23,
+      "seconds": 29,
       "status": "pass",
       "summary": null,
-      "webforcore": "packages 0.10.4"
+      "webforcore": "packages 0.10.5"
     },
     "fetch": {
-      "at": "2026-12-03T18:54:07+00:00",
+      "at": "2026-12-04T08:39:00+00:00",
       "commit": "db0ec9d193040e64ccbec65604c4599da67a4271",
-      "status": "pass",
-      "summary": "existing checkout"
+      "overlay": true,
+      "status": "pass"
     },
     "setup": {
-      "at": "2026-12-03T18:54:37+00:00",
+      "at": "2026-12-04T08:39:40+00:00",
       "created": [
         "N2CMS"
       ],
-      "date": "2026-12-03",
+      "date": "2026-12-04",
       "status": "pass",
       "steps": [
         {
@@ -89,34 +89,34 @@
       "summary": "3/3 steps"
     },
     "smoke": {
-      "at": "2026-12-03T18:54:49+00:00",
+      "at": "2026-12-04T08:39:52+00:00",
       "checks": [
         {
-          "ms": 13,
+          "ms": 14,
           "ok": true,
           "path": "/",
           "status": 302
         },
         {
-          "ms": 2262,
+          "ms": 2011,
           "ok": true,
           "path": "/en",
           "status": 200
         },
         {
-          "ms": 82,
+          "ms": 68,
           "ok": true,
           "path": "/sv/",
           "status": 200
         },
         {
-          "ms": 537,
+          "ms": 516,
           "ok": true,
           "path": "/en/dinamico",
           "status": 200
         },
         {
-          "ms": 19,
+          "ms": 17,
           "ok": true,
           "path": "/en/SiteMap",
           "status": 200
@@ -128,50 +128,50 @@
           "status": 200
         },
         {
-          "ms": 10,
+          "ms": 9,
           "ok": true,
           "path": "/N2/",
           "status": 302
         },
         {
-          "ms": 86,
+          "ms": 63,
           "ok": true,
           "path": "/n2/login.aspx?ReturnUrl=%2fN2%2f",
           "status": 200
         },
         {
           "method": "POST",
-          "ms": 27,
+          "ms": 26,
           "ok": true,
           "path": "/n2/login.aspx?ReturnUrl=%2fN2%2f",
           "status": 302
         },
         {
-          "ms": 10,
+          "ms": 11,
           "ok": true,
           "path": "/N2/",
           "status": 200
         },
         {
-          "ms": 1262,
+          "ms": 1189,
           "ok": true,
           "path": "/N2/Content/Navigation/Tree.aspx",
           "status": 200
         },
         {
-          "ms": 2707,
+          "ms": 2542,
           "ok": true,
           "path": "/N2/Content/Edit.aspx?selected=%2flanguages%2fen%2fdinamico%2f",
           "status": 200
         },
         {
-          "ms": 845,
+          "ms": 925,
           "ok": true,
           "path": "/N2/Users/Users.aspx",
           "status": 200
         },
         {
-          "ms": 6,
+          "ms": 5,
           "ok": true,
           "path": "/web.config",
           "status": 404
@@ -183,31 +183,31 @@
           "status": 404
         },
         {
-          "ms": 2,
+          "ms": 1,
           "ok": true,
           "path": "/Global.asax.cs",
           "status": 404
         },
         {
-          "ms": 2,
+          "ms": 1,
           "ok": true,
           "path": "/obj/",
           "status": 404
         },
         {
-          "ms": 2,
+          "ms": 1,
           "ok": true,
           "path": "/packages.config",
           "status": 404
         },
         {
-          "ms": 3,
+          "ms": 1,
           "ok": true,
           "path": "/bin_dotnet/Dinamico.dll",
           "status": 404
         },
         {
-          "ms": 2,
+          "ms": 1,
           "ok": true,
           "path": "/bin_dotnet/webforcore-host/webforcore-host.dll",
           "status": 404

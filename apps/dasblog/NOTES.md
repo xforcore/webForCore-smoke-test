@@ -1,7 +1,6 @@
 # DasBlog: migration notes
 
-Status: blocked by F171 (webForCore#255, fixed in webForCore#256, not merged) and F172 (webForCore#257): 7/21 on
-webForCore 0.10.4 (every page a Configuration Error); 21/21 on Linux with #256 packed locally, the post editor not probed.
+Status: blocked by F172 (webForCore#257: the post editor). 21/21 on Linux and Windows on webForCore 0.10.5 (round 0.10.5); F171 (webForCore#255) is fixed in 0.10.5.
 https://github.com/shanselman/dasblog at `036f9f29` (master, 2018-02-10). Found on 2026-12-03 by checking ASP.NET 4.x
 applications not in the catalog; the repo, licence (MIT), web project and its `<TargetFrameworkVersion>` (v4.5,
 System.Web, Web Forms) were checked through the GitHub API.
@@ -56,11 +55,11 @@ have (the editor falls back).
   page with the sample post, its permalink through DasBlog's title rewriting, the archives, a category, a search, the
   RSS and Atom feeds (ASMX), a theme's stylesheet; signing in (the LoginBox control posted with its view state; 302),
   the site's configuration, the user's settings, the event log and the referrers.
-- Windows: not run yet (CI).
+- **Round 0.10.5 (webForCore 0.10.5, CI):** 21/21 on Linux and on Windows.
 
 ## Open problems
 
-- [F171](../../FINDINGS.md#f171) (webForCore bug, #255): fixed in #256, not merged.
+- [F171](../../FINDINGS.md#f171) (webForCore bug, #255): fixed in 0.10.5.
 - [F172](../../FINDINGS.md#f172) (webForCore gap, #257): the post editor fails parsing (BasicDatePicker's designer),
   so posts can't be written; not probed.
 - `SyndicationService.asmx`'s help page (the service description) is a 500, "Cannot serialize member of type

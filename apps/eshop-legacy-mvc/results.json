@@ -27,106 +27,106 @@
       ]
     },
     "build": {
-      "at": "2026-12-02T22:36:35+00:00",
+      "at": "2026-12-04T08:46:10+00:00",
       "error_count": 0,
       "errors": [],
       "log": "apps/eshop-legacy-mvc/logs/build.log",
-      "seconds": 15,
+      "seconds": 10,
       "status": "pass",
       "summary": null,
-      "webforcore": "packages 0.10.4"
+      "webforcore": "packages 0.10.5"
     },
     "fetch": {
-      "at": "2026-12-02T22:36:20+00:00",
+      "at": "2026-12-04T08:46:00+00:00",
       "commit": "63bc9ec4414d7e281dc9f9d7bdcf70030950457d",
       "overlay": true,
       "status": "pass"
     },
     "smoke": {
-      "at": "2026-12-02T22:37:01+00:00",
+      "at": "2026-12-04T08:46:33+00:00",
       "checks": [
         {
-          "ms": 20,
+          "ms": 22,
           "ok": true,
           "path": "/",
           "status": 200
         },
         {
-          "ms": 39,
+          "ms": 40,
           "ok": true,
           "path": "/Catalog/Details/1",
           "status": 200
         },
         {
-          "ms": 71,
+          "ms": 73,
           "ok": true,
           "path": "/Catalog/Create",
           "status": 200
         },
         {
-          "ms": 26,
+          "ms": 25,
           "ok": true,
           "path": "/items/1/pic",
           "status": 200
         },
         {
-          "ms": 84,
+          "ms": 73,
           "ok": true,
           "path": "/api/brands",
           "status": 200
         },
         {
-          "ms": 15,
+          "ms": 16,
           "ok": true,
           "path": "/api/brands/1",
           "status": 200
         },
         {
-          "ms": 14,
+          "ms": 15,
           "ok": true,
           "path": "/Content/base.css",
           "status": 200
         },
         {
-          "ms": 6,
+          "ms": 7,
           "ok": true,
           "path": "/Content/css",
           "status": 200
         },
         {
-          "ms": 3,
+          "ms": 4,
           "ok": true,
           "path": "/Images/brand.png",
           "status": 200
         },
         {
-          "ms": 8,
+          "ms": 10,
           "ok": true,
           "path": "/Catalog/Create",
           "status": 200
         },
         {
           "method": "POST",
-          "ms": 34,
+          "ms": 31,
           "ok": true,
           "path": "/Catalog/Create",
           "status": 302
         },
         {
-          "ms": 14,
+          "ms": 16,
           "ok": true,
           "path": "/Catalog/Index?pageSize=100",
           "status": 200
         },
         {
-          "ms": 13,
+          "ms": 15,
           "ok": true,
           "path": "/Catalog/Edit/{item}",
           "status": 200
         },
         {
           "method": "POST",
-          "ms": 16,
+          "ms": 15,
           "ok": true,
           "path": "/Catalog/Edit/{item}",
           "status": 302
@@ -145,7 +145,7 @@
         },
         {
           "method": "POST",
-          "ms": 18,
+          "ms": 17,
           "ok": true,
           "path": "/Catalog/Delete/{item}",
           "status": 302
@@ -158,7 +158,7 @@
         },
         {
           "method": "POST",
-          "ms": 17,
+          "ms": 16,
           "ok": true,
           "path": "/Catalog/Create",
           "status": 500
@@ -185,7 +185,7 @@
         },
         {
           "method": "POST",
-          "ms": 12,
+          "ms": 11,
           "ok": true,
           "path": "/api/brands",
           "status": 405
@@ -197,19 +197,19 @@
           "status": 404
         },
         {
-          "ms": 1,
+          "ms": 2,
           "ok": true,
           "path": "/App_Data/",
           "status": 404
         },
         {
-          "ms": 1,
+          "ms": 2,
           "ok": true,
           "path": "/Global.asax.cs",
           "status": 404
         },
         {
-          "ms": 1,
+          "ms": 2,
           "ok": true,
           "path": "/obj/",
           "status": 404

@@ -8,8 +8,8 @@ site = "src/AbpCompanyName.AbpProjectName.WebMpa"
 project = "src/AbpCompanyName.AbpProjectName.WebMpa/AbpCompanyName.AbpProjectName.WebMpa.csproj"
 kinds = ["mvc", "webapi", "owin", "signalr", "identity", "ef6"]
 licence = "MIT"
-status = "blocked"
-notes = "Blocked by F169 (webForCore#252, fixed in #253, not released): the log-in POST is a 500 (Response.ClientDisconnectedToken), so 14/27 on webForCore 0.10.4; 27/27 on Linux with #253 packed locally. ABP 7.3 → 8.0 and AutoMapper 10 → 12 (F22), with a migration for ABP 8.0; the template's Migrator (.NET 10) creates and seeds the database in setup. Windows not run yet."
+status = "migrated"
+notes = "webForCore 0.10.5: passes all probes, 27/27 on Linux and Windows (round 0.10.5), with log-in, the dashboard, Users, Roles, Tenants, the dynamic Web API (a user created and deleted) and SignalR's hub proxies. ABP 7.3 → 8.0 and AutoMapper 10 → 12 (F22), with a migration for ABP 8.0; the template's Migrator (.NET 10) creates and seeds the database in setup. F169 fixed in 0.10.5."
 
 needs = ["mssql"]
 

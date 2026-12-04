@@ -2,50 +2,50 @@
   "id": "clean-architecture-mvc5",
   "stages": {
     "build": {
-      "at": "2026-12-02T22:40:42+00:00",
+      "at": "2026-12-04T08:41:07+00:00",
       "error_count": 0,
       "errors": [],
       "log": "apps\\clean-architecture-mvc5\\logs.windows\\build.log",
-      "seconds": 25,
+      "seconds": 24,
       "status": "pass",
       "summary": null,
-      "webforcore": "packages 0.10.4"
+      "webforcore": "packages 0.10.5"
     },
     "fetch": {
-      "at": "2026-12-02T22:40:17+00:00",
+      "at": "2026-12-04T08:40:43+00:00",
       "commit": "5cbeba34dd32db7212c8404e5451c7ba553b2829",
       "overlay": true,
       "status": "pass"
     },
     "smoke": {
-      "at": "2026-12-02T22:40:55+00:00",
+      "at": "2026-12-04T08:41:21+00:00",
       "checks": [
         {
-          "ms": 13,
+          "ms": 14,
           "ok": true,
           "path": "/",
           "status": 200
         },
         {
-          "ms": 365,
+          "ms": 418,
           "ok": true,
           "path": "/Products",
           "status": 200
         },
         {
-          "ms": 28,
+          "ms": 54,
           "ok": true,
           "path": "/Products/Details/2",
           "status": 200
         },
         {
-          "ms": 144,
+          "ms": 183,
           "ok": true,
           "path": "/Contact",
           "status": 200
         },
         {
-          "ms": 14,
+          "ms": 18,
           "ok": true,
           "path": "/Home/Views/Index.cshtml",
           "status": 404
@@ -57,7 +57,7 @@
           "status": 404
         },
         {
-          "ms": 2,
+          "ms": 3,
           "ok": true,
           "path": "/App_Data/",
           "status": 404
@@ -75,7 +75,7 @@
           "status": 404
         },
         {
-          "ms": 1,
+          "ms": 2,
           "ok": true,
           "path": "/packages.config",
           "status": 404
@@ -87,7 +87,7 @@
           "status": 404
         },
         {
-          "ms": 1,
+          "ms": 2,
           "ok": true,
           "path": "/bin_dotnet/webforcore-host/webforcore-host.dll",
           "status": 404

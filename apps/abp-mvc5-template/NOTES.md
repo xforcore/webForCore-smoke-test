@@ -1,7 +1,6 @@
 # ASP.NET Boilerplate MVC 5 template: migration notes
 
-Status: blocked by F169 (webForCore#252, fixed in webForCore#253, not released): 14/27 on webForCore 0.10.4; 27/27
-on Linux with #253 packed locally.
+Status: migrated (webForCore 0.10.5, 27/27 on Linux and Windows, round 0.10.5). F169 (webForCore#252) is fixed in 0.10.5.
 https://github.com/aspnetboilerplate/module-zero-template at `5b764763` (master, 2026-09-18). Found on 2026-12-03 by
 checking ASP.NET 4.x applications not in the catalog; the repo, licence (MIT), web project and its
 `<TargetFrameworkVersion>` (v4.6.1, System.Web) were checked through the GitHub API. webForCore 0.10.4 packages.
@@ -69,10 +68,10 @@ request is `/`.
   (`abpCommonHub`), a static file; the log-in AJAX POST with ABP's anti-forgery header; the dashboard, Users, Roles,
   Tenants and About pages; the dynamic Web API (session, roles, tenants, users), a user created and deleted again
   (Castle interceptors, unit of work, EF 6, Identity's password hasher); log-out.
-- Windows: not run yet (CI).
+- **Round 0.10.5 (webForCore 0.10.5, CI):** 27/27 on Linux and on Windows.
 
 ## Open problems
 
-- [F169](../../FINDINGS.md#f169) (webForCore bug, #252): fixed in #253, not released.
+- [F169](../../FINDINGS.md#f169) (webForCore bug, #252): fixed in 0.10.5.
 - Not probed: the AngularJS site (`WebSpaAngular`), SignalR's real-time notifications (only the hub proxies), Hangfire
   (off in the template).
