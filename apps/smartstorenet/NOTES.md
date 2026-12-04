@@ -145,6 +145,12 @@ From the assessment, not reached yet:
 - **CI (Linux and Windows):** Linux 27/27 in runs 42027500654 and 42032474244; Windows 27/27 in 42032474244 and 26/27
   in 42027500654, where `/admin` was SmartStore's own 404 page instead of the 302 to the log-in (cause not found; the
   server log shows nothing else). Setup 4/4 on both, every run.
+- **Rounds 0.10.0 to 0.10.4:** 26/27 on both platforms: `/admin` was SmartStore's 404 page on every start after the
+  first. SmartStore registers its routes from the loaded assemblies and nothing references `SmartStore.Admin`;
+  webForCore resolved `<system.webServer><modules>`' types (which loads the bin folder, as on IIS) after
+  `Application_Start` instead of before it (webForCore#251, fixed in 0.10.5; 0.9.0 passed when the JIT profile's replay
+  happened to load the assembly first).
+- **Round 0.10.5:** 27/27 on Linux and Windows.
 
 ## Open problems
 

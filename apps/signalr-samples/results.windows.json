@@ -2,38 +2,44 @@
   "id": "signalr-samples",
   "stages": {
     "build": {
-      "at": "2026-12-02T22:54:03+00:00",
+      "at": "2026-12-04T08:50:01+00:00",
       "error_count": 0,
       "errors": [],
       "log": "apps\\signalr-samples\\logs.windows\\build.log",
-      "seconds": 32,
+      "seconds": 35,
       "status": "pass",
       "summary": null,
-      "webforcore": "packages 0.10.4"
+      "webforcore": "packages 0.10.5"
     },
     "fetch": {
-      "at": "2026-12-02T22:53:31+00:00",
+      "at": "2026-12-04T08:49:26+00:00",
       "commit": "7f53f266daf1aad3dabb1b6d7a71d4c1501ec8dc",
       "overlay": true,
       "status": "pass"
     },
     "smoke": {
-      "at": "2026-12-02T22:54:10+00:00",
+      "at": "2026-12-04T08:50:11+00:00",
       "checks": [
         {
-          "ms": 9,
+          "ms": 15,
           "ok": true,
           "path": "/",
           "status": 200
         },
         {
-          "ms": 160,
+          "ms": 354,
           "ok": true,
           "path": "/Hubs/DemoHub/",
           "status": 200
         },
         {
-          "ms": 154,
+          "ms": 235,
+          "ok": true,
+          "path": "/signalr/hubs",
+          "status": 200
+        },
+        {
+          "ms": 4,
           "ok": true,
           "path": "/signalr/hubs",
           "status": 200
@@ -45,111 +51,105 @@
           "status": 200
         },
         {
-          "ms": 2,
-          "ok": true,
-          "path": "/signalr/hubs",
-          "status": 200
-        },
-        {
-          "ms": 26,
+          "ms": 50,
           "ok": true,
           "path": "/signalr/negotiate?clientProtocol=1.5&connectionData=%5B%7B%22name%22%3A%22demo%22%7D%5D",
           "status": 200
         },
         {
-          "ms": 3,
+          "ms": 5,
           "ok": true,
           "path": "/raw-connection/negotiate?clientProtocol=1.5",
           "status": 200
         },
         {
-          "ms": 2,
+          "ms": 4,
           "ok": true,
           "path": "/signalr/ping",
           "status": 200
         },
         {
-          "ms": 3,
+          "ms": 6,
           "ok": true,
           "path": "/cors/signalr/negotiate?clientProtocol=1.5&connectionData=%5B%5D",
           "status": 200
         },
         {
-          "ms": 10,
+          "ms": 23,
           "ok": true,
           "path": "/cookieauth/echo/negotiate?clientProtocol=1.5",
           "status": 302
         },
         {
-          "ms": 10,
+          "ms": 21,
           "ok": true,
           "path": "/Hubs/Chat/index.htm",
           "status": 200
         },
         {
-          "ms": 7,
+          "ms": 15,
           "ok": true,
           "path": "/Scripts/jquery.signalR.js",
           "status": 200
         },
         {
           "method": "POST",
-          "ms": 22,
+          "ms": 41,
           "ok": true,
           "path": "/cookieauth/Account/Login",
           "status": 200
         },
         {
-          "ms": 8,
+          "ms": 13,
           "ok": true,
           "path": "/cookieauth/echo/negotiate?clientProtocol=1.5",
           "status": 200
         },
         {
           "method": "POST",
-          "ms": 9,
+          "ms": 14,
           "ok": true,
           "path": "/signalr/send?transport=longPolling&clientProtocol=1.5",
           "status": 400
         },
         {
-          "ms": 6,
+          "ms": 8,
           "ok": true,
           "path": "/web.config",
           "status": 404
         },
         {
-          "ms": 4,
+          "ms": 3,
           "ok": true,
           "path": "/App_Data/",
           "status": 404
         },
         {
-          "ms": 1,
+          "ms": 3,
           "ok": true,
           "path": "/Global.asax.cs",
           "status": 404
         },
         {
-          "ms": 1,
+          "ms": 2,
           "ok": true,
           "path": "/obj/",
           "status": 404
         },
         {
-          "ms": 1,
+          "ms": 2,
           "ok": true,
           "path": "/packages.config",
           "status": 404
         },
         {
-          "ms": 1,
+          "ms": 2,
           "ok": true,
           "path": "/bin_dotnet/Microsoft.AspNet.SignalR.Samples.dll",
           "status": 404
         },
         {
-          "ms": 1,
+          "ms": 2,
           "ok": true,
           "path": "/bin_dotnet/webforcore-host/webforcore-host.dll",
           "status": 404

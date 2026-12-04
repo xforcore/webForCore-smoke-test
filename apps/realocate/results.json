@@ -28,27 +28,27 @@
       ]
     },
     "build": {
-      "at": "2026-12-02T22:58:02+00:00",
+      "at": "2026-12-04T08:47:10+00:00",
       "error_count": 0,
       "errors": [],
       "log": "apps/realocate/logs/build.log",
-      "seconds": 19,
+      "seconds": 18,
       "status": "pass",
       "summary": null,
-      "webforcore": "packages 0.10.4"
+      "webforcore": "packages 0.10.5"
     },
     "fetch": {
-      "at": "2026-12-02T22:57:43+00:00",
+      "at": "2026-12-04T08:46:52+00:00",
       "commit": "0c2a3bd76c9fd2581ab993447e4fcdeef143197a",
       "overlay": true,
       "status": "pass"
     },
     "setup": {
-      "at": "2026-12-02T22:58:16+00:00",
+      "at": "2026-12-04T08:47:24+00:00",
       "created": [
         "ReaLocate"
       ],
-      "date": "2026-12-02",
+      "date": "2026-12-04",
       "status": "pass",
       "steps": [
         {
@@ -75,28 +75,28 @@
       "summary": "4/4 steps"
     },
     "smoke": {
-      "at": "2026-12-02T22:58:26+00:00",
+      "at": "2026-12-04T08:47:34+00:00",
       "checks": [
         {
-          "ms": 127,
+          "ms": 83,
           "ok": true,
           "path": "/Account/Login",
           "status": 200
         },
         {
-          "ms": 20,
+          "ms": 18,
           "ok": true,
           "path": "/Account/Register",
           "status": 200
         },
         {
-          "ms": 31,
+          "ms": 30,
           "ok": true,
           "path": "/Home/GetAllRealEstatesList",
           "status": 200
         },
         {
-          "ms": 19,
+          "ms": 15,
           "ok": true,
           "path": "/Agencies/CreateAgency",
           "status": 302
@@ -108,13 +108,13 @@
           "status": 200
         },
         {
-          "ms": 522,
+          "ms": 490,
           "ok": true,
           "path": "/signalr/hubs",
           "status": 200
         },
         {
-          "ms": 21,
+          "ms": 23,
           "ok": true,
           "path": "/Content/Site.css",
           "status": 200
@@ -127,33 +127,33 @@
         },
         {
           "method": "POST",
-          "ms": 110,
+          "ms": 111,
           "ok": true,
           "path": "/Account/Login",
           "status": 200
         },
         {
           "method": "POST",
-          "ms": 147,
+          "ms": 158,
           "ok": true,
           "path": "/Account/Login",
           "status": 302
         },
         {
-          "ms": 553,
+          "ms": 550,
           "ok": true,
           "path": "/Manage",
           "status": 200
         },
         {
-          "ms": 412,
+          "ms": 483,
           "ok": true,
           "path": "/RealEstates/CreateRealEstate",
           "status": 200
         },
         {
           "method": "POST",
-          "ms": 19,
+          "ms": 18,
           "ok": true,
           "path": "/Account/LogOff",
           "status": 302
@@ -178,47 +178,47 @@
           "status": 302
         },
         {
-          "ms": 835,
+          "ms": 815,
           "ok": true,
           "path": "/Administration/Users/Users",
           "status": 200
         },
         {
           "method": "POST",
-          "ms": 26,
+          "ms": 25,
           "ok": true,
           "path": "/Administration/Users/Users_Read",
           "status": 200
         },
         {
           "method": "POST",
-          "ms": 29,
+          "ms": 38,
           "ok": true,
           "path": "/Administration/Users/Users_Update",
           "status": 200
         },
         {
           "method": "POST",
-          "ms": 23,
+          "ms": 21,
           "ok": true,
           "path": "/Administration/Users/Users_Read",
           "status": 200
         },
         {
           "method": "POST",
-          "ms": 10,
+          "ms": 9,
           "ok": true,
           "path": "/Administration/Users/Users_Update",
           "status": 200
         },
         {
-          "ms": 42,
+          "ms": 41,
           "ok": true,
           "path": "/signalr/negotiate?clientProtocol=1.5&connectionData=%5B%7B%22name%22%3A%22chathub%22%7D%5D",
           "status": 200
         },
         {
-          "ms": 6,
+          "ms": 7,
           "ok": true,
           "path": "/web.config",
           "status": 404
@@ -230,7 +230,7 @@
           "status": 404
         },
         {
-          "ms": 1,
+          "ms": 2,
           "ok": true,
           "path": "/Global.asax.cs",
           "status": 404
@@ -242,7 +242,7 @@
           "status": 404
         },
         {
-          "ms": 1,
+          "ms": 2,
           "ok": true,
           "path": "/packages.config",
           "status": 404

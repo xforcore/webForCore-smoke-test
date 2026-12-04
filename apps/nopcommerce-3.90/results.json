@@ -39,27 +39,27 @@
       ]
     },
     "build": {
-      "at": "2026-12-02T22:45:04+00:00",
+      "at": "2026-12-04T08:50:55+00:00",
       "error_count": 0,
       "errors": [],
       "log": "apps/nopcommerce-3.90/logs/build.log",
-      "seconds": 93,
+      "seconds": 90,
       "status": "pass",
       "summary": null,
-      "webforcore": "packages 0.10.4"
+      "webforcore": "packages 0.10.5"
     },
     "fetch": {
-      "at": "2026-12-02T22:43:31+00:00",
+      "at": "2026-12-04T08:49:25+00:00",
       "commit": "12d1f0139149a9d6e84964d325d62bae6ac748f6",
       "overlay": true,
       "status": "pass"
     },
     "setup": {
-      "at": "2026-12-02T22:45:46+00:00",
+      "at": "2026-12-04T08:51:33+00:00",
       "created": [
         "nop390"
       ],
-      "date": "2026-12-02",
+      "date": "2026-12-04",
       "status": "pass",
       "steps": [
         {
@@ -82,22 +82,22 @@
       "summary": "3/3 steps"
     },
     "smoke": {
-      "at": "2026-12-02T22:45:59+00:00",
+      "at": "2026-12-04T08:51:47+00:00",
       "checks": [
         {
-          "ms": 72,
+          "ms": 66,
           "ok": true,
           "path": "/",
           "status": 200
         },
         {
-          "ms": 439,
+          "ms": 426,
           "ok": true,
           "path": "/computers",
           "status": 200
         },
         {
-          "ms": 489,
+          "ms": 479,
           "ok": true,
           "path": "/apple-macbook-pro-13-inch",
           "status": 200
@@ -109,55 +109,55 @@
           "status": 200
         },
         {
-          "ms": 1210,
+          "ms": 1183,
           "ok": true,
           "path": "/blog",
           "status": 200
         },
         {
-          "ms": 637,
+          "ms": 608,
           "ok": true,
           "path": "/login",
           "status": 200
         },
         {
-          "ms": 802,
+          "ms": 841,
           "ok": true,
           "path": "/register",
           "status": 200
         },
         {
-          "ms": 87,
+          "ms": 92,
           "ok": true,
           "path": "/contactus",
           "status": 200
         },
         {
-          "ms": 48,
+          "ms": 51,
           "ok": true,
           "path": "/news/rss/1",
           "status": 200
         },
         {
-          "ms": 86,
+          "ms": 90,
           "ok": true,
           "path": "/sitemap.xml",
           "status": 200
         },
         {
-          "ms": 57,
+          "ms": 61,
           "ok": true,
           "path": "/no-such-page",
           "status": 404
         },
         {
-          "ms": 29,
+          "ms": 28,
           "ok": true,
           "path": "/admin",
           "status": 302
         },
         {
-          "ms": 14,
+          "ms": 15,
           "ok": true,
           "path": "/Themes/DefaultClean/Content/css/styles.css",
           "status": 200
@@ -169,26 +169,26 @@
           "status": 200
         },
         {
-          "ms": 4,
+          "ms": 7,
           "ok": true,
           "path": "/content/images/thumbs/0000020_build-your-own-computer_415.jpeg",
           "status": 200
         },
         {
-          "ms": 43,
+          "ms": 39,
           "ok": true,
           "path": "/Plugins/Widgets.NivoSlider/Nop.Plugin.Widgets.NivoSlider.dll",
           "status": 403
         },
         {
           "method": "POST",
-          "ms": 109,
+          "ms": 103,
           "ok": true,
           "path": "/addproducttocart/details/4/1",
           "status": 200
         },
         {
-          "ms": 222,
+          "ms": 224,
           "ok": true,
           "path": "/cart",
           "status": 200
@@ -202,27 +202,27 @@
         },
         {
           "method": "POST",
-          "ms": 113,
+          "ms": 108,
           "ok": true,
           "path": "/login",
           "status": 302
         },
         {
-          "ms": 2717,
+          "ms": 2798,
           "ok": true,
           "path": "/Admin/Category/Create",
           "status": 200
         },
         {
           "method": "POST",
-          "ms": 140,
+          "ms": 153,
           "ok": true,
           "path": "/Admin/Category/Create",
           "status": 302
         },
         {
           "method": "POST",
-          "ms": 88,
+          "ms": 97,
           "ok": true,
           "path": "/Admin/Category/List",
           "status": 200
@@ -234,51 +234,51 @@
           "status": 200
         },
         {
-          "ms": 95,
+          "ms": 98,
           "ok": true,
           "path": "/Admin/Category/Edit/{category}",
           "status": 200
         },
         {
           "method": "POST",
-          "ms": 89,
+          "ms": 98,
           "ok": true,
           "path": "/Admin/Category/Edit/{category}",
           "status": 302
         },
         {
-          "ms": 65,
+          "ms": 68,
           "ok": true,
           "path": "/{sename}",
           "status": 200
         },
         {
           "method": "POST",
-          "ms": 61,
+          "ms": 59,
           "ok": true,
           "path": "/Admin/Category/Delete/{category}",
           "status": 302
         },
         {
-          "ms": 77,
+          "ms": 52,
           "ok": true,
           "path": "/{sename}",
           "status": 404
         },
         {
-          "ms": 22,
+          "ms": 26,
           "ok": true,
           "path": "/logout",
           "status": 302
         },
         {
-          "ms": 6,
+          "ms": 5,
           "ok": true,
           "path": "/web.config",
           "status": 404
         },
         {
-          "ms": 2,
+          "ms": 1,
           "ok": true,
           "path": "/App_Data/",
           "status": 404
@@ -308,7 +308,7 @@
           "status": 404
         },
         {
-          "ms": 2,
+          "ms": 1,
           "ok": true,
           "path": "/bin_dotnet/webforcore-host/webforcore-host.dll",
           "status": 404

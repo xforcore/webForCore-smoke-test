@@ -8,7 +8,7 @@ project = "source/newtelligence.DasBlog.Web/newtelligence.DasBlog.Web.csproj"
 kinds = ["webforms"]
 licence = "MIT"
 status = "blocked"
-notes = "Blocked by F171 (webForCore#255, fixed in #256, not merged): every page is a Configuration Error on webForCore 0.10.4 (7/21); 21/21 on Linux with #256 packed locally. The post editor fails parsing too (F172, #257: BasicDatePicker's System.Design designer), not probed. Impersonation of its own identity made a no-op on .NET; VB captcha project by hand. Windows not run yet."
+notes = "Blocked by F172 (webForCore#257): the post editor fails parsing (BasicDatePicker's System.Design designer), not probed. Otherwise 21/21 on Linux and Windows on webForCore 0.10.5 (round 0.10.5; F171 fixed in 0.10.5). Impersonation of its own identity made a no-op on .NET; VB captcha project by hand."
 
 # The first request compiles the site, so it gets 120 s. The blog (posts are XML files in content/, no database): the
 # home page with the sample post, its permalink (DasBlog's TitleMapper module rewrites the title URL), the archives,

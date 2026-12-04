@@ -2,58 +2,58 @@
   "id": "aspnet-samples-webapi-actionresults",
   "stages": {
     "build": {
-      "at": "2026-12-02T22:35:49+00:00",
+      "at": "2026-12-04T08:38:58+00:00",
       "error_count": 0,
       "errors": [],
       "log": "apps\\aspnet-samples-webapi-actionresults\\logs.windows\\build.log",
-      "seconds": 25,
+      "seconds": 24,
       "status": "pass",
       "summary": null,
-      "webforcore": "packages 0.10.4"
+      "webforcore": "packages 0.10.5"
     },
     "fetch": {
-      "at": "2026-12-02T22:35:24+00:00",
+      "at": "2026-12-04T08:38:34+00:00",
       "commit": "f7d4a776327df09c13b39489b122209c5d04693b",
       "overlay": true,
       "status": "pass"
     },
     "smoke": {
-      "at": "2026-12-02T22:35:58+00:00",
+      "at": "2026-12-04T08:39:10+00:00",
       "checks": [
         {
-          "ms": 45,
+          "ms": 63,
           "ok": true,
           "path": "/text",
           "status": 200
         },
         {
-          "ms": 8,
+          "ms": 9,
           "ok": true,
           "path": "/file",
           "status": 200
         },
         {
-          "ms": 39,
+          "ms": 63,
           "ok": true,
           "path": "/product/2",
           "status": 200
         },
         {
-          "ms": 4,
+          "ms": 5,
           "ok": true,
           "path": "/product/99",
           "status": 404
         },
         {
           "method": "DELETE",
-          "ms": 15,
+          "ms": 22,
           "ok": true,
           "path": "/product/2",
           "status": 405
         },
         {
           "method": "POST",
-          "ms": 9,
+          "ms": 11,
           "ok": true,
           "path": "/text",
           "status": 405
@@ -65,13 +65,13 @@
           "status": 200
         },
         {
-          "ms": 7,
+          "ms": 8,
           "ok": true,
           "path": "/web.config",
           "status": 404
         },
         {
-          "ms": 2,
+          "ms": 3,
           "ok": true,
           "path": "/App_Data/",
           "status": 404
@@ -89,13 +89,13 @@
           "status": 404
         },
         {
-          "ms": 4,
+          "ms": 5,
           "ok": true,
           "path": "/packages.config",
           "status": 404
         },
         {
-          "ms": 2,
+          "ms": 3,
           "ok": true,
           "path": "/bin_dotnet/ActionResults.dll",
           "status": 404
