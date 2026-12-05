@@ -1,6 +1,6 @@
 # AspxCommerce 2.7: migration notes
 
-Status: 24/24 on Linux (webForCore 0.10.6, from a clean checkout with the overlay); Windows in CI next. https://github.com/AspxCommerce/AspxCommerce2.7 at `a3138682` (master, 2015, the
+Status: migrated (webForCore 0.10.6, 24/24 on Linux and Windows, CI run 47537156459). https://github.com/AspxCommerce/AspxCommerce2.7 at `a3138682` (master, 2015, the
 last commit). Licence: MIT (checked on 2026-12-05). The site is `SageFrame/`, a Web Site Project.
 
 ## Assessment
@@ -67,6 +67,7 @@ webForCore 0.10.6 packages, webForCore-thirdparty 0.8.0 (AjaxControlToolkit).
   store's JSON handlers (a product added, the cart read back with it, the item deleted, the cart read back empty);
   the administration's redirect to log in, the Login control's postback (admin), the dashboard, the users and the
   store settings.
+- **CI (run 47537156459):** 24/24 on Linux and on Windows, setup 7/7 on both.
 - Checked by hand, not probed: 78 of the administration's 80 pages the dashboard links render signed in; the Module
   Maker is a 500 on Linux (F176).
 

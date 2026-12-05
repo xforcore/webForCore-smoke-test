@@ -7,12 +7,12 @@ site = "SageFrame"
 project = "SageFrame/SageFrame.csproj"
 kinds = ["webforms"]
 licence = "MIT"
-status = "verified"
+status = "migrated"
 needs = ["mssql"]
 # The install writes the connection string, the version and their backups; the store bundles its scripts and
 # stylesheets into Optimized/; webForCore writes App_Data/machine.config.
 generated = ["SageFrame/connectionstring.config", "SageFrame/version.config", "SageFrame/Config/**", "SageFrame/Optimized/**", "SageFrame/App_Data/machine.config"]
-notes = "webForCore 0.10.6: 24/24 on Linux from a clean checkout (Windows: CI). SageFrame/ is a Web Site Project: a stand-in .NET Framework project for convert.cs, then the guide's SDK project; 48 libraries. Install wizard in setup (7 steps, its AJAX timer as postbacks). The cart through its JSON handlers (F175: Assembly.LoadFile, guide gap #264), log-in and the administration. Missing bin DLLs as NuGet packages (F177); Windows paths fixed for the install only (F176)."
+notes = "webForCore 0.10.6: 24/24 on Linux and Windows (CI run 47537156459). SageFrame/ is a Web Site Project: a stand-in .NET Framework project for convert.cs, then the guide's SDK project; 48 libraries. Install wizard in setup (7 steps, its AJAX timer as postbacks). The cart through its JSON handlers (F175: Assembly.LoadFile, guide gap #264), log-in and the administration. Missing bin DLLs as NuGet packages (F177); Windows paths fixed for the install only (F176)."
 
 # The install wizard (an empty database, its sample store): the connection and template posted, then the wizard's
 # AJAX timer, one tick per step (posted as full postbacks with the view state and the connection the step before
