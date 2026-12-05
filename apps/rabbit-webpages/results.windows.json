@@ -2,23 +2,23 @@
   "id": "rabbit-webpages",
   "stages": {
     "build": {
-      "at": "2026-12-05T11:19:36+00:00",
+      "at": "2026-12-05T16:13:24+00:00",
       "error_count": 0,
       "errors": [],
       "log": "apps\\rabbit-webpages\\logs.windows\\build.log",
-      "seconds": 25,
+      "seconds": 27,
       "status": "pass",
       "summary": null,
       "webforcore": "packages 0.10.6"
     },
     "fetch": {
-      "at": "2026-12-05T11:19:11+00:00",
+      "at": "2026-12-05T16:12:56+00:00",
       "commit": "a819ee234c8cdb8b734f4e6e577f73517e7872a1",
       "overlay": true,
       "status": "pass"
     },
     "setup": {
-      "at": "2026-12-05T11:19:48+00:00",
+      "at": "2026-12-05T16:13:36+00:00",
       "created": [
         "RabbitStarterSite"
       ],
@@ -44,16 +44,16 @@
       "summary": "3/3 steps"
     },
     "smoke": {
-      "at": "2026-12-05T11:19:55+00:00",
+      "at": "2026-12-05T16:13:43+00:00",
       "checks": [
         {
-          "ms": 11,
+          "ms": 12,
           "ok": true,
           "path": "/",
           "status": 302
         },
         {
-          "ms": 165,
+          "ms": 151,
           "ok": true,
           "path": "/Pages",
           "status": 200
@@ -95,7 +95,7 @@
           "status": 302
         },
         {
-          "ms": 2381,
+          "ms": 2376,
           "ok": true,
           "path": "/Rabbit-Admin/",
           "status": 200
@@ -107,44 +107,44 @@
           "status": 200
         },
         {
-          "ms": 24,
+          "ms": 25,
           "ok": true,
           "path": "/Rabbit-Admin/Test",
           "status": 200
         },
         {
-          "ms": 26,
+          "ms": 34,
           "ok": true,
           "path": "/Templates/Sample1/Site.css",
           "status": 200
         },
         {
-          "ms": 3,
+          "ms": 4,
           "ok": true,
           "path": "/robots.txt",
           "status": 200
         },
         {
-          "ms": 4,
+          "ms": 5,
           "ok": true,
           "path": "/App_Data/Rabbit/Site",
           "status": 404
         },
         {
-          "ms": 247,
+          "ms": 236,
           "ok": true,
           "path": "/Pages/Create",
           "status": 200
         },
         {
           "method": "POST",
-          "ms": 54,
+          "ms": 55,
           "ok": true,
           "path": "/Pages/Create",
           "status": 302
         },
         {
-          "ms": 9,
+          "ms": 12,
           "ok": true,
           "path": "/Pages/{page}",
           "status": 200
@@ -163,7 +163,7 @@
           "status": 200
         },
         {
-          "ms": 7,
+          "ms": 5,
           "ok": true,
           "path": "/Pages/{page}",
           "status": 200
@@ -195,21 +195,21 @@
         },
         {
           "method": "POST",
-          "ms": 27,
+          "ms": 28,
           "ok": true,
           "path": "/Account/Login",
           "status": 200
         },
         {
           "method": "POST",
-          "ms": 23,
+          "ms": 22,
           "ok": true,
           "path": "/Account/Login",
           "status": 302
         },
         {
           "method": "POST",
-          "ms": 26,
+          "ms": 27,
           "ok": true,
           "path": "/Account/ChangePassword",
           "status": 200
@@ -234,7 +234,7 @@
           "status": 302
         },
         {
-          "ms": 5,
+          "ms": 6,
           "ok": true,
           "path": "/web.config",
           "status": 404

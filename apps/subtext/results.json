@@ -29,23 +29,23 @@
       ]
     },
     "build": {
-      "at": "2026-12-05T11:14:43+00:00",
+      "at": "2026-12-05T16:09:19+00:00",
       "error_count": 0,
       "errors": [],
       "log": "apps/subtext/logs/build.log",
-      "seconds": 23,
+      "seconds": 22,
       "status": "pass",
       "summary": null,
       "webforcore": "packages 0.10.6"
     },
     "fetch": {
-      "at": "2026-12-05T11:14:19+00:00",
+      "at": "2026-12-05T16:08:57+00:00",
       "commit": "87a2d90dae02022471cd52aa5f3004f778cc4c0b",
       "overlay": true,
       "status": "pass"
     },
     "setup": {
-      "at": "2026-12-05T11:15:03+00:00",
+      "at": "2026-12-05T16:09:35+00:00",
       "created": [
         "SubtextData"
       ],
@@ -71,16 +71,16 @@
       "summary": "3/3 steps"
     },
     "smoke": {
-      "at": "2026-12-05T11:15:09+00:00",
+      "at": "2026-12-05T16:09:42+00:00",
       "checks": [
         {
-          "ms": 15,
+          "ms": 13,
           "ok": true,
           "path": "/",
           "status": 200
         },
         {
-          "ms": 126,
+          "ms": 131,
           "ok": true,
           "path": "/archive/{setup_date}/welcome-to-subtext.aspx",
           "status": 200
@@ -99,7 +99,7 @@
         },
         {
           "expected_text": "Sign In with OpenID",
-          "ms": 51,
+          "ms": 67,
           "ok": false,
           "path": "/login.aspx",
           "stack": [
@@ -110,31 +110,31 @@
           "title": "Object reference not set to an instance of an object."
         },
         {
-          "ms": 2185,
+          "ms": 2306,
           "ok": true,
           "path": "/admin/default.aspx",
           "status": 302
         },
         {
-          "ms": 18,
+          "ms": 19,
           "ok": true,
           "path": "/rss.aspx",
           "status": 200
         },
         {
-          "ms": 527,
+          "ms": 505,
           "ok": true,
           "path": "/wlwmanifest.xml.ashx",
           "status": 200
         },
         {
-          "ms": 8,
+          "ms": 9,
           "ok": true,
           "path": "/opensearchdesc.xml.ashx",
           "status": 200
         },
         {
-          "ms": 14,
+          "ms": 15,
           "ok": true,
           "path": "/css/lightbox.css",
           "status": 200
@@ -147,7 +147,7 @@
         },
         {
           "method": "POST",
-          "ms": 19,
+          "ms": 20,
           "ok": true,
           "path": "/",
           "status": 302
@@ -161,7 +161,7 @@
         },
         {
           "method": "POST",
-          "ms": 84,
+          "ms": 89,
           "ok": true,
           "path": "/services/metablogapi.aspx",
           "status": 200
@@ -174,34 +174,14 @@
           "status": 200
         },
         {
-          "ms": 12,
+          "ms": 13,
           "ok": true,
           "path": "{link}",
           "status": 200
         },
         {
           "method": "POST",
-          "ms": 26,
-          "ok": true,
-          "path": "/services/metablogapi.aspx",
-          "status": 200
-        },
-        {
-          "method": "POST",
-          "ms": 7,
-          "ok": true,
-          "path": "/services/metablogapi.aspx",
-          "status": 200
-        },
-        {
-          "ms": 22,
-          "ok": true,
-          "path": "/search.aspx?q=Smoke",
-          "status": 200
-        },
-        {
-          "method": "POST",
-          "ms": 13,
+          "ms": 25,
           "ok": true,
           "path": "/services/metablogapi.aspx",
           "status": 200
@@ -214,7 +194,27 @@
           "status": 200
         },
         {
-          "ms": 20,
+          "ms": 24,
+          "ok": true,
+          "path": "/search.aspx?q=Smoke",
+          "status": 200
+        },
+        {
+          "method": "POST",
+          "ms": 15,
+          "ok": true,
+          "path": "/services/metablogapi.aspx",
+          "status": 200
+        },
+        {
+          "method": "POST",
+          "ms": 6,
+          "ok": true,
+          "path": "/services/metablogapi.aspx",
+          "status": 200
+        },
+        {
+          "ms": 22,
           "ok": true,
           "path": "/web.config",
           "status": 404
@@ -232,13 +232,13 @@
           "status": 404
         },
         {
-          "ms": 6,
+          "ms": 3,
           "ok": true,
           "path": "/obj/",
           "status": 301
         },
         {
-          "ms": 4,
+          "ms": 7,
           "ok": true,
           "path": "/packages.config",
           "status": 404
@@ -250,7 +250,7 @@
           "status": 301
         },
         {
-          "ms": 3,
+          "ms": 4,
           "ok": true,
           "path": "/bin_dotnet/webforcore-host/webforcore-host.dll",
           "status": 301

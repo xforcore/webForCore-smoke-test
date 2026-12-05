@@ -1,6 +1,6 @@
 # Kudu: migration notes
 
-Status: blocked by F178 (webForCore#265, fixed in #266, not merged): 20/23 on Linux with webForCore 0.10.6, its three Web Pages pages failing to compile; 23/23 with #266 (a local 0.10.6.1 build). Windows: CI. https://github.com/projectkudu/kudu at `7e7e310d` (master, 2024-09-04, archived;
+Status: blocked by F178 (webForCore#265, fixed in #266, not merged): 20/23 on Linux and Windows with webForCore 0.10.6 (CI), its three Web Pages pages failing to compile; 23/23 with #266 (a local 0.10.6.1 build). https://github.com/projectkudu/kudu at `7e7e310d` (master, 2024-09-04, archived;
 the last commit). Licence: Apache-2.0 (checked on 2026-12-05). The web project is `Kudu.Services.Web`, .NET Framework
 4.6 with System.Web.
 
@@ -59,6 +59,7 @@ webForCore 0.10.6, webForCore-thirdparty 0.8.0 (WebActivatorEx).
   debug console's SignalR negotiation; verbs: a file written through the vfs (PUT), read back and listed, a command run
   (POST), the file deleted (DELETE) and gone. The home page, the environment page and the debug console fail to
   compile (F178).
+- **CI (run 47538907903):** 20/23 on Linux and on Windows, the same three pages (F178).
 - **With #266's packages (a local 0.10.6.1 build, Linux):** 23/23.
 
 ## Open problems

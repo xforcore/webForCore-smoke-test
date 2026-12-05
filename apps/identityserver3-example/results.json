@@ -18,27 +18,27 @@
       ]
     },
     "build": {
-      "at": "2026-12-05T11:08:23+00:00",
+      "at": "2026-12-05T16:02:53+00:00",
       "error_count": 0,
       "errors": [],
       "log": "apps/identityserver3-example/logs/build.log",
-      "seconds": 11,
+      "seconds": 12,
       "status": "pass",
       "summary": null,
       "webforcore": "packages 0.10.6"
     },
     "fetch": {
-      "at": "2026-12-05T11:08:12+00:00",
+      "at": "2026-12-05T16:02:40+00:00",
       "commit": "4c8103344e5d42a9ccd87f6f57921f3b1e5a4ce1",
       "overlay": true,
       "status": "pass"
     },
     "smoke": {
-      "at": "2026-12-05T11:08:30+00:00",
+      "at": "2026-12-05T16:02:59+00:00",
       "checks": [
         {
           "expected_text": "\"authorization_endpoint\":\"",
-          "ms": 40,
+          "ms": 42,
           "ok": false,
           "path": "/core/.well-known/openid-configuration",
           "stack": [
@@ -73,7 +73,7 @@
         },
         {
           "expected_text": "\"kty\":\"RSA\"",
-          "ms": 25,
+          "ms": 23,
           "ok": false,
           "path": "/core/.well-known/jwks",
           "stack": [
@@ -141,7 +141,7 @@
         {
           "expected_text": "\"error\":\"invalid_client\"",
           "method": "POST",
-          "ms": 31,
+          "ms": 28,
           "ok": false,
           "path": "/core/connect/token",
           "stack": [
@@ -192,13 +192,13 @@
           "status": 404
         },
         {
-          "ms": 4,
+          "ms": 5,
           "ok": true,
           "path": "/obj/",
           "status": 404
         },
         {
-          "ms": 4,
+          "ms": 5,
           "ok": true,
           "path": "/packages.config",
           "status": 404
