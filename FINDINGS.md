@@ -207,6 +207,8 @@ Repro sites are small enough to paste: a `Program.cs` as in
 | [F175](#f175) | `Assembly.LoadFile` of an assembly that is already loaded gives a second copy on .NET, whose types the loaded code doesn't take ("Object of type 'X' cannot be converted to type 'X'") | guide gap | aspxcommerce | [#264](https://github.com/xforcore/webForCore/issues/264) |
 | [F176](#f176) | An app that builds paths with `\` and expects `Directory.GetFiles` in name order works on Windows only | app/environment | aspxcommerce | - |
 | [F177](#f177) | The repository lacks the site's `bin`: third-party DLLs, and a class one page uses, aren't in it | app/environment | aspxcommerce | - |
+| [F178](#f178) | A site that clears `<compilation><assemblies>` loses System.dll's types at run time (`FileVersionInfo`, `System.Collections.Specialized`, ...) | webForCore bug | kudu | [#265](https://github.com/xforcore/webForCore/issues/265), fixed in [#266](https://github.com/xforcore/webForCore/pull/266) (not merged yet) |
+| [F179](#f179) | Kudu's Linux mode expects App Service's Linux image: tools in `/usr/bin`, an executable `starter.sh`, `TMP` | app/environment | kudu | - |
 ---
 
 ## F1
@@ -2881,3 +2883,33 @@ does.** App/environment (Linux only). Found on 0.10.6.
 - The log-in control (`Login.ascx.cs`) uses `JsonParser.getString`, a class that isn't in the repository at all (it came
   with one of those DLLs): the page didn't compile. The overlay adds a stand-in from how it's called
   (`SageFrame.OauthID/JsonParser.cs`), for the Facebook sign-in's user details.
+
+## F178
+
+**A site whose web.config clears `<compilation><assemblies>` loses System.dll's types at run time: "CS0234: The type or
+namespace name 'FileVersionInfo' does not exist in the namespace 'System.Diagnostics'".** webForCore bug. Raised as
+[#265](https://github.com/xforcore/webForCore/issues/265), fixed in [#266](https://github.com/xforcore/webForCore/pull/266)
+(not merged yet). Found on 0.10.6, on Linux.
+
+- **Apps:** kudu: its three Web Pages pages (the home page, the environment page, the debug console) don't compile:
+  Kudu's web.config `<clear/>`s the list and adds a few of its own.
+- **Cause:** .NET Framework's `BuildManager` always references System.Web and `typeof(Component).Assembly`, which is
+  System.dll there, so System's types (and the root web.config's `System.Collections.Specialized` and
+  `System.Text.RegularExpressions` imports) were always there; on .NET `Component` is in System.ComponentModel.Primitives.
+  #266 references .NET's `System` facade too.
+- With #266's packages (a local 0.10.6.1 build): 23/23 on Linux.
+
+## F179
+
+**Kudu's Linux mode expects App Service's Linux image.** App/environment (Linux only). Found on 0.10.6.
+
+- **Apps:** kudu. Kudu has a Linux mode (`OSDetector`, `PathLinuxUtility`), from App Service on Linux, whose image had
+  Mono and npm in `/usr/bin` and ran it as `KUDU_RUN_USER`:
+  - start-up (every request) looks up `/usr/bin/xbuild` (Mono's MSBuild) and every command `/usr/bin/npm-cli.js`, and
+    throws when they're missing. The overlay returns the paths without checking (a deployment that builds a .NET
+    Framework project or needs npm fails then, not every request);
+  - commands run through `Scripts/starter.sh`, which isn't executable in the repository (the overlay makes it so) and
+    isn't among the files Kudu.Core's project copies to the output (`starter.cmd` is; the overlay copies `Scripts/`);
+  - `/api/environment` reads the `TMP` variable, which Windows sets and Linux doesn't (a 500, not probed);
+    `/api/processes` answers "Not supported on Linux" and `/api/diagnostics/runtime` reads the registry (Windows only);
+  - some log paths are built with `\` (a file named `LogFiles\kudu\deployment` in its home folder, F176's kind).

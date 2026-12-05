@@ -7,11 +7,90 @@ site = "Kudu.Services.Web"
 project = "Kudu.Services.Web/Kudu.Services.Web.csproj"
 kinds = ["webapi", "signalr"]
 licence = "Apache-2.0"
-status = "verified"
-notes = "Verified 2026-12-05: Apache-2.0, archived (2024-09-04, the last commit, pinned). Kudu.Services.Web targets .NET Framework 4.6 with System.Web: Web API 5.2.3, SignalR 2.1.1, OWIN. The Azure App Service deployment engine: leans on Windows (IIS, processes, git executables); expect blockers."
+status = "blocked"
 
-# The first request compiles the site, so it gets 120 s.
-# [[probes]]
-# path = "/"
-# status = 200
-# contains = ""
+notes = "Blocked by F178 (webForCore#265, fixed in #266): its Web Pages pages fail to compile on 0.10.6 (its web.config clears <compilation><assemblies>), 20/23 on Linux; 23/23 with #266. Web API REST (vfs PUT/GET/DELETE, a command POST), SignalR persistent connections. HOME is App_Data ({site}). Ninject 3.3.6; Kudu.Core on .NET 10's ASP.NET Core; Linux mode needs F179's workarounds."
+
+# App Service's environment: HOME is the site's home folder (site/wwwroot, LogFiles, deployments, ...), here the web
+# project's App_Data (webForCore creates it before Kudu starts; Kudu's .gitignore ignores it); KUDU_RUN_USER is the
+# user whose .ssh folder Kudu uses on Linux.
+[env]
+HOME = "{site}/App_Data"
+KUDU_RUN_USER = "kudu"
+
+# The first request compiles the site, so it gets 120 s. Kudu's pages (Web Pages): the home page, the environment page and
+# the debug console; its REST API (Web API): settings, the source control's info, the virtual file system's folders,
+# deployments, WebJobs, a folder as a zip; and the debug console's SignalR persistent connection.
+[[probes]]
+path = "/"
+contains = "<title>Kudu Services"
+timeout = 300
+
+[[probes]]
+path = "/Env.cshtml"
+contains = "<h3 id=\"sysInfo\">System info"
+
+[[probes]]
+path = "/DebugConsole/"
+contains = "id=\"KuduExecConsole\""
+
+[[probes]]
+path = "/api/settings"
+contains = "\"deployment_branch\":\"master\""
+
+[[probes]]
+path = "/api/scm/info"
+contains = "\"GitUrl\""
+
+[[probes]]
+path = "/api/vfs/site/"
+contains = "\"name\":\"deployments\""
+
+[[probes]]
+path = "/api/deployments"
+contains = "["
+
+[[probes]]
+path = "/api/webjobs"
+contains = "["
+
+[[probes]]
+path = "/api/zip/site/wwwroot/"
+contains = "PK"
+
+[[probes]]
+path = "/api/commandstream/negotiate?clientProtocol=1.4"
+contains = "\"ConnectionToken\""
+
+# Verbs: a file written through the virtual file system (PUT), read back and listed, a command run in its folder (POST,
+# Kudu's starter script), the file deleted (DELETE), and gone.
+[[probes]]
+path = "/api/vfs/site/wwwroot/smoke.txt"
+method = "PUT"
+status = 201
+headers = { If-Match = "*" }
+body = "Written through the vfs API."
+content_type = "text/plain"
+
+[[probes]]
+path = "/api/vfs/site/wwwroot/smoke.txt"
+contains = "Written through the vfs API."
+
+[[probes]]
+path = "/api/vfs/site/wwwroot/"
+contains = "\"name\":\"smoke.txt\""
+
+[[probes]]
+path = "/api/command"
+method = "POST"
+json = { command = "echo smoke-command", dir = "site/wwwroot" }
+contains = "\"Output\":\"smoke-command"
+
+[[probes]]
+path = "/api/vfs/site/wwwroot/smoke.txt"
+method = "DELETE"
+headers = { If-Match = "*" }
+
+[[probes]]
+path = "/api/vfs/site/wwwroot/smoke.txt"
+status = 404
