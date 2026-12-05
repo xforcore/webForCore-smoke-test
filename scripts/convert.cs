@@ -73,6 +73,9 @@ static class Convert
         (@"System\.Web\.Mvc\b|Microsoft\.AspNet\.Mvc\b", "webForCore.Web.Mvc"),
         (@"Microsoft\.Web\.Mvc\b|Mvc\.Futures", "webForCore.Microsoft.Web.Mvc"),
         (@"System\.Web\.Http\.WebHost|Microsoft\.AspNet\.WebApi\.WebHost", "webForCore.Web.Http.WebHost"),
+        // Web API without WebHost (a library of controllers, Kudu.Services) and its client's formatters.
+        (@"System\.Web\.Http(?![.\w])|Microsoft\.AspNet\.WebApi\.Core\b", "webForCore.Web.Http"),
+        (@"System\.Net\.Http\.Formatting\b|Microsoft\.AspNet\.WebApi\.Client\b", "webForCore.Net.Http.Formatting"),
         (@"System\.Web\.Http\.Owin|Microsoft\.AspNet\.WebApi\.Owin", "webForCore.Web.Http.Owin"),
         (@"System\.Web\.Http\.Cors|Microsoft\.AspNet\.WebApi\.Cors", "webForCore.Web.Http.Cors"),
         (@"System\.Web\.Cors\b|Microsoft\.AspNet\.Cors\b", "webForCore.Web.Cors"),

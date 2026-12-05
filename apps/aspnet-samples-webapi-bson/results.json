@@ -19,26 +19,26 @@
       ]
     },
     "build": {
-      "at": "2026-12-05T11:12:32+00:00",
+      "at": "2026-12-05T15:56:40+00:00",
       "error_count": 0,
       "errors": [],
       "log": "apps/aspnet-samples-webapi-bson/logs/build.log",
-      "seconds": 16,
+      "seconds": 9,
       "status": "pass",
       "summary": null,
       "webforcore": "packages 0.10.6"
     },
     "fetch": {
-      "at": "2026-12-05T11:12:16+00:00",
+      "at": "2026-12-05T15:56:30+00:00",
       "commit": "f7d4a776327df09c13b39489b122209c5d04693b",
       "overlay": true,
       "status": "pass"
     },
     "smoke": {
-      "at": "2026-12-05T11:13:00+00:00",
+      "at": "2026-12-05T15:57:01+00:00",
       "checks": [
         {
-          "ms": 13,
+          "ms": 12,
           "ok": true,
           "path": "/",
           "status": 200
@@ -51,32 +51,32 @@
         },
         {
           "method": "POST",
-          "ms": 11407,
+          "ms": 10938,
           "ok": true,
           "path": "/api/MyData",
           "status": 201
         },
         {
-          "ms": 200,
+          "ms": 169,
           "ok": true,
           "path": "/api/MyData/{item}",
           "status": 200
         },
         {
-          "ms": 15,
+          "ms": 12,
           "ok": true,
           "path": "/api/MyData/{item}",
           "status": 200
         },
         {
           "method": "PUT",
-          "ms": 18,
+          "ms": 16,
           "ok": true,
           "path": "/api/MyData/{item}",
           "status": 204
         },
         {
-          "ms": 13,
+          "ms": 11,
           "ok": true,
           "path": "/api/MyData",
           "status": 200
@@ -90,7 +90,7 @@
         },
         {
           "method": "DELETE",
-          "ms": 11,
+          "ms": 10,
           "ok": true,
           "path": "/api/MyData/{item}",
           "status": 200
@@ -126,7 +126,7 @@
           "status": 404
         },
         {
-          "ms": 2,
+          "ms": 1,
           "ok": true,
           "path": "/obj/",
           "status": 404

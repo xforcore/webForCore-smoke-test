@@ -2,23 +2,23 @@
   "id": "realocate",
   "stages": {
     "build": {
-      "at": "2026-12-05T11:15:03+00:00",
+      "at": "2026-12-05T16:09:07+00:00",
       "error_count": 0,
       "errors": [],
       "log": "apps\\realocate\\logs.windows\\build.log",
-      "seconds": 52,
+      "seconds": 48,
       "status": "pass",
       "summary": null,
       "webforcore": "packages 0.10.6"
     },
     "fetch": {
-      "at": "2026-12-05T11:14:10+00:00",
+      "at": "2026-12-05T16:08:18+00:00",
       "commit": "0c2a3bd76c9fd2581ab993447e4fcdeef143197a",
       "overlay": true,
       "status": "pass"
     },
     "setup": {
-      "at": "2026-12-05T11:15:17+00:00",
+      "at": "2026-12-05T16:09:26+00:00",
       "created": [
         "ReaLocate"
       ],
@@ -49,144 +49,144 @@
       "summary": "4/4 steps"
     },
     "smoke": {
-      "at": "2026-12-05T11:15:27+00:00",
+      "at": "2026-12-05T16:09:40+00:00",
       "checks": [
         {
-          "ms": 87,
+          "ms": 136,
           "ok": true,
           "path": "/Account/Login",
           "status": 200
         },
         {
-          "ms": 19,
+          "ms": 31,
           "ok": true,
           "path": "/Account/Register",
           "status": 200
         },
         {
-          "ms": 33,
+          "ms": 70,
           "ok": true,
           "path": "/Home/GetAllRealEstatesList",
           "status": 200
         },
         {
-          "ms": 17,
+          "ms": 30,
           "ok": true,
           "path": "/Agencies/CreateAgency",
           "status": 302
         },
         {
-          "ms": 10,
+          "ms": 11,
           "ok": true,
           "path": "/Home/Chat",
           "status": 200
         },
         {
-          "ms": 536,
+          "ms": 781,
           "ok": true,
           "path": "/signalr/hubs",
           "status": 200
         },
         {
-          "ms": 23,
+          "ms": 35,
           "ok": true,
           "path": "/Content/Site.css",
           "status": 200
         },
         {
-          "ms": 9,
+          "ms": 10,
           "ok": true,
           "path": "/Account/Login",
           "status": 200
         },
         {
           "method": "POST",
-          "ms": 125,
+          "ms": 191,
           "ok": true,
           "path": "/Account/Login",
           "status": 200
         },
         {
           "method": "POST",
-          "ms": 159,
+          "ms": 257,
           "ok": true,
           "path": "/Account/Login",
           "status": 302
         },
         {
-          "ms": 1358,
+          "ms": 1030,
           "ok": true,
           "path": "/Manage",
           "status": 200
         },
         {
-          "ms": 353,
+          "ms": 645,
           "ok": true,
           "path": "/RealEstates/CreateRealEstate",
           "status": 200
         },
         {
           "method": "POST",
-          "ms": 19,
+          "ms": 20,
           "ok": true,
           "path": "/Account/LogOff",
           "status": 302
         },
         {
-          "ms": 6,
+          "ms": 8,
           "ok": true,
           "path": "/Manage",
           "status": 302
         },
         {
-          "ms": 4,
+          "ms": 6,
           "ok": true,
           "path": "/Account/Login",
           "status": 200
         },
         {
           "method": "POST",
-          "ms": 27,
+          "ms": 38,
           "ok": true,
           "path": "/Account/Login",
           "status": 302
         },
         {
-          "ms": 698,
+          "ms": 1228,
           "ok": true,
           "path": "/Administration/Users/Users",
           "status": 200
         },
         {
           "method": "POST",
-          "ms": 25,
+          "ms": 34,
           "ok": true,
           "path": "/Administration/Users/Users_Read",
           "status": 200
         },
         {
           "method": "POST",
-          "ms": 30,
+          "ms": 41,
           "ok": true,
           "path": "/Administration/Users/Users_Update",
           "status": 200
         },
         {
           "method": "POST",
-          "ms": 21,
+          "ms": 31,
           "ok": true,
           "path": "/Administration/Users/Users_Read",
           "status": 200
         },
         {
           "method": "POST",
-          "ms": 11,
+          "ms": 15,
           "ok": true,
           "path": "/Administration/Users/Users_Update",
           "status": 200
         },
         {
-          "ms": 47,
+          "ms": 84,
           "ok": true,
           "path": "/signalr/negotiate?clientProtocol=1.5&connectionData=%5B%7B%22name%22%3A%22chathub%22%7D%5D",
           "status": 200
@@ -204,31 +204,31 @@
           "status": 404
         },
         {
-          "ms": 1,
+          "ms": 2,
           "ok": true,
           "path": "/Global.asax.cs",
           "status": 404
         },
         {
-          "ms": 1,
+          "ms": 2,
           "ok": true,
           "path": "/obj/",
           "status": 404
         },
         {
-          "ms": 1,
+          "ms": 2,
           "ok": true,
           "path": "/packages.config",
           "status": 404
         },
         {
-          "ms": 3,
+          "ms": 2,
           "ok": true,
           "path": "/bin_dotnet/ReaLocate.Web.dll",
           "status": 404
         },
         {
-          "ms": 1,
+          "ms": 2,
           "ok": true,
           "path": "/bin_dotnet/webforcore-host/webforcore-host.dll",
           "status": 404

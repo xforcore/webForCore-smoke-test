@@ -1,16 +1,213 @@
 {
   "id": "kudu",
   "stages": {
+    "assess": {
+      "at": "2026-12-05T14:51:04+00:00",
+      "blockers": {
+        "appdomain-thread-abort": [
+          "Kudu.Core/Jobs/ContinuousJobRunner.cs:280"
+        ],
+        "web-references": [
+          "Web.config:126"
+        ],
+        "windows-auth": [
+          "Kudu.Core/Infrastructure/ProcessExtensions.cs:305"
+        ],
+        "windows-only": [
+          "Kudu.Services/Diagnostics/RuntimeController.cs:52"
+        ]
+      },
+      "kinds": [
+        "mvc",
+        "owin",
+        "signalr",
+        "webapi",
+        "webpages"
+      ],
+      "libraries": [
+        "Kudu.Console",
+        "Kudu.Contracts",
+        "Kudu.Core",
+        "Kudu.Services"
+      ],
+      "notices": {},
+      "status": "blocked",
+      "summary": "appdomain-thread-abort, web-references, windows-auth, windows-only",
+      "target_frameworks": [
+        "v4.5.2",
+        "v4.6"
+      ]
+    },
     "build": {
-      "at": "2026-11-03T12:15:16+00:00",
-      "status": "skip",
-      "summary": "not migrated yet (no SDK-style project)"
+      "at": "2026-12-05T15:59:36+00:00",
+      "error_count": 0,
+      "errors": [],
+      "log": "apps/kudu/logs/build.log",
+      "seconds": 19,
+      "status": "pass",
+      "summary": null,
+      "webforcore": "packages 0.10.6, webForCore-thirdparty 0.8.0"
     },
     "fetch": {
-      "at": "2026-11-03T12:15:16+00:00",
+      "at": "2026-12-05T15:59:17+00:00",
       "commit": "7e7e310dee7e9e6488a87a20e99f2813b2f74808",
-      "overlay": false,
+      "overlay": true,
       "status": "pass"
+    },
+    "smoke": {
+      "at": "2026-12-05T15:59:47+00:00",
+      "checks": [
+        {
+          "expected_text": "<title>Kudu Services",
+          "ms": 12,
+          "ok": false,
+          "path": "/",
+          "status": 500,
+          "title": "Compilation Error"
+        },
+        {
+          "expected_text": "<h3 id=\"sysInfo\">System info",
+          "ms": 254,
+          "ok": false,
+          "path": "/Env.cshtml",
+          "status": 500,
+          "title": "Compilation Error"
+        },
+        {
+          "expected_text": "id=\"KuduExecConsole\"",
+          "ms": 480,
+          "ok": false,
+          "path": "/DebugConsole/",
+          "status": 500,
+          "title": "Compilation Error"
+        },
+        {
+          "ms": 126,
+          "ok": true,
+          "path": "/api/settings",
+          "status": 200
+        },
+        {
+          "ms": 31,
+          "ok": true,
+          "path": "/api/scm/info",
+          "status": 200
+        },
+        {
+          "ms": 17,
+          "ok": true,
+          "path": "/api/vfs/site/",
+          "status": 200
+        },
+        {
+          "ms": 15,
+          "ok": true,
+          "path": "/api/deployments",
+          "status": 200
+        },
+        {
+          "ms": 9,
+          "ok": true,
+          "path": "/api/webjobs",
+          "status": 200
+        },
+        {
+          "ms": 12,
+          "ok": true,
+          "path": "/api/zip/site/wwwroot/",
+          "status": 200
+        },
+        {
+          "ms": 34,
+          "ok": true,
+          "path": "/api/commandstream/negotiate?clientProtocol=1.4",
+          "status": 200
+        },
+        {
+          "method": "PUT",
+          "ms": 23,
+          "ok": true,
+          "path": "/api/vfs/site/wwwroot/smoke.txt",
+          "status": 201
+        },
+        {
+          "ms": 7,
+          "ok": true,
+          "path": "/api/vfs/site/wwwroot/smoke.txt",
+          "status": 200
+        },
+        {
+          "ms": 6,
+          "ok": true,
+          "path": "/api/vfs/site/wwwroot/",
+          "status": 200
+        },
+        {
+          "method": "POST",
+          "ms": 32,
+          "ok": true,
+          "path": "/api/command",
+          "status": 200
+        },
+        {
+          "method": "DELETE",
+          "ms": 8,
+          "ok": true,
+          "path": "/api/vfs/site/wwwroot/smoke.txt",
+          "status": 200
+        },
+        {
+          "ms": 36,
+          "ok": true,
+          "path": "/api/vfs/site/wwwroot/smoke.txt",
+          "status": 404
+        },
+        {
+          "ms": 7,
+          "ok": true,
+          "path": "/web.config",
+          "status": 404
+        },
+        {
+          "ms": 3,
+          "ok": true,
+          "path": "/App_Data/",
+          "status": 404
+        },
+        {
+          "ms": 10,
+          "ok": true,
+          "path": "/Global.asax.cs",
+          "status": 404
+        },
+        {
+          "ms": 4,
+          "ok": true,
+          "path": "/obj/",
+          "status": 404
+        },
+        {
+          "ms": 5,
+          "ok": true,
+          "path": "/packages.config",
+          "status": 404
+        },
+        {
+          "ms": 2,
+          "ok": true,
+          "path": "/bin_dotnet/Kudu.Services.Web.dll",
+          "status": 404
+        },
+        {
+          "ms": 2,
+          "ok": true,
+          "path": "/bin_dotnet/webforcore-host/webforcore-host.dll",
+          "status": 404
+        }
+      ],
+      "log": "apps/kudu/logs/server.log",
+      "status": "fail",
+      "summary": "20/23 probes"
     }
   }
 }

@@ -1,16 +1,255 @@
 {
   "id": "aspxcommerce",
   "stages": {
+    "assess": {
+      "at": "2026-12-05T14:51:07+00:00",
+      "blockers": {
+        "windows-auth": [
+          "Modules/Admin/PortalSettings/ctl_PortalSettings.ascx.cs:374",
+          "Install/InstallWizard.aspx.cs:514",
+          "Install/InstallWizard.aspx.cs:514"
+        ]
+      },
+      "kinds": [
+        "owin",
+        "signalr",
+        "webforms"
+      ],
+      "libraries": [],
+      "notices": {
+        "binaryformatter": [
+          "Modules/AspxCommerce/AspxUSPS/shipment_usps.ascx.cs:5"
+        ],
+        "linq-to-sql": [
+          "web.config:76",
+          "Web_Config/web4.0.config:86",
+          "Web_Config/web4.5.config:86"
+        ]
+      },
+      "status": "blocked",
+      "summary": "windows-auth",
+      "target_frameworks": [
+        "v3.5"
+      ]
+    },
     "build": {
-      "at": "2026-11-03T08:52:41+00:00",
-      "status": "fail",
-      "summary": "no project file"
+      "at": "2026-12-05T15:58:58+00:00",
+      "error_count": 0,
+      "errors": [],
+      "log": "apps/aspxcommerce/logs/build.log",
+      "seconds": 83,
+      "status": "pass",
+      "summary": null,
+      "webforcore": "packages 0.10.6, webForCore-thirdparty 0.8.0"
     },
     "fetch": {
-      "at": "2026-11-03T08:52:41+00:00",
+      "at": "2026-12-05T15:57:35+00:00",
       "commit": "a31386825eddfae439fbf8df42dacb4743900b13",
-      "overlay": false,
+      "overlay": true,
       "status": "pass"
+    },
+    "setup": {
+      "at": "2026-12-05T15:59:33+00:00",
+      "created": [
+        "AspxCommerce"
+      ],
+      "date": "2026-12-05",
+      "status": "pass",
+      "steps": [
+        {
+          "ok": true,
+          "status": 200,
+          "step": "/Install/InstallWizard.aspx"
+        },
+        {
+          "ok": true,
+          "status": 200,
+          "step": "/Install/InstallWizard.aspx"
+        },
+        {
+          "ok": true,
+          "status": 200,
+          "step": "/Install/InstallWizard.aspx"
+        },
+        {
+          "ok": true,
+          "status": 200,
+          "step": "/Install/InstallWizard.aspx"
+        },
+        {
+          "ok": true,
+          "status": 200,
+          "step": "/Install/InstallWizard.aspx"
+        },
+        {
+          "ok": true,
+          "status": 200,
+          "step": "/Install/InstallWizard.aspx"
+        },
+        {
+          "ok": true,
+          "status": 200,
+          "step": "/Install/InstallWizard.aspx"
+        }
+      ],
+      "summary": "7/7 steps"
+    },
+    "smoke": {
+      "at": "2026-12-05T15:59:46+00:00",
+      "checks": [
+        {
+          "ms": 82,
+          "ok": true,
+          "path": "/Default.aspx",
+          "status": 200
+        },
+        {
+          "ms": 1009,
+          "ok": true,
+          "path": "/Brands.aspx",
+          "status": 200
+        },
+        {
+          "ms": 747,
+          "ok": true,
+          "path": "/brand/Dell.aspx",
+          "status": 200
+        },
+        {
+          "ms": 53,
+          "ok": true,
+          "path": "/search/simplesearch.aspx?cid=0&q=Ray",
+          "status": 200
+        },
+        {
+          "ms": 12,
+          "ok": true,
+          "path": "/js/json2.js",
+          "status": 200
+        },
+        {
+          "ms": 548,
+          "ok": true,
+          "path": "/signalr/hubs",
+          "status": 200
+        },
+        {
+          "ms": 2091,
+          "ok": true,
+          "path": "/item/RBA.aspx",
+          "status": 200
+        },
+        {
+          "method": "POST",
+          "ms": 667,
+          "ok": true,
+          "path": "/Modules/AspxCommerce/AspxCommerceServices/AspxCommonHandler.ashx/AddItemstoCart",
+          "status": 200
+        },
+        {
+          "method": "POST",
+          "ms": 122,
+          "ok": true,
+          "path": "/Modules/AspxCommerce/AspxCommerceServices/AspxCoreHandler.ashx/GetCartDetails",
+          "status": 200
+        },
+        {
+          "method": "POST",
+          "ms": 17,
+          "ok": true,
+          "path": "/Modules/AspxCommerce/AspxCommerceServices/AspxCoreHandler.ashx/DeleteCartItem",
+          "status": 200
+        },
+        {
+          "method": "POST",
+          "ms": 5,
+          "ok": true,
+          "path": "/Modules/AspxCommerce/AspxCommerceServices/AspxCoreHandler.ashx/GetCartDetails",
+          "status": 200
+        },
+        {
+          "ms": 848,
+          "ok": true,
+          "path": "/Admin/Admin.aspx",
+          "status": 302
+        },
+        {
+          "ms": 199,
+          "ok": true,
+          "path": "/sf/sfLogin.aspx",
+          "status": 200
+        },
+        {
+          "method": "POST",
+          "ms": 52,
+          "ok": true,
+          "path": "/sf/sfLogin.aspx",
+          "status": 302
+        },
+        {
+          "ms": 1036,
+          "ok": true,
+          "path": "/Admin/Admin.aspx",
+          "status": 200
+        },
+        {
+          "ms": 1653,
+          "ok": true,
+          "path": "/Admin/Users.aspx",
+          "status": 200
+        },
+        {
+          "ms": 860,
+          "ok": true,
+          "path": "/Admin/AspxCommerce/Administration/Store-Settings.aspx",
+          "status": 200
+        },
+        {
+          "ms": 5,
+          "ok": true,
+          "path": "/web.config",
+          "status": 404
+        },
+        {
+          "ms": 2,
+          "ok": true,
+          "path": "/App_Data/",
+          "status": 404
+        },
+        {
+          "ms": 2,
+          "ok": true,
+          "path": "/Global.asax.cs",
+          "status": 404
+        },
+        {
+          "ms": 2,
+          "ok": true,
+          "path": "/obj/",
+          "status": 404
+        },
+        {
+          "ms": 2,
+          "ok": true,
+          "path": "/packages.config",
+          "status": 404
+        },
+        {
+          "ms": 2,
+          "ok": true,
+          "path": "/bin_dotnet/SageFrame.Web.dll",
+          "status": 404
+        },
+        {
+          "ms": 2,
+          "ok": true,
+          "path": "/bin_dotnet/webforcore-host/webforcore-host.dll",
+          "status": 404
+        }
+      ],
+      "log": "apps/aspxcommerce/logs/server.log",
+      "status": "pass",
+      "summary": "24/24 probes"
     }
   }
 }

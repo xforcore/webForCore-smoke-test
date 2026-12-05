@@ -31,27 +31,27 @@
       ]
     },
     "build": {
-      "at": "2026-12-05T11:10:18+00:00",
+      "at": "2026-12-05T16:03:48+00:00",
       "error_count": 0,
       "errors": [],
       "log": "apps/jabbr/logs/build.log",
-      "seconds": 16,
+      "seconds": 11,
       "status": "pass",
       "summary": null,
       "webforcore": "packages 0.10.6"
     },
     "fetch": {
-      "at": "2026-12-05T11:10:01+00:00",
+      "at": "2026-12-05T16:03:37+00:00",
       "commit": "eb5b4e2f1e5bdbb1ea91230f1884716170a6976d",
       "overlay": true,
       "status": "pass"
     },
     "smoke": {
-      "at": "2026-12-05T11:10:40+00:00",
+      "at": "2026-12-05T16:04:08+00:00",
       "checks": [
         {
           "expected_text": "JabbR",
-          "ms": 211,
+          "ms": 247,
           "ok": false,
           "path": "/",
           "stack": [
@@ -95,7 +95,7 @@
         },
         {
           "expected_text": "password",
-          "ms": 115,
+          "ms": 137,
           "ok": false,
           "path": "/account/login",
           "stack": [
@@ -139,7 +139,7 @@
         },
         {
           "expected_text": "$.hubConnection",
-          "ms": 166,
+          "ms": 168,
           "ok": false,
           "path": "/signalr/hubs",
           "stack": [
@@ -182,7 +182,7 @@
           "title": "Method not found: 'System.String System.AppDomainSetup.get_PrivateBinPathProbe()'."
         },
         {
-          "ms": 117,
+          "ms": 127,
           "ok": false,
           "path": "/Content/images/big-logo.png",
           "stack": [
@@ -226,7 +226,7 @@
         },
         {
           "method": "POST",
-          "ms": 125,
+          "ms": 128,
           "ok": false,
           "path": "/account/login",
           "stack": [
@@ -269,7 +269,7 @@
           "title": "Method not found: 'System.String System.AppDomainSetup.get_PrivateBinPathProbe()'."
         },
         {
-          "ms": 7,
+          "ms": 8,
           "ok": true,
           "path": "/web.config",
           "status": 404

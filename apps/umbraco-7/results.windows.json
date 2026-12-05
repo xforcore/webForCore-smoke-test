@@ -2,23 +2,23 @@
   "id": "umbraco-7",
   "stages": {
     "build": {
-      "at": "2026-12-05T11:19:00+00:00",
+      "at": "2026-12-05T16:16:08+00:00",
       "error_count": 0,
       "errors": [],
       "log": "apps\\umbraco-7\\logs.windows\\build.log",
-      "seconds": 122,
+      "seconds": 136,
       "status": "pass",
       "summary": null,
       "webforcore": "packages 0.10.6"
     },
     "fetch": {
-      "at": "2026-12-05T11:16:57+00:00",
+      "at": "2026-12-05T16:13:51+00:00",
       "commit": "bd60f4e2cea7ace2984dcfb8e61ef6512ea77c73",
       "overlay": true,
       "status": "pass"
     },
     "setup": {
-      "at": "2026-12-05T11:19:49+00:00",
+      "at": "2026-12-05T16:16:55+00:00",
       "created": [
         "umbraco7"
       ],
@@ -65,52 +65,52 @@
       "summary": "7/7 steps"
     },
     "smoke": {
-      "at": "2026-12-05T11:20:02+00:00",
+      "at": "2026-12-05T16:17:08+00:00",
       "checks": [
         {
-          "ms": 15,
+          "ms": 18,
           "ok": true,
           "path": "/",
           "status": 200
         },
         {
-          "ms": 1487,
+          "ms": 1450,
           "ok": true,
           "path": "/umbraco/",
           "status": 200
         },
         {
-          "ms": 29,
+          "ms": 28,
           "ok": true,
           "path": "/install/",
           "status": 302
         },
         {
-          "ms": 33,
+          "ms": 31,
           "ok": true,
           "path": "/umbraco/backoffice/UmbracoApi/Authentication/IsAuthenticated",
           "status": 200
         },
         {
-          "ms": 16,
+          "ms": 14,
           "ok": true,
           "path": "/umbraco/backoffice/UmbracoApi/Section/GetSections",
           "status": 401
         },
         {
-          "ms": 60,
+          "ms": 62,
           "ok": true,
           "path": "/umbraco/LocalizedText",
           "status": 200
         },
         {
-          "ms": 87,
+          "ms": 81,
           "ok": true,
           "path": "/umbraco/Application",
           "status": 200
         },
         {
-          "ms": 50,
+          "ms": 51,
           "ok": true,
           "path": "/umbraco/BackOffice/signalr/hubs",
           "status": 200
@@ -122,78 +122,78 @@
           "status": 200
         },
         {
-          "ms": 968,
+          "ms": 946,
           "ok": true,
           "path": "/umbraco/webservices/legacyAjaxCalls.asmx",
           "status": 200
         },
         {
-          "ms": 27,
+          "ms": 24,
           "ok": true,
           "path": "/umbraco/webservices/CheckForUpgrade.asmx/js",
           "status": 200
         },
         {
-          "ms": 38,
+          "ms": 35,
           "ok": true,
           "path": "/DependencyHandler.axd?s=L3VtYnJhY29fY2xpZW50L21vZGFsL3N0eWxlLmNzczs&t=Css&cdv=1",
           "status": 200
         },
         {
-          "ms": 17,
+          "ms": 15,
           "ok": true,
           "path": "/umbraco_client/modal/style.css",
           "status": 200
         },
         {
-          "ms": 7,
+          "ms": 6,
           "ok": true,
           "path": "/css/Smoke.css",
           "status": 200
         },
         {
           "method": "POST",
-          "ms": 763,
+          "ms": 733,
           "ok": true,
           "path": "/umbraco/backoffice/UmbracoApi/Authentication/PostLogin",
           "status": 200
         },
         {
           "method": "POST",
-          "ms": 113,
+          "ms": 108,
           "ok": true,
           "path": "/umbraco/backoffice/UmbracoApi/Content/PostSave",
           "status": 417
         },
         {
           "method": "POST",
-          "ms": 1353,
+          "ms": 1193,
           "ok": true,
           "path": "/umbraco/backoffice/UmbracoApi/Content/PostSave",
           "status": 200
         },
         {
-          "ms": 200,
+          "ms": 187,
           "ok": true,
           "path": "/",
           "status": 200
         },
         {
           "method": "POST",
-          "ms": 319,
+          "ms": 298,
           "ok": true,
           "path": "/umbraco/backoffice/UmbracoApi/Content/PostSave",
           "status": 200
         },
         {
-          "ms": 16,
+          "ms": 19,
           "ok": true,
           "path": "/",
           "status": 200
         },
         {
           "method": "POST",
-          "ms": 136,
+          "ms": 133,
           "ok": true,
           "path": "/umbraco/backoffice/UmbracoApi/Content/PostUnPublish?id={page}",
           "status": 200
@@ -206,38 +206,38 @@
         },
         {
           "method": "DELETE",
-          "ms": 84,
+          "ms": 78,
           "ok": true,
           "path": "/umbraco/backoffice/UmbracoApi/Content/DeleteById?id={page}",
           "status": 200
         },
         {
-          "ms": 24,
+          "ms": 23,
           "ok": true,
           "path": "/umbraco/backoffice/UmbracoApi/Content/GetById?id={page}",
           "status": 200
         },
         {
           "method": "DELETE",
-          "ms": 280,
+          "ms": 253,
           "ok": true,
           "path": "/umbraco/backoffice/UmbracoApi/Content/EmptyRecycleBin",
           "status": 200
         },
         {
-          "ms": 18,
+          "ms": 17,
           "ok": true,
           "path": "/umbraco/backoffice/UmbracoApi/Content/GetById?id={page}",
           "status": 404
         },
         {
-          "ms": 6,
+          "ms": 7,
           "ok": true,
           "path": "/web.config",
           "status": 404
         },
         {
-          "ms": 3,
+          "ms": 2,
           "ok": true,
           "path": "/App_Data/",
           "status": 404

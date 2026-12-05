@@ -7,8 +7,8 @@ site = "Disco.Web"
 project = "Disco.Web/Disco.Web.csproj"
 kinds = ["mvc", "webapi", "owin", "signalr"]
 licence = "AGPL-3.0"
-status = "verified"
-notes = "School IT asset management, maintained (2026); MVC 5 + Web API + SignalR, .NET 4.8. Uses Active Directory (likely Windows authentication). Needs SQL Server."
+status = "blocked"
+notes = "Blocked (app/environment): built for a Windows domain. Users are Active Directory accounts (Windows authentication) and 111 source files use its directory layer; neither CI machine has a directory. AGPL-3.0, maintained. EF5 would move to EF6. Not migrated; see NOTES.md."
 
 # The first request compiles the site, so it gets 120 s.
 # [[probes]]

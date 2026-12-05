@@ -16,7 +16,7 @@
       ]
     },
     "build": {
-      "at": "2026-12-05T11:05:36+00:00",
+      "at": "2026-12-05T15:55:51+00:00",
       "error_count": 0,
       "errors": [],
       "log": "apps/aspnet-samples-katana-helloworld/logs/build.log",
@@ -26,16 +26,16 @@
       "webforcore": "packages 0.10.6"
     },
     "fetch": {
-      "at": "2026-12-05T11:05:27+00:00",
+      "at": "2026-12-05T15:55:43+00:00",
       "commit": "f7d4a776327df09c13b39489b122209c5d04693b",
       "overlay": true,
       "status": "pass"
     },
     "smoke": {
-      "at": "2026-12-05T11:05:46+00:00",
+      "at": "2026-12-05T15:55:55+00:00",
       "checks": [
         {
-          "ms": 10,
+          "ms": 12,
           "ok": true,
           "path": "/",
           "status": 200
@@ -48,14 +48,14 @@
         },
         {
           "method": "POST",
-          "ms": 9,
+          "ms": 10,
           "ok": true,
           "path": "/form",
           "status": 200
         },
         {
           "method": "PUT",
-          "ms": 6,
+          "ms": 8,
           "ok": true,
           "path": "/items/1",
           "status": 200
@@ -86,13 +86,13 @@
           "status": 404
         },
         {
-          "ms": 1,
+          "ms": 2,
           "ok": true,
           "path": "/obj/",
           "status": 404
         },
         {
-          "ms": 1,
+          "ms": 2,
           "ok": true,
           "path": "/packages.config",
           "status": 404
