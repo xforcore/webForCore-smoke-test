@@ -1,6 +1,6 @@
 # DasBlog: migration notes
 
-Status: blocked by F172 (webForCore#257: the post editor), fixed in webForCore#262, not merged. 21/24 on webForCore 0.10.5 with the editor probes (21/21 in round 0.10.5, without them); 24/24 on Linux with #262 (a local 0.10.5.2 build). F171 (webForCore#255) is fixed in 0.10.5.
+Status: migrated (webForCore 0.10.6, 24/24 on Linux and Windows, round 0.10.6). F171 was fixed in 0.10.5, F172 (the post editor) in 0.10.6.
 https://github.com/shanselman/dasblog at `036f9f29` (master, 2018-02-10). Found on 2026-12-03 by checking ASP.NET 4.x
 applications not in the catalog; the repo, licence (MIT), web project and its `<TargetFrameworkVersion>` (v4.5,
 System.Web, Web Forms) were checked through the GitHub API.
@@ -60,13 +60,17 @@ have (the editor falls back).
   it (its postback, with the view state, 302), and the post on the home page. On 0.10.5 the editor is a parser error
   (the first fails, so the next two do); with webForCore#262's packages (a local 0.10.5.2 build, Linux) 24/24. The
   post is written to `content/`, which the app's `.gitignore` covers.
+- **Round 0.10.6 (webForCore 0.10.6, CI):** 24/24 on Linux and on Windows.
 
 ## Open problems
 
 - [F171](../../FINDINGS.md#f171) (webForCore bug, #255): fixed in 0.10.5.
-- [F172](../../FINDINGS.md#f172) (webForCore gap, #257): the post editor fails parsing (BasicDatePicker's designer);
-  fixed in webForCore#262, not merged.
+- [F172](../../FINDINGS.md#f172) (webForCore gap, #257): the post editor failed parsing (BasicDatePicker's designer);
+  fixed in 0.10.6.
 - `SyndicationService.asmx`'s help page (the service description) is a 500, "Cannot serialize member of type
   RssRoot: XmlAnyElement can only be used with classes of type XmlNode or a type deriving from XmlNode" while
-  reflecting `GetRss`; the feeds themselves work. Not looked into: whether .NET Framework's XmlSerializer accepts it.
+  reflecting `GetRss`; the feeds themselves work. The app's own: `GetRss` is `[return: XmlAnyElement] RssRoot`, and
+  XmlSerializer's reflection importer rejects `[XmlAnyElement]` on a type that isn't an `XmlNode` on .NET Framework
+  too (its `XmlIllegalAnyElement` error); the help page and WSDL reflect every method, the feed is written by the
+  service itself.
 - Not probed: comments, the MetaWeblog API (XML-RPC), e-mail posting, the mail threads.

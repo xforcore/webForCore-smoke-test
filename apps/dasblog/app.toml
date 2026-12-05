@@ -7,8 +7,8 @@ site = "source/newtelligence.DasBlog.Web"
 project = "source/newtelligence.DasBlog.Web/newtelligence.DasBlog.Web.csproj"
 kinds = ["webforms"]
 licence = "MIT"
-status = "blocked"
-notes = "Blocked by F172 (webForCore#257, fixed in #262, not merged): the post editor fails parsing on 0.10.5 (BasicDatePicker's System.Design designer), so its three probes fail (21/24); with #262 the editor saves a post, 24/24 on Linux. 21/21 on Linux and Windows on 0.10.5 otherwise (F171 fixed in 0.10.5). Impersonation of its own identity made a no-op on .NET; VB captcha project by hand."
+status = "migrated"
+notes = "webForCore 0.10.6: passes all probes, 24/24 on Linux and Windows (round 0.10.6), with the blog, archives, search, RSS and Atom, log-in (a Web Forms postback), the administration, and a post written in the editor (F172 fixed in 0.10.6) and shown on the home page. Impersonation of its own identity made a no-op on .NET; VB captcha project by hand. SyndicationService.asmx's help page is a 500 from the app's own [return: XmlAnyElement] on a non-XmlNode type (as on .NET Framework). Not probed: comments, MetaWeblog, e-mail posting."
 
 # The first request compiles the site, so it gets 120 s. The blog (posts are XML files in content/, no database): the
 # home page with the sample post, its permalink (DasBlog's TitleMapper module rewrites the title URL), the archives,

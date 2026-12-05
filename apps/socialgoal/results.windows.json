@@ -2,27 +2,27 @@
   "id": "socialgoal",
   "stages": {
     "build": {
-      "at": "2026-12-04T08:53:40+00:00",
+      "at": "2026-12-05T11:19:18+00:00",
       "error_count": 0,
       "errors": [],
       "log": "apps\\socialgoal\\logs.windows\\build.log",
-      "seconds": 45,
+      "seconds": 41,
       "status": "pass",
       "summary": null,
-      "webforcore": "packages 0.10.5"
+      "webforcore": "packages 0.10.6"
     },
     "fetch": {
-      "at": "2026-12-04T08:52:55+00:00",
+      "at": "2026-12-05T11:18:36+00:00",
       "commit": "42cfdb48c5a450793c19c0503ea0ce786eb8e46a",
       "overlay": true,
       "status": "pass"
     },
     "setup": {
-      "at": "2026-12-04T08:53:57+00:00",
+      "at": "2026-12-05T11:19:35+00:00",
       "created": [
         "SocialGoal"
       ],
-      "date": "2026-12-04",
+      "date": "2026-12-05",
       "status": "pass",
       "steps": [
         {
@@ -39,142 +39,142 @@
       "summary": "2/2 steps"
     },
     "smoke": {
-      "at": "2026-12-04T08:54:09+00:00",
+      "at": "2026-12-05T11:19:47+00:00",
       "checks": [
         {
-          "ms": 15,
+          "ms": 17,
           "ok": true,
           "path": "/",
           "status": 302
         },
         {
-          "ms": 1127,
+          "ms": 1083,
           "ok": true,
           "path": "/Account/Login",
           "status": 200
         },
         {
-          "ms": 27,
+          "ms": 28,
           "ok": true,
           "path": "/Content/bootstrap.css",
           "status": 200
         },
         {
-          "ms": 12,
+          "ms": 13,
           "ok": true,
           "path": "/Account/Login",
           "status": 200
         },
         {
           "method": "POST",
-          "ms": 1211,
+          "ms": 1099,
           "ok": true,
           "path": "/Account/Login",
           "status": 200
         },
         {
           "method": "POST",
-          "ms": 76,
+          "ms": 74,
           "ok": true,
           "path": "/Account/Login",
           "status": 302
         },
         {
-          "ms": 1005,
+          "ms": 1030,
           "ok": true,
           "path": "/",
           "status": 200
         },
         {
-          "ms": 2097,
+          "ms": 2148,
           "ok": true,
           "path": "/Goal/Create",
           "status": 200
         },
         {
           "method": "POST",
-          "ms": 121,
+          "ms": 128,
           "ok": true,
           "path": "/Goal/Create",
           "status": 302
         },
         {
-          "ms": 1753,
+          "ms": 2074,
           "ok": true,
           "path": "/Goal/Index/{goal}",
           "status": 200
         },
         {
-          "ms": 1048,
+          "ms": 1179,
           "ok": true,
           "path": "/Goal/Edit/{goal}",
           "status": 200
         },
         {
           "method": "POST",
-          "ms": 37,
+          "ms": 38,
           "ok": true,
           "path": "/Goal/Edit",
           "status": 302
         },
         {
-          "ms": 18,
+          "ms": 22,
           "ok": true,
           "path": "/Goal/Index/{goal}",
           "status": 200
         },
         {
           "method": "POST",
-          "ms": 243,
+          "ms": 301,
           "ok": true,
           "path": "/Search/SearchAll",
           "status": 200
         },
         {
           "method": "POST",
-          "ms": 22,
+          "ms": 27,
           "ok": true,
           "path": "/Goal/Delete/{goal}",
           "status": 302
         },
         {
-          "ms": 9,
+          "ms": 11,
           "ok": true,
           "path": "/Goal/Index/{goal}",
           "status": 404
         },
         {
-          "ms": 9,
+          "ms": 12,
           "ok": true,
           "path": "/Account/LogOff",
           "status": 302
         },
         {
-          "ms": 5,
+          "ms": 7,
           "ok": true,
           "path": "/web.config",
           "status": 404
         },
         {
-          "ms": 2,
+          "ms": 3,
           "ok": true,
           "path": "/App_Data/",
           "status": 404
         },
         {
-          "ms": 1,
+          "ms": 2,
           "ok": true,
           "path": "/Global.asax.cs",
           "status": 404
         },
         {
-          "ms": 1,
+          "ms": 2,
           "ok": true,
           "path": "/obj/",
           "status": 404
         },
         {
-          "ms": 1,
+          "ms": 2,
           "ok": true,
           "path": "/packages.config",
           "status": 404
@@ -186,7 +186,7 @@
           "status": 404
         },
         {
-          "ms": 1,
+          "ms": 2,
           "ok": true,
           "path": "/bin_dotnet/webforcore-host/webforcore-host.dll",
           "status": 404

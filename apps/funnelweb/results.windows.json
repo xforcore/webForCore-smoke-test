@@ -2,27 +2,27 @@
   "id": "funnelweb",
   "stages": {
     "build": {
-      "at": "2026-12-04T08:47:34+00:00",
+      "at": "2026-12-05T11:12:42+00:00",
       "error_count": 0,
       "errors": [],
       "log": "apps\\funnelweb\\logs.windows\\build.log",
-      "seconds": 37,
+      "seconds": 71,
       "status": "pass",
       "summary": null,
-      "webforcore": "packages 0.10.5"
+      "webforcore": "packages 0.10.6"
     },
     "fetch": {
-      "at": "2026-12-04T08:46:57+00:00",
+      "at": "2026-12-05T11:11:30+00:00",
       "commit": "32f561e9bf991c141edd485905a6212ba194bd91",
       "overlay": true,
       "status": "pass"
     },
     "setup": {
-      "at": "2026-12-04T08:47:48+00:00",
+      "at": "2026-12-05T11:12:55+00:00",
       "created": [
         "FunnelWeb"
       ],
-      "date": "2026-12-04",
+      "date": "2026-12-05",
       "status": "pass",
       "steps": [
         {
@@ -44,7 +44,7 @@
       "summary": "3/3 steps"
     },
     "smoke": {
-      "at": "2026-12-04T08:47:55+00:00",
+      "at": "2026-12-05T11:13:03+00:00",
       "checks": [
         {
           "expected_text": "My FunnelWeb Site",
@@ -97,7 +97,7 @@
           "title": "The following types may not be used as proxies:<br>FunnelWeb.Model.Authentication.Role: method MemberwiseClone should be 'public/protected virtual' or 'protected internal virtual'<br>FunnelWeb.Model.Authentication.User: method MemberwiseClone should be 'public/protected virtual' or 'protected intern"
         },
         {
-          "ms": 3294,
+          "ms": 3336,
           "ok": true,
           "path": "/admin/login",
           "status": 200
@@ -109,14 +109,14 @@
           "status": 302
         },
         {
-          "ms": 23,
+          "ms": 24,
           "ok": true,
           "path": "/Content/Images/external.png",
           "status": 200
         },
         {
           "method": "POST",
-          "ms": 41,
+          "ms": 42,
           "ok": false,
           "path": "/admin/login",
           "stack": [
@@ -194,7 +194,7 @@
           "status": 302
         },
         {
-          "ms": 10,
+          "ms": 9,
           "ok": true,
           "path": "/web.config",
           "status": 404
@@ -218,13 +218,13 @@
           "status": 404
         },
         {
-          "ms": 2,
+          "ms": 4,
           "ok": true,
           "path": "/packages.config",
           "status": 404
         },
         {
-          "ms": 2,
+          "ms": 3,
           "ok": true,
           "path": "/bin_dotnet/FunnelWeb.Web.dll",
           "status": 404

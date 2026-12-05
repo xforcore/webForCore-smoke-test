@@ -24,27 +24,27 @@
       ]
     },
     "build": {
-      "at": "2026-12-04T08:42:41+00:00",
+      "at": "2026-12-05T11:11:03+00:00",
       "error_count": 0,
       "errors": [],
       "log": "apps/funnelweb/logs/build.log",
       "seconds": 18,
       "status": "pass",
       "summary": null,
-      "webforcore": "packages 0.10.5"
+      "webforcore": "packages 0.10.6"
     },
     "fetch": {
-      "at": "2026-12-04T08:42:23+00:00",
+      "at": "2026-12-05T11:10:45+00:00",
       "commit": "32f561e9bf991c141edd485905a6212ba194bd91",
       "overlay": true,
       "status": "pass"
     },
     "setup": {
-      "at": "2026-12-04T08:42:55+00:00",
+      "at": "2026-12-05T11:11:15+00:00",
       "created": [
         "FunnelWeb"
       ],
-      "date": "2026-12-04",
+      "date": "2026-12-05",
       "status": "pass",
       "steps": [
         {
@@ -66,11 +66,11 @@
       "summary": "3/3 steps"
     },
     "smoke": {
-      "at": "2026-12-04T08:43:00+00:00",
+      "at": "2026-12-05T11:11:21+00:00",
       "checks": [
         {
           "expected_text": "My FunnelWeb Site",
-          "ms": 42,
+          "ms": 50,
           "ok": false,
           "path": "/",
           "stack": [
@@ -119,26 +119,26 @@
           "title": "The following types may not be used as proxies:<br>FunnelWeb.Model.Authentication.Role: method MemberwiseClone should be 'public/protected virtual' or 'protected internal virtual'<br>FunnelWeb.Model.Authentication.User: method MemberwiseClone should be 'public/protected virtual' or 'protected intern"
         },
         {
-          "ms": 1373,
+          "ms": 1819,
           "ok": true,
           "path": "/admin/login",
           "status": 200
         },
         {
-          "ms": 12,
+          "ms": 13,
           "ok": true,
           "path": "/admin/install",
           "status": 302
         },
         {
-          "ms": 17,
+          "ms": 19,
           "ok": true,
           "path": "/Content/Images/external.png",
           "status": 200
         },
         {
           "method": "POST",
-          "ms": 32,
+          "ms": 38,
           "ok": false,
           "path": "/admin/login",
           "stack": [
@@ -188,7 +188,7 @@
         },
         {
           "expected_text": "Your database is up to date. No install is necessary.",
-          "ms": 14,
+          "ms": 16,
           "ok": false,
           "path": "/admin/install",
           "status": 302,
@@ -197,14 +197,14 @@
         {
           "expected_text": "The upgrade completed successfully. 0 scripts were run.",
           "method": "POST",
-          "ms": 4,
+          "ms": 5,
           "ok": false,
           "path": "/admin/install/upgrade",
           "status": 302,
           "title": "Object moved"
         },
         {
-          "ms": 14,
+          "ms": 17,
           "ok": true,
           "path": "/admin/logout",
           "status": 302
@@ -216,7 +216,7 @@
           "status": 302
         },
         {
-          "ms": 7,
+          "ms": 8,
           "ok": true,
           "path": "/web.config",
           "status": 404
@@ -228,13 +228,13 @@
           "status": 404
         },
         {
-          "ms": 1,
+          "ms": 2,
           "ok": true,
           "path": "/Global.asax.cs",
           "status": 404
         },
         {
-          "ms": 1,
+          "ms": 2,
           "ok": true,
           "path": "/obj/",
           "status": 404
@@ -252,7 +252,7 @@
           "status": 404
         },
         {
-          "ms": 1,
+          "ms": 2,
           "ok": true,
           "path": "/bin_dotnet/webforcore-host/webforcore-host.dll",
           "status": 404

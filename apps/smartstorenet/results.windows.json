@@ -2,23 +2,23 @@
   "id": "smartstorenet",
   "stages": {
     "build": {
-      "at": "2026-12-05T00:45:55+00:00",
+      "at": "2026-12-05T11:19:24+00:00",
       "error_count": 0,
       "errors": [],
       "log": "apps\\smartstorenet\\logs.windows\\build.log",
-      "seconds": 81,
+      "seconds": 97,
       "status": "pass",
       "summary": null,
-      "webforcore": "packages 0.10.5"
+      "webforcore": "packages 0.10.6"
     },
     "fetch": {
-      "at": "2026-12-05T00:44:33+00:00",
+      "at": "2026-12-05T11:17:46+00:00",
       "commit": "b6520754a3793da1bd4157589459b6cac7f2ef8c",
       "overlay": true,
       "status": "pass"
     },
     "setup": {
-      "at": "2026-12-05T00:46:42+00:00",
+      "at": "2026-12-05T11:20:23+00:00",
       "created": [
         "smartstore"
       ],
@@ -50,154 +50,160 @@
       "summary": "4/4 steps"
     },
     "smoke": {
-      "at": "2026-12-05T00:47:10+00:00",
+      "at": "2026-12-05T11:21:01+00:00",
       "checks": [
         {
-          "ms": 178,
+          "ms": 197,
           "ok": true,
           "path": "/",
           "status": 200
         },
         {
-          "ms": 1467,
+          "ms": 2039,
           "ok": true,
           "path": "/apple",
           "status": 200
         },
         {
-          "ms": 1779,
+          "ms": 2467,
           "ok": true,
           "path": "/charles-eames-lounge-chair-1956",
           "status": 200
         },
         {
-          "ms": 405,
+          "ms": 485,
           "ok": true,
           "path": "/search?q=chair",
           "status": 200
         },
         {
-          "ms": 759,
+          "ms": 929,
           "ok": true,
           "path": "/blog",
           "status": 200
         },
         {
-          "ms": 632,
+          "ms": 965,
           "ok": true,
           "path": "/boards",
           "status": 200
         },
         {
-          "ms": 674,
+          "ms": 811,
           "ok": true,
           "path": "/login",
           "status": 200
         },
         {
-          "ms": 107,
+          "ms": 145,
           "ok": true,
           "path": "/register",
           "status": 200
         },
         {
-          "ms": 80,
+          "ms": 101,
           "ok": true,
           "path": "/contactus",
           "status": 200
         },
         {
-          "ms": 284,
+          "ms": 355,
           "ok": true,
           "path": "/Themes/Flex/Content/theme.scss",
           "status": 200
         },
         {
-          "ms": 15,
+          "ms": 18,
           "ok": true,
           "path": "/Content/vendors/jquery/jquery-3.4.1.js",
           "status": 200
         },
         {
-          "ms": 28,
+          "ms": 35,
           "ok": true,
           "path": "/admin",
           "status": 302
         },
         {
           "method": "POST",
-          "ms": 130,
+          "ms": 161,
           "ok": true,
           "path": "/cart/addproductsimple/24?forceredirection=False",
           "status": 200
         },
         {
-          "ms": 660,
+          "ms": 794,
           "ok": true,
           "path": "/cart",
           "status": 200
         },
         {
           "method": "POST",
-          "ms": 39,
+          "ms": 47,
           "ok": true,
           "path": "/shoppingcart/deletecartitem?cartItemId={item}",
           "status": 200
         },
         {
-          "ms": 31,
+          "ms": 44,
           "ok": true,
           "path": "/cart",
           "status": 200
         },
         {
           "method": "POST",
-          "ms": 45,
+          "ms": 55,
           "ok": true,
           "path": "/login",
           "status": 302
         },
         {
-          "ms": 302,
+          "ms": 416,
           "ok": true,
           "path": "/customer/info",
           "status": 200
         },
         {
-          "ms": 6894,
+          "ms": 7250,
           "ok": true,
           "path": "/admin",
           "status": 200
         },
         {
-          "ms": 1207,
+          "ms": 1464,
           "ok": true,
           "path": "/admin/product/list",
           "status": 200
         },
         {
           "method": "POST",
-          "ms": 78,
+          "ms": 115,
           "ok": true,
           "path": "/admin/product/ProductList",
           "status": 200
         },
         {
-          "ms": 1176,
+          "ms": 1501,
           "ok": true,
           "path": "/admin/category/create",
           "status": 200
         },
         {
           "method": "POST",
-          "ms": 133,
+          "ms": 188,
           "ok": true,
           "path": "/admin/category/create",
           "status": 302
         },
         {
+          "ms": 311,
+          "ok": true,
+          "path": "/admin/common/systeminfo",
+          "status": 200
+        },
+        {
           "method": "POST",
-          "ms": 46,
+          "ms": 35,
           "ok": true,
           "path": "/admin/category/List",
           "status": 200
@@ -215,7 +221,7 @@
           "status": 302
         },
         {
-          "ms": 5,
+          "ms": 6,
           "ok": true,
           "path": "/web.config",
           "status": 404
@@ -259,7 +265,7 @@
       ],
       "log": "apps\\smartstorenet\\logs.windows\\server.log",
       "status": "pass",
-      "summary": "33/33 probes"
+      "summary": "34/34 probes"
     }
   }
 }

@@ -2,26 +2,26 @@
   "id": "aspnetdocs-wingtip-toys",
   "stages": {
     "build": {
-      "at": "2026-12-04T08:46:45+00:00",
+      "at": "2026-12-05T11:13:34+00:00",
       "error_count": 0,
       "errors": [],
       "log": "apps\\aspnetdocs-wingtip-toys\\logs.windows\\build.log",
       "seconds": 25,
       "status": "pass",
       "summary": null,
-      "webforcore": "packages 0.10.5"
+      "webforcore": "packages 0.10.6"
     },
     "fetch": {
-      "at": "2026-12-04T08:46:19+00:00",
+      "at": "2026-12-05T11:13:09+00:00",
       "commit": "e0c91fbfb40567858d48eb5cad5a7183d1e3a482",
       "overlay": true,
       "status": "pass"
     },
     "smoke": {
-      "at": "2026-12-04T08:47:22+00:00",
+      "at": "2026-12-05T11:14:13+00:00",
       "checks": [
         {
-          "ms": 19,
+          "ms": 20,
           "ok": true,
           "path": "/",
           "status": 200
@@ -33,7 +33,7 @@
           "status": 200
         },
         {
-          "ms": 47,
+          "ms": 48,
           "ok": true,
           "path": "/Category/Planes",
           "status": 200
@@ -45,31 +45,31 @@
           "status": 200
         },
         {
-          "ms": 18,
+          "ms": 25,
           "ok": true,
           "path": "/ProductDetails?productID=2",
           "status": 200
         },
         {
-          "ms": 60,
+          "ms": 62,
           "ok": true,
           "path": "/ShoppingCart",
           "status": 200
         },
         {
-          "ms": 33,
+          "ms": 34,
           "ok": true,
           "path": "/AddToCart?productID=1",
           "status": 302
         },
         {
-          "ms": 75,
+          "ms": 71,
           "ok": true,
           "path": "/ShoppingCart",
           "status": 200
         },
         {
-          "ms": 1208,
+          "ms": 1228,
           "ok": true,
           "path": "/Account/Login",
           "status": 200
@@ -81,70 +81,70 @@
           "status": 200
         },
         {
-          "ms": 17,
+          "ms": 11,
           "ok": true,
           "path": "/About",
           "status": 200
         },
         {
-          "ms": 17,
+          "ms": 20,
           "ok": true,
           "path": "/Content/Site.css",
           "status": 200
         },
         {
-          "ms": 16,
+          "ms": 17,
           "ok": true,
           "path": "/Admin/AdminPage",
           "status": 302
         },
         {
-          "ms": 25,
+          "ms": 20,
           "ok": true,
           "path": "/elmah.axd",
           "status": 200
         },
         {
-          "ms": 10,
+          "ms": 11,
           "ok": true,
           "path": "/AddToCart?productID=2",
           "status": 302
         },
         {
-          "ms": 10,
+          "ms": 9,
           "ok": true,
           "path": "/ShoppingCart",
           "status": 200
         },
         {
           "method": "POST",
-          "ms": 67,
+          "ms": 72,
           "ok": true,
           "path": "/ShoppingCart",
           "status": 200
         },
         {
-          "ms": 7,
+          "ms": 8,
           "ok": true,
           "path": "/Account/Login",
           "status": 200
         },
         {
           "method": "POST",
-          "ms": 27,
+          "ms": 31,
           "ok": true,
           "path": "/Account/Login",
           "status": 200
         },
         {
-          "ms": 6,
+          "ms": 8,
           "ok": true,
           "path": "/Account/Login",
           "status": 200
         },
         {
           "method": "POST",
-          "ms": 63,
+          "ms": 66,
           "ok": true,
           "path": "/Account/Login",
           "status": 302
@@ -157,7 +157,7 @@
         },
         {
           "method": "POST",
-          "ms": 15,
+          "ms": 16,
           "ok": true,
           "path": "/Admin/AdminPage",
           "status": 302
@@ -182,25 +182,25 @@
         },
         {
           "method": "POST",
-          "ms": 14,
+          "ms": 13,
           "ok": true,
           "path": "/Admin/AdminPage",
           "status": 302
         },
         {
-          "ms": 8,
+          "ms": 6,
           "ok": true,
           "path": "/Admin/AdminPage?ProductAction=remove",
           "status": 200
         },
         {
-          "ms": 8,
+          "ms": 7,
           "ok": true,
           "path": "/ProductList",
           "status": 200
         },
         {
-          "ms": 6,
+          "ms": 5,
           "ok": true,
           "path": "/About",
           "status": 200
@@ -243,7 +243,7 @@
           "status": 404
         },
         {
-          "ms": 2,
+          "ms": 1,
           "ok": true,
           "path": "/packages.config",
           "status": 404

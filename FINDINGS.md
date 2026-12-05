@@ -201,9 +201,9 @@ Repro sites are small enough to paste: a `Program.cs` as in
 | [F169](#f169) | `HttpResponse.ClientDisconnectedToken` throws `PlatformNotSupportedException` (an integrated-pipeline API): ASP.NET Boilerplate passes it to every EF query, so logging in fails (fixed in 0.10.5) | webForCore bug | abp-mvc5-template | [#252](https://github.com/xforcore/webForCore/issues/252) |
 | [F170](#f170) | NHibernate 4.x on SQL Server: the guide says to move to 5.1 for the batcher (`SqlClientSqlCommandSet`), but `adonet.factory_class` = `NonBatchingBatcherFactory` keeps 4.x running | guide gap | n2cms | [#254](https://github.com/xforcore/webForCore/issues/254) |
 | [F171](#f171) | A web.config that declares `<section name="uri">` as .NET Framework's machine.config does is a Configuration Error ("already defined") (fixed in 0.10.5) | webForCore bug | dasblog | [#255](https://github.com/xforcore/webForCore/issues/255) |
-| [F172](#f172) | A prebuilt control whose `[Designer(typeof(...))]` derives from System.Design fails page parsing (BasicDatePicker in DasBlog's post editor) | webForCore gap | dasblog | [#257](https://github.com/xforcore/webForCore/issues/257), fixed in [#262](https://github.com/xforcore/webForCore/pull/262) (not merged yet) |
+| [F172](#f172) | A prebuilt control whose `[Designer(typeof(...))]` derives from System.Design fails page parsing (BasicDatePicker in DasBlog's post editor) (fixed in 0.10.6) | webForCore gap | dasblog | [#257](https://github.com/xforcore/webForCore/issues/257), fixed in [#262](https://github.com/xforcore/webForCore/pull/262) (released in 0.10.6) |
 | [F173](#f173) | `licenses.licx` fails the build: .NET's MSBuild has no license compiler (MSB4803) | guide gap | dasblog | [#258](https://github.com/xforcore/webForCore/issues/258) |
-| [F174](#f174) | With webForCore.Compat, a page or view that names `AppDomain` fails to compile at run time (CS0433: the type in both WebFormsForCore.Compat and System.Private.CoreLib) | webForCore bug | smartstorenet | [#260](https://github.com/xforcore/webForCore/issues/260), fixed in [#261](https://github.com/xforcore/webForCore/pull/261) (merged, not released yet) |
+| [F174](#f174) | With webForCore.Compat, a page or view that names `AppDomain` fails to compile at run time (CS0433: the type in both WebFormsForCore.Compat and System.Private.CoreLib) (fixed in 0.10.6) | webForCore bug | smartstorenet | [#260](https://github.com/xforcore/webForCore/issues/260), fixed in [#261](https://github.com/xforcore/webForCore/pull/261) (released in 0.10.6) |
 ---
 
 ## F1
@@ -2806,8 +2806,8 @@ resolve type 'BasicFrame.WebControls.BDPLiteDesigner'" (System.Design 2.0 not fo
   covers an application's own designer classes (#144), which can be removed; a prebuilt control can't be changed.
 - **Cause, confirmed:** `BaseTemplateCodeDomTreeGenerator.BuildBuildMethod` calls
   `TypeDescriptor.GetAttributes(controlType)` (for `PartialCachingAttribute`); .NET's reflection provider builds every
-  attribute and throws for the type. **Fixed** in [#262](https://github.com/xforcore/webForCore/pull/262) (not merged
-  yet): a type description provider for controls leaves out the attributes that can't be built. With it DasBlog's
+  attribute and throws for the type. **Fixed** in [#262](https://github.com/xforcore/webForCore/pull/262) (released
+  in 0.10.6): a type description provider for controls leaves out the attributes that can't be built. With it DasBlog's
   editor saves a post (24/24 on Linux, a local build).
 
 ## F173
@@ -2823,7 +2823,7 @@ Guide gap. Raised as [#258](https://github.com/xforcore/webForCore/issues/258). 
 **With webForCore.Compat, a page, view or App_Code file that names `AppDomain` fails to compile at run time: `CS0433:
 The type 'AppDomain' exists in both 'WebFormsForCore.Compat' and 'System.Private.CoreLib'`.** webForCore bug. Raised as
 [#260](https://github.com/xforcore/webForCore/issues/260), fixed in [#261](https://github.com/xforcore/webForCore/pull/261)
-(merged, not released yet). Found on 0.10.5, on Linux.
+(released in 0.10.6). Found on 0.10.5, on Linux.
 
 - **Apps:** smartstorenet (with webForCore.Compat, F166): the administration's System Information page
   (`Administration/Views/Common/SystemInfo.cshtml`, line 248).
