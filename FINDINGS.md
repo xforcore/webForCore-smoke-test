@@ -204,6 +204,9 @@ Repro sites are small enough to paste: a `Program.cs` as in
 | [F172](#f172) | A prebuilt control whose `[Designer(typeof(...))]` derives from System.Design fails page parsing (BasicDatePicker in DasBlog's post editor) (fixed in 0.10.6) | webForCore gap | dasblog | [#257](https://github.com/xforcore/webForCore/issues/257), fixed in [#262](https://github.com/xforcore/webForCore/pull/262) (released in 0.10.6) |
 | [F173](#f173) | `licenses.licx` fails the build: .NET's MSBuild has no license compiler (MSB4803) | guide gap | dasblog | [#258](https://github.com/xforcore/webForCore/issues/258) |
 | [F174](#f174) | With webForCore.Compat, a page or view that names `AppDomain` fails to compile at run time (CS0433: the type in both WebFormsForCore.Compat and System.Private.CoreLib) (fixed in 0.10.6) | webForCore bug | smartstorenet | [#260](https://github.com/xforcore/webForCore/issues/260), fixed in [#261](https://github.com/xforcore/webForCore/pull/261) (released in 0.10.6) |
+| [F175](#f175) | `Assembly.LoadFile` of an assembly that is already loaded gives a second copy on .NET, whose types the loaded code doesn't take ("Object of type 'X' cannot be converted to type 'X'") | guide gap | aspxcommerce | [#264](https://github.com/xforcore/webForCore/issues/264) |
+| [F176](#f176) | An app that builds paths with `\` and expects `Directory.GetFiles` in name order works on Windows only | app/environment | aspxcommerce | - |
+| [F177](#f177) | The repository lacks the site's `bin`: third-party DLLs, and a class one page uses, aren't in it | app/environment | aspxcommerce | - |
 ---
 
 ## F1
@@ -2310,6 +2313,10 @@ of System.CodeDom's provider (F117).
     `Composite/web.config`): the console's log viewer.
 - **Also:** `System.Configuration.Install` (an `installutil` installer for performance counters) isn't on .NET; the
   overlay leaves that class out (`#if NETFRAMEWORK`), as it isn't used by the site.
+- **Update (webForCore 0.10.6, aspxcommerce):** the same attributes (`[AspNetCompatibilityRequirements]`,
+  `[WebInvoke]`) on classes nothing hosts as services (no `.svc`; the pages construct them: AspxCommerce's PayPal,
+  Moneybookers and Authorize.Net modules, and a controller) don't compile either (`System.ServiceModel.Activation` and
+  `System.ServiceModel.Web` aren't on .NET). Removing them is enough: they did nothing there.
 
 ## F121
 
@@ -2832,3 +2839,45 @@ The type 'AppDomain' exists in both 'WebFormsForCore.Compat' and 'System.Private
 - **Reproduction:** webForCore's compat smoke test (`tools/ci/compat-smoke.sh`) gains `Uses.aspx`, whose inline code uses
   `AppDomain`: a compilation error with the 0.10.5 packages and webForCore.Compat, `System.Private.CoreLib`'s `AppDomain`
   with #261.
+
+## F175
+
+**`Assembly.LoadFile` of an assembly that is already loaded gives a second copy on .NET: "Object of type
+'AspxCommerce.Core.AspxCommonInfo' cannot be converted to type 'AspxCommerce.Core.AspxCommonInfo'".** Guide gap. Raised
+as [#264](https://github.com/xforcore/webForCore/issues/264). Found on 0.10.6, on Linux.
+
+- **Apps:** aspxcommerce: every AJAX call of the store and its administration (JSON posted to its `.ashx` handlers):
+  SageFrame's `ServiceInvoker` finds each parameter's type with
+  `Assembly.LoadFile(type.Assembly.Location).GetType(type.FullName)`.
+- **Why:** on .NET Framework, `LoadFile` of a path already loaded returned the loaded assembly; on .NET it loads the file
+  again, into a load context of its own, so the type differs from the one the method takes. .NET's behaviour, not
+  webForCore's.
+- **Workaround (the overlay):** the type itself (`info.ParameterType`), in `ServiceProcesser.cs` and `Converter.cs`.
+
+## F176
+
+**AspxCommerce builds file paths with `\` and expects `Directory.GetFiles` to list a folder in name order, as Windows
+does.** App/environment (Linux only). Found on 0.10.6.
+
+- **Apps:** aspxcommerce. 205 string literals with `\` in 65 files (the file manager, module and language-pack
+  installers, the module maker, editors, shipping providers). On Linux `\` is a character in a file name, not a
+  separator: the install wizard wrote its backups to folders named `\home\...` in the site, and the Module Maker is a
+  500 (`Could not find a part of the path '.../Modules\Admin'`). The install wizard runs its SQL scripts in the order
+  `GetFiles` lists them, name order on NTFS, the folder's own order on Linux.
+- **The overlay** fixes what the install and the store need, with `/` (a separator on Windows too): the site's folder
+  (`Application.ApplicationMapPath`, which also read `AppDomain`'s `BaseDirectory`: the build output on .NET,
+  MIGRATING.md), the config files' paths and folders, and the scripts sorted by name. The rest is left as it is: on Linux
+  the file manager, installers, module maker and editors that write files aren't expected to work.
+
+## F177
+
+**The repository lacks the site's `bin`.** App/environment. Found on 0.10.6.
+
+- **Apps:** aspxcommerce. The libraries' references point at DLLs that were in `SageFrame/bin` (not committed):
+  ICSharpCode.SharpZipLib 0.85, Ionic.Zip 1.9, DocumentFormat.OpenXml 2.0, iTextSharp 5.1, DotNetOpenAuth, System.Json,
+  GCheckout (Google Checkout, discontinued in 2013). The overlay uses their NuGet packages (SharpZipLib 0.86.0, DotNetZip
+  1.16.0, DocumentFormat.OpenXml 2.20.0, iTextSharp 5.5.13.4, DotNetOpenAuth 3.4.7, System.Json 4.7.1) and leaves the
+  Google Checkout module out.
+- The log-in control (`Login.ascx.cs`) uses `JsonParser.getString`, a class that isn't in the repository at all (it came
+  with one of those DLLs): the page didn't compile. The overlay adds a stand-in from how it's called
+  (`SageFrame.OauthID/JsonParser.cs`), for the Facebook sign-in's user details.

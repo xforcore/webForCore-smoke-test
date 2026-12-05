@@ -4,13 +4,174 @@ name = "AspxCommerce 2.7"
 repo = "https://github.com/AspxCommerce/AspxCommerce2.7"
 ref = "a31386825eddfae439fbf8df42dacb4743900b13"
 site = "SageFrame"
+project = "SageFrame/SageFrame.csproj"
 kinds = ["webforms"]
 licence = "MIT"
 status = "verified"
-notes = "Verified 2026-12-05: MIT; last commit 2015 (pinned). SageFrame/ is a Web Site Project (the solution's {E24C65DC} entry, no .csproj; CodeFile= pages), with ~20 class library projects (AspxCommerce.*, SageFrame.*). Web Forms e-commerce on .NET 4.5.1."
+# The install writes the connection string, the version and their backups; the store bundles its scripts and
+# stylesheets into Optimized/; webForCore writes App_Data/machine.config.
+generated = ["SageFrame/connectionstring.config", "SageFrame/version.config", "SageFrame/Config/**", "SageFrame/Optimized/**", "SageFrame/App_Data/machine.config"]
+notes = "webForCore 0.10.6: 24/24 on Linux from a clean checkout (Windows: CI). SageFrame/ is a Web Site Project: a stand-in .NET Framework project for convert.cs, then the guide's SDK project; 48 libraries. Install wizard in setup (7 steps, its AJAX timer as postbacks). The cart through its JSON handlers (F175: Assembly.LoadFile, guide gap #264), log-in and the administration. Missing bin DLLs as NuGet packages (F177); Windows paths fixed for the install only (F176)."
 
-# The first request compiles the site, so it gets 120 s.
-# [[probes]]
-# path = "/"
-# status = 200
-# contains = ""
+# The install wizard (an empty database, its sample store): the connection and template posted, then the wizard's
+# AJAX timer, one tick per step (posted as full postbacks with the view state and the connection the step before
+# answered): the scripts' list, each of the four scripts (the sample data's 4-smoketest.sql last), then the
+# connection string and version saved and a redirect to the store.
+[setup]
+databases = ["AspxCommerce"]
+
+[[setup.steps]]
+post = "/Install/InstallWizard.aspx"
+button = "btnInstall"
+value = "Install"
+fields = { txtServer = "127.0.0.1,14330", txtUserId = "sa", txtPassword = "Smoke_test_1234", txtExistingDatabaseName = "AspxCommerce", "rptrTemplateList$ctl00$SelectTemplate" = "chkIsActive" }
+timeout = 600
+capture = { vs = 'id="__VIEWSTATE" value="([^"]*)"', gen = 'id="__VIEWSTATEGENERATOR" value="([^"]*)"', conn = 'id="hdnConnectionStringForAll" value="([^"]*)"' }
+
+[[setup.steps]]
+post = "/Install/InstallWizard.aspx"
+fields = { "__VIEWSTATE" = "{vs}", "__VIEWSTATEGENERATOR" = "{gen}", "__EVENTTARGET" = "UpdateTimer", "__EVENTARGUMENT" = "", "hdnConnectionStringForAll" = "{conn}" }
+contains = "Started running Sql Script"
+timeout = 600
+capture = { vs = 'id="__VIEWSTATE" value="([^"]*)"', gen = 'id="__VIEWSTATEGENERATOR" value="([^"]*)"', conn = 'id="hdnConnectionStringForAll" value="([^"]*)"' }
+
+[[setup.steps]]
+post = "/Install/InstallWizard.aspx"
+fields = { "__VIEWSTATE" = "{vs}", "__VIEWSTATEGENERATOR" = "{gen}", "__EVENTTARGET" = "UpdateTimer", "__EVENTARGUMENT" = "", "hdnConnectionStringForAll" = "{conn}" }
+contains = "1-2.7.sql Script run"
+timeout = 600
+capture = { vs = 'id="__VIEWSTATE" value="([^"]*)"', gen = 'id="__VIEWSTATEGENERATOR" value="([^"]*)"', conn = 'id="hdnConnectionStringForAll" value="([^"]*)"' }
+
+[[setup.steps]]
+post = "/Install/InstallWizard.aspx"
+fields = { "__VIEWSTATE" = "{vs}", "__VIEWSTATEGENERATOR" = "{gen}", "__EVENTTARGET" = "UpdateTimer", "__EVENTARGUMENT" = "", "hdnConnectionStringForAll" = "{conn}" }
+contains = "2-2.7.sql Script run"
+timeout = 600
+capture = { vs = 'id="__VIEWSTATE" value="([^"]*)"', gen = 'id="__VIEWSTATEGENERATOR" value="([^"]*)"', conn = 'id="hdnConnectionStringForAll" value="([^"]*)"' }
+
+[[setup.steps]]
+post = "/Install/InstallWizard.aspx"
+fields = { "__VIEWSTATE" = "{vs}", "__VIEWSTATEGENERATOR" = "{gen}", "__EVENTTARGET" = "UpdateTimer", "__EVENTARGUMENT" = "", "hdnConnectionStringForAll" = "{conn}" }
+contains = "3-2.7.sql Script run"
+timeout = 600
+capture = { vs = 'id="__VIEWSTATE" value="([^"]*)"', gen = 'id="__VIEWSTATEGENERATOR" value="([^"]*)"', conn = 'id="hdnConnectionStringForAll" value="([^"]*)"' }
+
+[[setup.steps]]
+post = "/Install/InstallWizard.aspx"
+fields = { "__VIEWSTATE" = "{vs}", "__VIEWSTATEGENERATOR" = "{gen}", "__EVENTTARGET" = "UpdateTimer", "__EVENTARGUMENT" = "", "hdnConnectionStringForAll" = "{conn}" }
+contains = "4-smoketest.sql Script run"
+timeout = 600
+capture = { vs = 'id="__VIEWSTATE" value="([^"]*)"', gen = 'id="__VIEWSTATEGENERATOR" value="([^"]*)"', conn = 'id="hdnConnectionStringForAll" value="([^"]*)"' }
+
+[[setup.steps]]
+post = "/Install/InstallWizard.aspx"
+fields = { "__VIEWSTATE" = "{vs}", "__VIEWSTATEGENERATOR" = "{gen}", "__EVENTTARGET" = "UpdateTimer", "__EVENTARGUMENT" = "", "hdnConnectionStringForAll" = "{conn}" }
+contains = "/brand/Dell.aspx"
+timeout = 600
+
+# The first request compiles the site, so it gets 120 s. The store: the home page and its brands, a brand's page, a
+# product's page (its name in the page's script; the sample products are active through the smoke test's
+# 4-smoketest.sql), search, a stylesheet's script, and SignalR's hub proxies (the store's real-time hub).
+[[probes]]
+path = "/Default.aspx"
+contains = "/brand/Dell.aspx"
+timeout = 300
+
+[[probes]]
+path = "/Brands.aspx"
+contains = "id=\"allBrandRssImg\""
+
+[[probes]]
+path = "/brand/Dell.aspx"
+contains = "brandName = \"Dell\""
+
+[[probes]]
+path = "/search/simplesearch.aspx?cid=0&q=Ray"
+contains = "id=\"divShowSimpleSearchResult\""
+
+[[probes]]
+path = "/js/json2.js"
+contains = "http://www.JSON.org/json2.js"
+
+[[probes]]
+path = "/signalr/hubs"
+contains = "proxies['_aspxrthub']"
+
+# Verbs: the store's AJAX layer, JSON posted to its .ashx handlers (ServiceInvoker): a product's page (its session code
+# and the handlers' security token), the product added to the cart, the cart read back with it (the core handler
+# wants jQuery's X-Requested-With and the page's ASPX-TOKEN), the item deleted, and the cart read back empty.
+[[probes]]
+path = "/item/RBA.aspx"
+cookies = true
+contains = "itemNamePageBehind = \"Ray-Ban Aviator\""
+capture = { session = "sessionCode='([^']+)'", token = "[^A-Za-z]token='([^']+)'" }
+
+[[probes]]
+path = "/Modules/AspxCommerce/AspxCommerceServices/AspxCommonHandler.ashx/AddItemstoCart"
+method = "POST"
+cookies = true
+json = { itemID = 2, itemPrice = 250, itemQuantity = 1, aspxCommonObj = { StoreID = 1, PortalID = 1, UserName = "anonymoususer", CultureName = "en-US", SessionCode = "{session}", CustomerID = 0 } }
+contains = "{\"d\":0}"
+
+[[probes]]
+path = "/Modules/AspxCommerce/AspxCommerceServices/AspxCoreHandler.ashx/GetCartDetails"
+method = "POST"
+cookies = true
+headers = { X-Requested-With = "XMLHttpRequest", ASPX-TOKEN = "{token}" }
+json = { aspxCommonObj = { StoreID = 1, PortalID = 1, UserName = "anonymoususer", CultureName = "en-US", SessionCode = "{session}", CustomerID = 0 } }
+contains = "\"ItemName\":\"Ray-Ban Aviator\""
+capture = { cart = '"CartID":(\d+)', cartitem = '"CartItemID":(\d+)' }
+
+[[probes]]
+path = "/Modules/AspxCommerce/AspxCommerceServices/AspxCoreHandler.ashx/DeleteCartItem"
+method = "POST"
+cookies = true
+headers = { X-Requested-With = "XMLHttpRequest", ASPX-TOKEN = "{token}" }
+body = '{"cartID":{cart},"cartItemID":{cartitem},"aspxCommonObj":{"StoreID":1,"PortalID":1,"UserName":"anonymoususer","CultureName":"en-US","SessionCode":"{session}","CustomerID":0}}'
+content_type = "application/json; charset=utf-8"
+contains = "{\"d\":\"\"}"
+
+[[probes]]
+path = "/Modules/AspxCommerce/AspxCommerceServices/AspxCoreHandler.ashx/GetCartDetails"
+method = "POST"
+cookies = true
+headers = { X-Requested-With = "XMLHttpRequest", ASPX-TOKEN = "{token}" }
+json = { aspxCommonObj = { StoreID = 1, PortalID = 1, UserName = "anonymoususer", CultureName = "en-US", SessionCode = "{session}", CustomerID = 0 } }
+contains = "{\"d\":[]}"
+
+# The administration: anonymous visitors are sent to log in; the admin logs in (the Login control's postback with its
+# view state; admin/admin, the sample data's), and sees the dashboard, the users, the store settings and the
+# catalogue's items.
+[[probes]]
+path = "/Admin/Admin.aspx"
+status = 302
+absent = "Server Error"
+
+[[probes]]
+path = "/sf/sfLogin.aspx"
+cookies = true
+contains = "id=\"ctl14_LoginButton\""
+capture = { viewstate = 'id="__VIEWSTATE" value="([^"]*)"', generator = 'id="__VIEWSTATEGENERATOR" value="([^"]*)"' }
+
+[[probes]]
+path = "/sf/sfLogin.aspx"
+method = "POST"
+cookies = true
+status = 302
+form = { "__VIEWSTATE" = "{viewstate}", "__VIEWSTATEGENERATOR" = "{generator}", "ctl14$UserName" = "admin", "ctl14$Password" = "admin", "ctl14$LoginButton" = "Sign In" }
+
+[[probes]]
+path = "/Admin/Admin.aspx"
+cookies = true
+contains = "/Admin/AspxCommerce/Administration/Store-Settings.aspx"
+
+[[probes]]
+path = "/Admin/Users.aspx"
+cookies = true
+contains = "superuser"
+
+[[probes]]
+path = "/Admin/AspxCommerce/Administration/Store-Settings.aspx"
+cookies = true
+contains = "id=\"btnSaveStoreSettings\""
+
