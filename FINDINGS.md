@@ -203,7 +203,7 @@ Repro sites are small enough to paste: a `Program.cs` as in
 | [F171](#f171) | A web.config that declares `<section name="uri">` as .NET Framework's machine.config does is a Configuration Error ("already defined") (fixed in 0.10.5) | webForCore bug | dasblog | [#255](https://github.com/xforcore/webForCore/issues/255) |
 | [F172](#f172) | A prebuilt control whose `[Designer(typeof(...))]` derives from System.Design fails page parsing (BasicDatePicker in DasBlog's post editor) | webForCore gap | dasblog | [#257](https://github.com/xforcore/webForCore/issues/257) |
 | [F173](#f173) | `licenses.licx` fails the build: .NET's MSBuild has no license compiler (MSB4803) | guide gap | dasblog | [#258](https://github.com/xforcore/webForCore/issues/258) |
-| [F174](#f174) | With webForCore.Compat, a page or view that names `AppDomain` fails to compile at run time (CS0433: the type in both WebFormsForCore.Compat and System.Private.CoreLib) | webForCore bug | smartstorenet | [#260](https://github.com/xforcore/webForCore/issues/260), fixed in [#261](https://github.com/xforcore/webForCore/pull/261) (not merged yet) |
+| [F174](#f174) | With webForCore.Compat, a page or view that names `AppDomain` fails to compile at run time (CS0433: the type in both WebFormsForCore.Compat and System.Private.CoreLib) | webForCore bug | smartstorenet | [#260](https://github.com/xforcore/webForCore/issues/260), fixed in [#261](https://github.com/xforcore/webForCore/pull/261) (merged, not released yet) |
 ---
 
 ## F1
@@ -2705,7 +2705,7 @@ App/environment (the library's, the same kind as Castle.Core 3's in F100; webFor
   3 and NHibernate 4 only; Telerik.Web.Mvc could join the list, but there is no newer version to point to.
 - **Works with webForCore.Compat (0.10.5)**, the optional package that gives .NET Framework DLLs `AppDomain`'s removed
   members: with it the administration works on Linux, its dashboard, lists, Telerik grids' AJAX data and forms (a
-  category created), 33/33 with the probes added for it. Its System Information page then fails to compile (F174).
+  category created), 33/33 on Linux and Windows with the probes added for it (CI run 47456056462). Its System Information page then fails to compile (F174).
 
 ## F167
 
@@ -2818,7 +2818,7 @@ Guide gap. Raised as [#258](https://github.com/xforcore/webForCore/issues/258). 
 **With webForCore.Compat, a page, view or App_Code file that names `AppDomain` fails to compile at run time: `CS0433:
 The type 'AppDomain' exists in both 'WebFormsForCore.Compat' and 'System.Private.CoreLib'`.** webForCore bug. Raised as
 [#260](https://github.com/xforcore/webForCore/issues/260), fixed in [#261](https://github.com/xforcore/webForCore/pull/261)
-(not merged yet). Found on 0.10.5, on Linux.
+(merged, not released yet). Found on 0.10.5, on Linux.
 
 - **Apps:** smartstorenet (with webForCore.Compat, F166): the administration's System Information page
   (`Administration/Views/Common/SystemInfo.cshtml`, line 248).

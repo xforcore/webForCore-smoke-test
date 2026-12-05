@@ -1,7 +1,7 @@
 # SmartStoreNET: migration notes
 
-Status: blocked by [F174](../../FINDINGS.md#f174) (webForCore#260, fixed in #261, not released): with webForCore.Compat
-the administration works (F166 resolved), 33/33 on Linux with webForCore 0.10.5, but its System Information page fails
+Status: blocked by [F174](../../FINDINGS.md#f174) (webForCore#260, fixed in #261, merged, not released): with webForCore.Compat
+the administration works (F166 resolved), 33/33 on Linux and Windows with webForCore 0.10.5 (CI run 47456056462), but its System Information page fails
 to compile. Nine of its twelve plugins aren't migrated. Source:
 https://github.com/smartstore/SmartStoreNET at `b6520754` (the head of the default branch, `4.x`: 4.2.x, the last
 release line on .NET Framework before Smartstore moved to ASP.NET Core). GPL-3.0. The web project
@@ -157,6 +157,7 @@ From the assessment, not reached yet:
   manufacturers, catalog settings, plugins, stores, topics, blog, news, forums, languages, currencies, scheduled tasks
   and the log render, and the orders and customers grids return their data. The System Information page fails to
   compile (F174, not probed); with #261's packages (a local 0.10.5.1 build) it renders.
+- **CI (run 47456056462):** 33/33 on Linux and on Windows, setup 4/4 on both.
 
 ## webForCore.Compat (F166)
 
@@ -168,7 +169,7 @@ administration page renders. No other change.
 ## Open problems
 
 - [F174](../../FINDINGS.md#f174) (webForCore bug, #260): with webForCore.Compat, the System Information page fails to
-  compile; fixed in #261, not released.
+  compile; fixed in #261 (merged), not released.
 - [F166](../../FINDINGS.md#f166) (app/environment): Telerik.Web.Mvc calls `AppDomain.DefineDynamicAssembly`; resolved
   with webForCore.Compat 0.10.5.
 - Nine plugins not migrated (above).
