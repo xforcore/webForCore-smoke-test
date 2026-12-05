@@ -1199,8 +1199,9 @@ sealed class Server
         listener.Stop();
         Base = $"{(Toml.Truthy(Toml.Get(app, "https")) ? "https" : "http")}://127.0.0.1:{port}";
         var env = Wfc.Env();
+        // {site} in a value is the site's folder, absolute (Kudu's HOME).
         foreach (var (k, v) in Toml.Table(app, "env") ?? [])
-            env[k] = Py.Str(v);
+            env[k] = Py.Str(v).Replace("{site}", Path.GetFullPath(Site));
         var start = File.Exists(Host) ? Host : Dll;
         sink = new LogSink(Log, AppendLog);
         (Process, pumps) = Proc.Start("dotnet", [Path.GetRelativePath(Site, start), "--urls", Base], Site, env, sink);
