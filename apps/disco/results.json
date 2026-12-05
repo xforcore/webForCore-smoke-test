@@ -1,13 +1,49 @@
 {
   "id": "disco",
   "stages": {
+    "assess": {
+      "at": "2026-12-05T14:51:02+00:00",
+      "blockers": {
+        "ef-objectcontext": [
+          "Disco.Data/Repository/Monitor/RepositoryMonitor.cs:6",
+          "Disco.Data/Repository/Monitor/RepositoryMonitorEvent.cs:5"
+        ],
+        "windows-auth": [
+          "Web.config:27",
+          "App_Start/AuthenticationConfig.cs:217",
+          "App_Start/AuthenticationConfig.cs:284",
+          "Disco.Services/Users/UserService.cs:43"
+        ]
+      },
+      "kinds": [
+        "ef6",
+        "mvc",
+        "owin",
+        "signalr",
+        "webapi",
+        "webpages"
+      ],
+      "libraries": [
+        "Disco.BI",
+        "Disco.Data",
+        "Disco.Models",
+        "Disco.Services",
+        "Disco.Web.Extensions"
+      ],
+      "notices": {},
+      "status": "blocked",
+      "summary": "ef-objectcontext, windows-auth",
+      "target_frameworks": [
+        "v4.8"
+      ]
+    },
     "build": {
       "at": "2026-11-03T12:13:21+00:00",
       "status": "skip",
       "summary": "not migrated yet (no SDK-style project)"
     },
     "fetch": {
-      "at": "2026-11-03T12:13:21+00:00",
+      "at": "2026-12-05T14:50:48+00:00",
       "commit": "fc264090a0d3ccb81bd2c4232ff630294680be27",
       "overlay": false,
       "status": "pass"

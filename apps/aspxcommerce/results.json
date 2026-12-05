@@ -1,13 +1,44 @@
 {
   "id": "aspxcommerce",
   "stages": {
+    "assess": {
+      "at": "2026-12-05T14:51:07+00:00",
+      "blockers": {
+        "windows-auth": [
+          "Modules/Admin/PortalSettings/ctl_PortalSettings.ascx.cs:374",
+          "Install/InstallWizard.aspx.cs:514",
+          "Install/InstallWizard.aspx.cs:514"
+        ]
+      },
+      "kinds": [
+        "owin",
+        "signalr",
+        "webforms"
+      ],
+      "libraries": [],
+      "notices": {
+        "binaryformatter": [
+          "Modules/AspxCommerce/AspxUSPS/shipment_usps.ascx.cs:5"
+        ],
+        "linq-to-sql": [
+          "web.config:76",
+          "Web_Config/web4.0.config:86",
+          "Web_Config/web4.5.config:86"
+        ]
+      },
+      "status": "blocked",
+      "summary": "windows-auth",
+      "target_frameworks": [
+        "v3.5"
+      ]
+    },
     "build": {
       "at": "2026-11-03T08:52:41+00:00",
       "status": "fail",
       "summary": "no project file"
     },
     "fetch": {
-      "at": "2026-11-03T08:52:41+00:00",
+      "at": "2026-12-05T14:50:57+00:00",
       "commit": "a31386825eddfae439fbf8df42dacb4743900b13",
       "overlay": false,
       "status": "pass"

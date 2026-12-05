@@ -2,12 +2,13 @@
 
 name = "Kudu"
 repo = "https://github.com/projectkudu/kudu"
-ref = ""
+ref = "7e7e310dee7e9e6488a87a20e99f2813b2f74808"
 site = "Kudu.Services.Web"
+project = "Kudu.Services.Web/Kudu.Services.Web.csproj"
 kinds = ["webapi", "signalr"]
 licence = "Apache-2.0"
-status = "candidate"
-notes = "Leans on Windows (IIS, processes); expect blockers. Good for Web API + SignalR coverage."
+status = "verified"
+notes = "Verified 2026-12-05: Apache-2.0, archived (2024-09-04, the last commit, pinned). Kudu.Services.Web targets .NET Framework 4.6 with System.Web: Web API 5.2.3, SignalR 2.1.1, OWIN. The Azure App Service deployment engine: leans on Windows (IIS, processes, git executables); expect blockers."
 
 # The first request compiles the site, so it gets 120 s.
 # [[probes]]

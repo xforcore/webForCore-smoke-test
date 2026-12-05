@@ -3,11 +3,11 @@
 name = "AspxCommerce 2.7"
 repo = "https://github.com/AspxCommerce/AspxCommerce2.7"
 ref = "a31386825eddfae439fbf8df42dacb4743900b13"
-site = ""
+site = "SageFrame"
 kinds = ["webforms"]
 licence = "MIT"
-status = "candidate"
-notes = "Web Forms e-commerce on SageFrame; .NET 4.5.1. The web site looks like a web site project (no .csproj next to web.config): check before migrating."
+status = "verified"
+notes = "Verified 2026-12-05: MIT; last commit 2015 (pinned). SageFrame/ is a Web Site Project (the solution's {E24C65DC} entry, no .csproj; CodeFile= pages), with ~20 class library projects (AspxCommerce.*, SageFrame.*). Web Forms e-commerce on .NET 4.5.1."
 
 # The first request compiles the site, so it gets 120 s.
 # [[probes]]
