@@ -1,6 +1,6 @@
 # DasBlog: migration notes
 
-Status: blocked by F172 (webForCore#257: the post editor). 21/21 on Linux and Windows on webForCore 0.10.5 (round 0.10.5); F171 (webForCore#255) is fixed in 0.10.5.
+Status: blocked by F172 (webForCore#257: the post editor), fixed in webForCore#262, not merged. 21/24 on webForCore 0.10.5 with the editor probes (21/21 in round 0.10.5, without them); 24/24 on Linux with #262 (a local 0.10.5.2 build). F171 (webForCore#255) is fixed in 0.10.5.
 https://github.com/shanselman/dasblog at `036f9f29` (master, 2018-02-10). Found on 2026-12-03 by checking ASP.NET 4.x
 applications not in the catalog; the repo, licence (MIT), web project and its `<TargetFrameworkVersion>` (v4.5,
 System.Web, Web Forms) were checked through the GitHub API.
@@ -56,12 +56,16 @@ have (the editor falls back).
   RSS and Atom feeds (ASMX), a theme's stylesheet; signing in (the LoginBox control posted with its view state; 302),
   the site's configuration, the user's settings, the event log and the referrers.
 - **Round 0.10.5 (webForCore 0.10.5, CI):** 21/21 on Linux and on Windows.
+- **The post editor (F172):** three probes after it: the editor (with the date picker's text box), a post saved through
+  it (its postback, with the view state, 302), and the post on the home page. On 0.10.5 the editor is a parser error
+  (the first fails, so the next two do); with webForCore#262's packages (a local 0.10.5.2 build, Linux) 24/24. The
+  post is written to `content/`, which the app's `.gitignore` covers.
 
 ## Open problems
 
 - [F171](../../FINDINGS.md#f171) (webForCore bug, #255): fixed in 0.10.5.
-- [F172](../../FINDINGS.md#f172) (webForCore gap, #257): the post editor fails parsing (BasicDatePicker's designer),
-  so posts can't be written; not probed.
+- [F172](../../FINDINGS.md#f172) (webForCore gap, #257): the post editor fails parsing (BasicDatePicker's designer);
+  fixed in webForCore#262, not merged.
 - `SyndicationService.asmx`'s help page (the service description) is a 500, "Cannot serialize member of type
   RssRoot: XmlAnyElement can only be used with classes of type XmlNode or a type deriving from XmlNode" while
   reflecting `GetRss`; the feeds themselves work. Not looked into: whether .NET Framework's XmlSerializer accepts it.
