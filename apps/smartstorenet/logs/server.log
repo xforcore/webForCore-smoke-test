@@ -1,361 +1,433 @@
 info: WebFormsForCore.Host.WorkerPool[0]
-      Started worker 1 (process 3416930) for $WFC_CHECKOUTS/smartstorenet/src/Presentation/SmartStore.Web/bin_dotnet/SmartStore.Web.dll: the host started.
+      Started worker 1 (process 3696460) for <repo>/apps/smartstorenet/src/src/Presentation/SmartStore.Web/bin_dotnet/SmartStore.Web.dll: the host started.
 info: Microsoft.Hosting.Lifetime[14]
-      Now listening on: http://127.0.0.1:45587
+      Now listening on: http://127.0.0.1:34613
 info: Microsoft.Hosting.Lifetime[0]
       Application started. Press Ctrl+C to shut down.
 info: Microsoft.Hosting.Lifetime[0]
       Hosting environment: Production
 info: Microsoft.Hosting.Lifetime[0]
-      Content root path: $WFC_CHECKOUTS/smartstorenet/src/Presentation/SmartStore.Web
+      Content root path: <repo>/apps/smartstorenet/src/src/Presentation/SmartStore.Web
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://127.0.0.1:34613/ - - -
 info: Microsoft.AspNetCore.Builder.WebFormsMiddleware[0]
-      Started application e4593b15 in process 3416930 (worker 1 of webforcore-host).
+      Started application /LM/W3SVC/1/ROOT in process 3696460 (worker 1 of webforcore-host).
 info: Microsoft.Hosting.Lifetime[14]
-      Now listening on: http://unix:/tmp/webforcore-6uQyOy/worker-1.sock
+      Now listening on: http://unix:/tmp/webforcore-i9NQOd/worker-1.sock
 info: WebFormsForCore.Host.WorkerPool[0]
-      Worker 1 (process 3416930) is serving (0.4 s after it started).
-info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
-      Request starting HTTP/1.1 GET http://127.0.0.1:45587/ - - -
+      Worker 1 (process 3696460) is serving (2.3 s after it started).
 info: Microsoft.Hosting.Lifetime[0]
       Application started. Press Ctrl+C to shut down.
 info: Microsoft.Hosting.Lifetime[0]
       Hosting environment: Production
 info: Microsoft.Hosting.Lifetime[0]
-      Content root path: $WFC_CHECKOUTS/smartstorenet/src/Presentation/SmartStore.Web
+      Content root path: <repo>/apps/smartstorenet/src/src/Presentation/SmartStore.Web
 info: Yarp.ReverseProxy.Forwarder.HttpForwarder[9]
       Proxying to http://localhost/ HTTP/1.1 RequestVersionExact 
 info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
-      Request starting HTTP/1.1 GET http://127.0.0.1:45587/ - - -
+      Request starting HTTP/1.1 GET http://127.0.0.1:34613/ - - -
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://127.0.0.1:34613/ - 200 78874 text/html;+charset=utf-8 11697.7084ms
 info: Yarp.ReverseProxy.Forwarder.HttpForwarder[56]
       Received HTTP/1.1 response 200.
 info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
-      Request finished HTTP/1.1 GET http://127.0.0.1:45587/ - 200 78203 text/html;+charset=utf-8 11304.6791ms
-info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
-      Request finished HTTP/1.1 GET http://127.0.0.1:45587/ - 200 78203 text/html;+charset=utf-8 11346.9956ms
+      Request finished HTTP/1.1 GET http://127.0.0.1:34613/ - 200 78874 text/html;+charset=utf-8 13652.0236ms
 info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
-      Request starting HTTP/1.1 GET http://127.0.0.1:45587/ - - -
+      Request starting HTTP/1.1 GET http://127.0.0.1:34613/ - - -
 info: Yarp.ReverseProxy.Forwarder.HttpForwarder[9]
       Proxying to http://localhost/ HTTP/1.1 RequestVersionExact 
 info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
-      Request starting HTTP/1.1 GET http://127.0.0.1:45587/ - - -
+      Request starting HTTP/1.1 GET http://127.0.0.1:34613/ - - -
 info: Yarp.ReverseProxy.Forwarder.HttpForwarder[56]
       Received HTTP/1.1 response 200.
 info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
-      Request finished HTTP/1.1 GET http://127.0.0.1:45587/ - 200 78203 text/html;+charset=utf-8 157.1877ms
+      Request finished HTTP/1.1 GET http://127.0.0.1:34613/ - 200 78874 text/html;+charset=utf-8 230.1057ms
 info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
-      Request finished HTTP/1.1 GET http://127.0.0.1:45587/ - 200 78203 text/html;+charset=utf-8 158.8208ms
+      Request finished HTTP/1.1 GET http://127.0.0.1:34613/ - 200 78874 text/html;+charset=utf-8 226.7496ms
 info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
-      Request starting HTTP/1.1 GET http://127.0.0.1:45587/apple - - -
+      Request starting HTTP/1.1 GET http://127.0.0.1:34613/apple - - -
 info: Yarp.ReverseProxy.Forwarder.HttpForwarder[9]
       Proxying to http://localhost/apple HTTP/1.1 RequestVersionExact 
 info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
-      Request starting HTTP/1.1 GET http://127.0.0.1:45587/apple - - -
+      Request starting HTTP/1.1 GET http://127.0.0.1:34613/apple - - -
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://127.0.0.1:34613/apple - 200 79246 text/html;+charset=utf-8 1917.1722ms
 info: Yarp.ReverseProxy.Forwarder.HttpForwarder[56]
       Received HTTP/1.1 response 200.
 info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
-      Request finished HTTP/1.1 GET http://127.0.0.1:45587/apple - 200 78281 text/html;+charset=utf-8 1401.8049ms
-info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
-      Request finished HTTP/1.1 GET http://127.0.0.1:45587/apple - 200 78281 text/html;+charset=utf-8 1402.7510ms
+      Request finished HTTP/1.1 GET http://127.0.0.1:34613/apple - 200 79246 text/html;+charset=utf-8 1918.2238ms
 info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
-      Request starting HTTP/1.1 GET http://127.0.0.1:45587/charles-eames-lounge-chair-1956 - - -
+      Request starting HTTP/1.1 GET http://127.0.0.1:34613/charles-eames-lounge-chair-1956 - - -
 info: Yarp.ReverseProxy.Forwarder.HttpForwarder[9]
       Proxying to http://localhost/charles-eames-lounge-chair-1956 HTTP/1.1 RequestVersionExact 
 info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
-      Request starting HTTP/1.1 GET http://127.0.0.1:45587/charles-eames-lounge-chair-1956 - - -
+      Request starting HTTP/1.1 GET http://127.0.0.1:34613/charles-eames-lounge-chair-1956 - - -
 info: Yarp.ReverseProxy.Forwarder.HttpForwarder[56]
       Received HTTP/1.1 response 200.
 info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
-      Request finished HTTP/1.1 GET http://127.0.0.1:45587/charles-eames-lounge-chair-1956 - 200 76133 text/html;+charset=utf-8 2045.2920ms
+      Request finished HTTP/1.1 GET http://127.0.0.1:34613/charles-eames-lounge-chair-1956 - 200 76804 text/html;+charset=utf-8 2332.7450ms
 info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
-      Request finished HTTP/1.1 GET http://127.0.0.1:45587/charles-eames-lounge-chair-1956 - 200 76133 text/html;+charset=utf-8 2046.6157ms
+      Request finished HTTP/1.1 GET http://127.0.0.1:34613/charles-eames-lounge-chair-1956 - 200 76804 text/html;+charset=utf-8 2334.2786ms
 info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
-      Request starting HTTP/1.1 GET http://127.0.0.1:45587/search?q=chair - - -
+      Request starting HTTP/1.1 GET http://127.0.0.1:34613/search?q=chair - - -
 info: Yarp.ReverseProxy.Forwarder.HttpForwarder[9]
       Proxying to http://localhost/search?q=chair HTTP/1.1 RequestVersionExact 
 info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
-      Request starting HTTP/1.1 GET http://127.0.0.1:45587/search?q=chair - - -
+      Request starting HTTP/1.1 GET http://127.0.0.1:34613/search?q=chair - - -
 info: Yarp.ReverseProxy.Forwarder.HttpForwarder[56]
       Received HTTP/1.1 response 200.
 info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
-      Request finished HTTP/1.1 GET http://127.0.0.1:45587/search?q=chair - 200 86536 text/html;+charset=utf-8 526.1975ms
+      Request finished HTTP/1.1 GET http://127.0.0.1:34613/search?q=chair - 200 87214 text/html;+charset=utf-8 608.1954ms
 info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
-      Request finished HTTP/1.1 GET http://127.0.0.1:45587/search?q=chair - 200 86536 text/html;+charset=utf-8 527.5475ms
+      Request finished HTTP/1.1 GET http://127.0.0.1:34613/search?q=chair - 200 87214 text/html;+charset=utf-8 609.3049ms
 info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
-      Request starting HTTP/1.1 GET http://127.0.0.1:45587/blog - - -
+      Request starting HTTP/1.1 GET http://127.0.0.1:34613/blog - - -
 info: Yarp.ReverseProxy.Forwarder.HttpForwarder[9]
       Proxying to http://localhost/blog HTTP/1.1 RequestVersionExact 
 info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
-      Request starting HTTP/1.1 GET http://127.0.0.1:45587/blog - - -
+      Request starting HTTP/1.1 GET http://127.0.0.1:34613/blog - - -
 info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
-      Request finished HTTP/1.1 GET http://127.0.0.1:45587/blog - 200 63825 text/html;+charset=utf-8 952.1708ms
+      Request finished HTTP/1.1 GET http://127.0.0.1:34613/blog - 200 64496 text/html;+charset=utf-8 959.1692ms
 info: Yarp.ReverseProxy.Forwarder.HttpForwarder[56]
       Received HTTP/1.1 response 200.
 info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
-      Request finished HTTP/1.1 GET http://127.0.0.1:45587/blog - 200 63825 text/html;+charset=utf-8 953.2293ms
+      Request finished HTTP/1.1 GET http://127.0.0.1:34613/blog - 200 64496 text/html;+charset=utf-8 960.1084ms
 info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
-      Request starting HTTP/1.1 GET http://127.0.0.1:45587/boards - - -
+      Request starting HTTP/1.1 GET http://127.0.0.1:34613/boards - - -
 info: Yarp.ReverseProxy.Forwarder.HttpForwarder[9]
       Proxying to http://localhost/boards HTTP/1.1 RequestVersionExact 
 info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
-      Request starting HTTP/1.1 GET http://127.0.0.1:45587/boards - - -
+      Request starting HTTP/1.1 GET http://127.0.0.1:34613/boards - - -
 info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
-      Request finished HTTP/1.1 GET http://127.0.0.1:45587/boards - 200 45807 text/html;+charset=utf-8 761.9997ms
+      Request finished HTTP/1.1 GET http://127.0.0.1:34613/boards - 200 46476 text/html;+charset=utf-8 746.2162ms
 info: Yarp.ReverseProxy.Forwarder.HttpForwarder[56]
       Received HTTP/1.1 response 200.
 info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
-      Request finished HTTP/1.1 GET http://127.0.0.1:45587/boards - 200 45807 text/html;+charset=utf-8 762.6280ms
+      Request finished HTTP/1.1 GET http://127.0.0.1:34613/boards - 200 46476 text/html;+charset=utf-8 746.9723ms
 info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
-      Request starting HTTP/1.1 GET http://127.0.0.1:45587/login - - -
+      Request starting HTTP/1.1 GET http://127.0.0.1:34613/login - - -
 info: Yarp.ReverseProxy.Forwarder.HttpForwarder[9]
       Proxying to http://localhost/login HTTP/1.1 RequestVersionExact 
 info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
-      Request starting HTTP/1.1 GET http://127.0.0.1:45587/login - - -
+      Request starting HTTP/1.1 GET http://127.0.0.1:34613/login - - -
 info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
-      Request finished HTTP/1.1 GET http://127.0.0.1:45587/login - 200 45845 text/html;+charset=utf-8 747.9229ms
+      Request finished HTTP/1.1 GET http://127.0.0.1:34613/login - 200 46516 text/html;+charset=utf-8 801.3703ms
 info: Yarp.ReverseProxy.Forwarder.HttpForwarder[56]
       Received HTTP/1.1 response 200.
 info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
-      Request finished HTTP/1.1 GET http://127.0.0.1:45587/login - 200 45845 text/html;+charset=utf-8 748.6797ms
+      Request finished HTTP/1.1 GET http://127.0.0.1:34613/login - 200 46516 text/html;+charset=utf-8 802.1634ms
 info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
-      Request starting HTTP/1.1 GET http://127.0.0.1:45587/register - - -
+      Request starting HTTP/1.1 GET http://127.0.0.1:34613/register - - -
 info: Yarp.ReverseProxy.Forwarder.HttpForwarder[9]
       Proxying to http://localhost/register HTTP/1.1 RequestVersionExact 
 info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
-      Request starting HTTP/1.1 GET http://127.0.0.1:45587/register - - -
+      Request starting HTTP/1.1 GET http://127.0.0.1:34613/register - - -
 info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
-      Request finished HTTP/1.1 GET http://127.0.0.1:45587/register - 200 55061 text/html;+charset=utf-8 545.9479ms
+      Request finished HTTP/1.1 GET http://127.0.0.1:34613/register - 200 55732 text/html;+charset=utf-8 579.4384ms
 info: Yarp.ReverseProxy.Forwarder.HttpForwarder[56]
       Received HTTP/1.1 response 200.
 info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
-      Request finished HTTP/1.1 GET http://127.0.0.1:45587/register - 200 55061 text/html;+charset=utf-8 546.9714ms
+      Request finished HTTP/1.1 GET http://127.0.0.1:34613/register - 200 55732 text/html;+charset=utf-8 580.4301ms
 info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
-      Request starting HTTP/1.1 GET http://127.0.0.1:45587/contactus - - -
+      Request starting HTTP/1.1 GET http://127.0.0.1:34613/contactus - - -
 info: Yarp.ReverseProxy.Forwarder.HttpForwarder[9]
       Proxying to http://localhost/contactus HTTP/1.1 RequestVersionExact 
 info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
-      Request starting HTTP/1.1 GET http://127.0.0.1:45587/contactus - - -
+      Request starting HTTP/1.1 GET http://127.0.0.1:34613/contactus - - -
 info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
-      Request finished HTTP/1.1 GET http://127.0.0.1:45587/contactus - 200 45003 text/html;+charset=utf-8 104.4706ms
+      Request finished HTTP/1.1 GET http://127.0.0.1:34613/contactus - 200 45672 text/html;+charset=utf-8 111.3853ms
 info: Yarp.ReverseProxy.Forwarder.HttpForwarder[56]
       Received HTTP/1.1 response 200.
 info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
-      Request finished HTTP/1.1 GET http://127.0.0.1:45587/contactus - 200 45003 text/html;+charset=utf-8 105.0375ms
+      Request finished HTTP/1.1 GET http://127.0.0.1:34613/contactus - 200 45672 text/html;+charset=utf-8 112.0007ms
 info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
-      Request starting HTTP/1.1 GET http://127.0.0.1:45587/Themes/Flex/Content/theme.scss - - -
+      Request starting HTTP/1.1 GET http://127.0.0.1:34613/Themes/Flex/Content/theme.scss - - -
 info: Yarp.ReverseProxy.Forwarder.HttpForwarder[9]
       Proxying to http://localhost/Themes/Flex/Content/theme.scss HTTP/1.1 RequestVersionExact 
 info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
-      Request starting HTTP/1.1 GET http://127.0.0.1:45587/Themes/Flex/Content/theme.scss - - -
+      Request starting HTTP/1.1 GET http://127.0.0.1:34613/Themes/Flex/Content/theme.scss - - -
 info: Yarp.ReverseProxy.Forwarder.HttpForwarder[56]
       Received HTTP/1.1 response 200.
 info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
-      Request finished HTTP/1.1 GET http://127.0.0.1:45587/Themes/Flex/Content/theme.scss - 200 495630 text/css;+charset=utf-8 305.7501ms
+      Request finished HTTP/1.1 GET http://127.0.0.1:34613/Themes/Flex/Content/theme.scss - 200 495630 text/css;+charset=utf-8 310.4575ms
 info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
-      Request finished HTTP/1.1 GET http://127.0.0.1:45587/Themes/Flex/Content/theme.scss - 200 495630 text/css;+charset=utf-8 307.1557ms
+      Request finished HTTP/1.1 GET http://127.0.0.1:34613/Themes/Flex/Content/theme.scss - 200 495630 text/css;+charset=utf-8 311.2577ms
 info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
-      Request starting HTTP/1.1 GET http://127.0.0.1:45587/Content/vendors/jquery/jquery-3.4.1.js - - -
+      Request starting HTTP/1.1 GET http://127.0.0.1:34613/Content/vendors/jquery/jquery-3.4.1.js - - -
 info: Yarp.ReverseProxy.Forwarder.HttpForwarder[9]
       Proxying to http://localhost/Content/vendors/jquery/jquery-3.4.1.js HTTP/1.1 RequestVersionExact 
 info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
-      Request starting HTTP/1.1 GET http://127.0.0.1:45587/Content/vendors/jquery/jquery-3.4.1.js - - -
+      Request starting HTTP/1.1 GET http://127.0.0.1:34613/Content/vendors/jquery/jquery-3.4.1.js - - -
 info: Yarp.ReverseProxy.Forwarder.HttpForwarder[56]
       Received HTTP/1.1 response 200.
 info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
-      Request finished HTTP/1.1 GET http://127.0.0.1:45587/Content/vendors/jquery/jquery-3.4.1.js - 200 393079 text/javascript 13.3152ms
+      Request finished HTTP/1.1 GET http://127.0.0.1:34613/Content/vendors/jquery/jquery-3.4.1.js - 200 393079 text/javascript 12.6756ms
 info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
-      Request finished HTTP/1.1 GET http://127.0.0.1:45587/Content/vendors/jquery/jquery-3.4.1.js - 200 393079 text/javascript 13.2838ms
+      Request finished HTTP/1.1 GET http://127.0.0.1:34613/Content/vendors/jquery/jquery-3.4.1.js - 200 393079 text/javascript 13.3081ms
 info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
-      Request starting HTTP/1.1 GET http://127.0.0.1:45587/admin - - -
+      Request starting HTTP/1.1 GET http://127.0.0.1:34613/admin - - -
 info: Yarp.ReverseProxy.Forwarder.HttpForwarder[9]
       Proxying to http://localhost/admin HTTP/1.1 RequestVersionExact 
 info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
-      Request starting HTTP/1.1 GET http://127.0.0.1:45587/admin - - -
+      Request starting HTTP/1.1 GET http://127.0.0.1:34613/admin - - -
 info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
-      Request finished HTTP/1.1 GET http://127.0.0.1:45587/admin - 302 142 text/html;+charset=utf-8 26.5617ms
+      Request finished HTTP/1.1 GET http://127.0.0.1:34613/admin - 302 142 text/html;+charset=utf-8 31.1285ms
 info: Yarp.ReverseProxy.Forwarder.HttpForwarder[56]
       Received HTTP/1.1 response 302.
 info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
-      Request finished HTTP/1.1 GET http://127.0.0.1:45587/admin - 302 142 text/html;+charset=utf-8 27.1473ms
+      Request finished HTTP/1.1 GET http://127.0.0.1:34613/admin - 302 142 text/html;+charset=utf-8 31.8036ms
 info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
-      Request starting HTTP/1.1 POST http://127.0.0.1:45587/cart/addproductsimple/24?forceredirection=False - - 0
+      Request starting HTTP/1.1 POST http://127.0.0.1:34613/cart/addproductsimple/24?forceredirection=False - - 0
 info: Yarp.ReverseProxy.Forwarder.HttpForwarder[9]
       Proxying to http://localhost/cart/addproductsimple/24?forceredirection=False HTTP/1.1 RequestVersionExact 
 info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
-      Request starting HTTP/1.1 POST http://127.0.0.1:45587/cart/addproductsimple/24?forceredirection=False - - 0
+      Request starting HTTP/1.1 POST http://127.0.0.1:34613/cart/addproductsimple/24?forceredirection=False - - 0
 info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
-      Request finished HTTP/1.1 POST http://127.0.0.1:45587/cart/addproductsimple/24?forceredirection=False - 200 207 application/json;+charset=utf-8 126.0836ms
+      Request finished HTTP/1.1 POST http://127.0.0.1:34613/cart/addproductsimple/24?forceredirection=False - 200 207 application/json;+charset=utf-8 149.5045ms
 info: Yarp.ReverseProxy.Forwarder.HttpForwarder[56]
       Received HTTP/1.1 response 200.
 info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
-      Request finished HTTP/1.1 POST http://127.0.0.1:45587/cart/addproductsimple/24?forceredirection=False - 200 207 application/json;+charset=utf-8 127.7276ms
+      Request finished HTTP/1.1 POST http://127.0.0.1:34613/cart/addproductsimple/24?forceredirection=False - 200 207 application/json;+charset=utf-8 151.1047ms
 info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
-      Request starting HTTP/1.1 GET http://127.0.0.1:45587/cart - - -
+      Request starting HTTP/1.1 GET http://127.0.0.1:34613/cart - - -
 info: Yarp.ReverseProxy.Forwarder.HttpForwarder[9]
       Proxying to http://localhost/cart HTTP/1.1 RequestVersionExact 
 info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
-      Request starting HTTP/1.1 GET http://127.0.0.1:45587/cart - - -
+      Request starting HTTP/1.1 GET http://127.0.0.1:34613/cart - - -
 info: Yarp.ReverseProxy.Forwarder.HttpForwarder[56]
       Received HTTP/1.1 response 200.
 info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
-      Request finished HTTP/1.1 GET http://127.0.0.1:45587/cart - 200 65044 text/html;+charset=utf-8 766.3994ms
+      Request finished HTTP/1.1 GET http://127.0.0.1:34613/cart - 200 65713 text/html;+charset=utf-8 786.9520ms
 info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
-      Request finished HTTP/1.1 GET http://127.0.0.1:45587/cart - 200 65044 text/html;+charset=utf-8 767.1920ms
+      Request finished HTTP/1.1 GET http://127.0.0.1:34613/cart - 200 65713 text/html;+charset=utf-8 786.6780ms
 info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
-      Request starting HTTP/1.1 POST http://127.0.0.1:45587/shoppingcart/deletecartitem?cartItemId=4 - - 0
+      Request starting HTTP/1.1 POST http://127.0.0.1:34613/shoppingcart/deletecartitem?cartItemId=1 - - 0
 info: Yarp.ReverseProxy.Forwarder.HttpForwarder[9]
-      Proxying to http://localhost/shoppingcart/deletecartitem?cartItemId=4 HTTP/1.1 RequestVersionExact 
+      Proxying to http://localhost/shoppingcart/deletecartitem?cartItemId=1 HTTP/1.1 RequestVersionExact 
 info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
-      Request starting HTTP/1.1 POST http://127.0.0.1:45587/shoppingcart/deletecartitem?cartItemId=4 - - 0
+      Request starting HTTP/1.1 POST http://127.0.0.1:34613/shoppingcart/deletecartitem?cartItemId=1 - - 0
 info: Yarp.ReverseProxy.Forwarder.HttpForwarder[56]
       Received HTTP/1.1 response 200.
 info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
-      Request finished HTTP/1.1 POST http://127.0.0.1:45587/shoppingcart/deletecartitem?cartItemId=4 - 200 1171 application/json;+charset=utf-8 41.1687ms
+      Request finished HTTP/1.1 POST http://127.0.0.1:34613/shoppingcart/deletecartitem?cartItemId=1 - 200 1171 application/json;+charset=utf-8 47.5143ms
 info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
-      Request finished HTTP/1.1 POST http://127.0.0.1:45587/shoppingcart/deletecartitem?cartItemId=4 - 200 1171 application/json;+charset=utf-8 40.9760ms
+      Request finished HTTP/1.1 POST http://127.0.0.1:34613/shoppingcart/deletecartitem?cartItemId=1 - 200 1171 application/json;+charset=utf-8 47.2159ms
 info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
-      Request starting HTTP/1.1 GET http://127.0.0.1:45587/cart - - -
+      Request starting HTTP/1.1 GET http://127.0.0.1:34613/cart - - -
 info: Yarp.ReverseProxy.Forwarder.HttpForwarder[9]
       Proxying to http://localhost/cart HTTP/1.1 RequestVersionExact 
 info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
-      Request starting HTTP/1.1 GET http://127.0.0.1:45587/cart - - -
+      Request starting HTTP/1.1 GET http://127.0.0.1:34613/cart - - -
 info: Yarp.ReverseProxy.Forwarder.HttpForwarder[56]
       Received HTTP/1.1 response 200.
 info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
-      Request finished HTTP/1.1 GET http://127.0.0.1:45587/cart - 200 43642 text/html;+charset=utf-8 54.0361ms
+      Request finished HTTP/1.1 GET http://127.0.0.1:34613/cart - 200 44313 text/html;+charset=utf-8 52.3472ms
 info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
-      Request finished HTTP/1.1 GET http://127.0.0.1:45587/cart - 200 43642 text/html;+charset=utf-8 54.5563ms
+      Request finished HTTP/1.1 GET http://127.0.0.1:34613/cart - 200 44313 text/html;+charset=utf-8 52.7496ms
 info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
-      Request starting HTTP/1.1 POST http://127.0.0.1:45587/login - application/x-www-form-urlencoded 77
+      Request starting HTTP/1.1 POST http://127.0.0.1:34613/login - application/x-www-form-urlencoded 77
 info: Yarp.ReverseProxy.Forwarder.HttpForwarder[9]
       Proxying to http://localhost/login HTTP/1.1 RequestVersionExact 
 info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
-      Request starting HTTP/1.1 POST http://127.0.0.1:45587/login - application/x-www-form-urlencoded 77
+      Request starting HTTP/1.1 POST http://127.0.0.1:34613/login - application/x-www-form-urlencoded 77
 info: Yarp.ReverseProxy.Forwarder.HttpForwarder[56]
       Received HTTP/1.1 response 302.
 info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
-      Request finished HTTP/1.1 POST http://127.0.0.1:45587/login - 302 118 text/html;+charset=utf-8 43.8821ms
+      Request finished HTTP/1.1 POST http://127.0.0.1:34613/login - 302 118 text/html;+charset=utf-8 41.9555ms
 info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
-      Request finished HTTP/1.1 POST http://127.0.0.1:45587/login - 302 118 text/html;+charset=utf-8 45.9036ms
+      Request finished HTTP/1.1 POST http://127.0.0.1:34613/login - 302 118 text/html;+charset=utf-8 45.1705ms
 info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
-      Request starting HTTP/1.1 GET http://127.0.0.1:45587/customer/info - - -
+      Request starting HTTP/1.1 GET http://127.0.0.1:34613/customer/info - - -
 info: Yarp.ReverseProxy.Forwarder.HttpForwarder[9]
       Proxying to http://localhost/customer/info HTTP/1.1 RequestVersionExact 
 info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
-      Request starting HTTP/1.1 GET http://127.0.0.1:45587/customer/info - - -
+      Request starting HTTP/1.1 GET http://127.0.0.1:34613/customer/info - - -
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://127.0.0.1:34613/customer/info - 200 57316 text/html;+charset=utf-8 458.6184ms
 info: Yarp.ReverseProxy.Forwarder.HttpForwarder[56]
       Received HTTP/1.1 response 200.
 info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
-      Request finished HTTP/1.1 GET http://127.0.0.1:45587/customer/info - 200 56572 text/html;+charset=utf-8 425.7133ms
-info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
-      Request finished HTTP/1.1 GET http://127.0.0.1:45587/customer/info - 200 56572 text/html;+charset=utf-8 426.2029ms
+      Request finished HTTP/1.1 GET http://127.0.0.1:34613/customer/info - 200 57316 text/html;+charset=utf-8 459.3451ms
 info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
-      Request starting HTTP/1.1 GET http://127.0.0.1:45587/logout - - -
+      Request starting HTTP/1.1 GET http://127.0.0.1:34613/admin - - -
+info: Yarp.ReverseProxy.Forwarder.HttpForwarder[9]
+      Proxying to http://localhost/admin HTTP/1.1 RequestVersionExact 
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://127.0.0.1:34613/admin - - -
+info: Yarp.ReverseProxy.Forwarder.HttpForwarder[56]
+      Received HTTP/1.1 response 200.
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://127.0.0.1:34613/admin - 200 74158 text/html;+charset=utf-8 4068.6361ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://127.0.0.1:34613/admin - 200 74158 text/html;+charset=utf-8 4069.2884ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://127.0.0.1:34613/admin/product/list - - -
+info: Yarp.ReverseProxy.Forwarder.HttpForwarder[9]
+      Proxying to http://localhost/admin/product/list HTTP/1.1 RequestVersionExact 
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://127.0.0.1:34613/admin/product/list - - -
+info: Yarp.ReverseProxy.Forwarder.HttpForwarder[56]
+      Received HTTP/1.1 response 200.
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://127.0.0.1:34613/admin/product/list - 200 50825 text/html;+charset=utf-8 990.7208ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://127.0.0.1:34613/admin/product/list - 200 50825 text/html;+charset=utf-8 991.3689ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 POST http://127.0.0.1:34613/admin/product/ProductList - application/x-www-form-urlencoded 41
+info: Yarp.ReverseProxy.Forwarder.HttpForwarder[9]
+      Proxying to http://localhost/admin/product/ProductList HTTP/1.1 RequestVersionExact 
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 POST http://127.0.0.1:34613/admin/product/ProductList - application/x-www-form-urlencoded 41
+info: Yarp.ReverseProxy.Forwarder.HttpForwarder[56]
+      Received HTTP/1.1 response 200.
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 POST http://127.0.0.1:34613/admin/product/ProductList - 200 321002 application/json;+charset=utf-8 103.9901ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 POST http://127.0.0.1:34613/admin/product/ProductList - 200 321002 application/json;+charset=utf-8 104.3646ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://127.0.0.1:34613/admin/category/create - - -
+info: Yarp.ReverseProxy.Forwarder.HttpForwarder[9]
+      Proxying to http://localhost/admin/category/create HTTP/1.1 RequestVersionExact 
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://127.0.0.1:34613/admin/category/create - - -
+info: Yarp.ReverseProxy.Forwarder.HttpForwarder[56]
+      Received HTTP/1.1 response 200.
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://127.0.0.1:34613/admin/category/create - 200 68970 text/html;+charset=utf-8 1275.2498ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://127.0.0.1:34613/admin/category/create - 200 68970 text/html;+charset=utf-8 1274.7331ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 POST http://127.0.0.1:34613/admin/category/create - application/x-www-form-urlencoded 226
+info: Yarp.ReverseProxy.Forwarder.HttpForwarder[9]
+      Proxying to http://localhost/admin/category/create HTTP/1.1 RequestVersionExact 
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 POST http://127.0.0.1:34613/admin/category/create - application/x-www-form-urlencoded 226
+info: Yarp.ReverseProxy.Forwarder.HttpForwarder[56]
+      Received HTTP/1.1 response 302.
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 POST http://127.0.0.1:34613/admin/category/create - 302 132 text/html;+charset=utf-8 157.2261ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 POST http://127.0.0.1:34613/admin/category/create - 302 132 text/html;+charset=utf-8 157.7434ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 POST http://127.0.0.1:34613/admin/category/List - application/x-www-form-urlencoded 15
+info: Yarp.ReverseProxy.Forwarder.HttpForwarder[9]
+      Proxying to http://localhost/admin/category/List HTTP/1.1 RequestVersionExact 
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 POST http://127.0.0.1:34613/admin/category/List - application/x-www-form-urlencoded 15
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 POST http://127.0.0.1:34613/admin/category/List - 200 31669 application/json;+charset=utf-8 55.3008ms
+info: Yarp.ReverseProxy.Forwarder.HttpForwarder[56]
+      Received HTTP/1.1 response 200.
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 POST http://127.0.0.1:34613/admin/category/List - 200 31669 application/json;+charset=utf-8 55.8624ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/1.1 GET http://127.0.0.1:34613/logout - - -
 info: Yarp.ReverseProxy.Forwarder.HttpForwarder[9]
       Proxying to http://localhost/logout HTTP/1.1 RequestVersionExact 
 info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
-      Request starting HTTP/1.1 GET http://127.0.0.1:45587/logout - - -
+      Request starting HTTP/1.1 GET http://127.0.0.1:34613/logout - - -
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://127.0.0.1:34613/logout - 302 118 text/html;+charset=utf-8 19.5768ms
 info: Yarp.ReverseProxy.Forwarder.HttpForwarder[56]
       Received HTTP/1.1 response 302.
 info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
-      Request finished HTTP/1.1 GET http://127.0.0.1:45587/logout - 302 118 text/html;+charset=utf-8 18.7392ms
-info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
-      Request finished HTTP/1.1 GET http://127.0.0.1:45587/logout - 302 118 text/html;+charset=utf-8 19.2262ms
+      Request finished HTTP/1.1 GET http://127.0.0.1:34613/logout - 302 118 text/html;+charset=utf-8 19.9391ms
 info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
-      Request starting HTTP/1.1 GET http://127.0.0.1:45587/customer/info - - -
+      Request starting HTTP/1.1 GET http://127.0.0.1:34613/customer/info - - -
 info: Yarp.ReverseProxy.Forwarder.HttpForwarder[9]
       Proxying to http://localhost/customer/info HTTP/1.1 RequestVersionExact 
 info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
-      Request starting HTTP/1.1 GET http://127.0.0.1:45587/customer/info - - -
+      Request starting HTTP/1.1 GET http://127.0.0.1:34613/customer/info - - -
 info: Yarp.ReverseProxy.Forwarder.HttpForwarder[56]
       Received HTTP/1.1 response 302.
 info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
-      Request finished HTTP/1.1 GET http://127.0.0.1:45587/customer/info - 302 152 text/html;+charset=utf-8 16.1052ms
+      Request finished HTTP/1.1 GET http://127.0.0.1:34613/customer/info - 302 152 text/html;+charset=utf-8 19.3569ms
 info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
-      Request finished HTTP/1.1 GET http://127.0.0.1:45587/customer/info - 302 152 text/html;+charset=utf-8 16.4691ms
+      Request finished HTTP/1.1 GET http://127.0.0.1:34613/customer/info - 302 152 text/html;+charset=utf-8 19.7046ms
 info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
-      Request starting HTTP/1.1 GET http://127.0.0.1:45587/web.config - - -
+      Request starting HTTP/1.1 GET http://127.0.0.1:34613/web.config - - -
 info: Yarp.ReverseProxy.Forwarder.HttpForwarder[9]
       Proxying to http://localhost/web.config HTTP/1.1 RequestVersionExact 
 info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
-      Request starting HTTP/1.1 GET http://127.0.0.1:45587/web.config - - -
+      Request starting HTTP/1.1 GET http://127.0.0.1:34613/web.config - - -
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 GET http://127.0.0.1:34613/web.config - 404 252 text/html 2.5962ms
 info: Yarp.ReverseProxy.Forwarder.HttpForwarder[56]
       Received HTTP/1.1 response 404.
 info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
-      Request finished HTTP/1.1 GET http://127.0.0.1:45587/web.config - 404 252 text/html 3.1436ms
-info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
-      Request finished HTTP/1.1 GET http://127.0.0.1:45587/web.config - 404 252 text/html 2.8848ms
+      Request finished HTTP/1.1 GET http://127.0.0.1:34613/web.config - 404 252 text/html 3.3194ms
 info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
-      Request starting HTTP/1.1 GET http://127.0.0.1:45587/App_Data/ - - -
+      Request starting HTTP/1.1 GET http://127.0.0.1:34613/App_Data/ - - -
 info: Yarp.ReverseProxy.Forwarder.HttpForwarder[9]
       Proxying to http://localhost/App_Data/ HTTP/1.1 RequestVersionExact 
 info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
-      Request starting HTTP/1.1 GET http://127.0.0.1:45587/App_Data/ - - -
+      Request starting HTTP/1.1 GET http://127.0.0.1:34613/App_Data/ - - -
 info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
-      Request finished HTTP/1.1 GET http://127.0.0.1:45587/App_Data/ - 404 252 text/html 0.7634ms
+      Request finished HTTP/1.1 GET http://127.0.0.1:34613/App_Data/ - 404 252 text/html 0.7319ms
 info: Yarp.ReverseProxy.Forwarder.HttpForwarder[56]
       Received HTTP/1.1 response 404.
 info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
-      Request finished HTTP/1.1 GET http://127.0.0.1:45587/App_Data/ - 404 252 text/html 1.3366ms
+      Request finished HTTP/1.1 GET http://127.0.0.1:34613/App_Data/ - 404 252 text/html 1.2250ms
 info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
-      Request starting HTTP/1.1 GET http://127.0.0.1:45587/Global.asax.cs - - -
+      Request starting HTTP/1.1 GET http://127.0.0.1:34613/Global.asax.cs - - -
 info: Yarp.ReverseProxy.Forwarder.HttpForwarder[9]
       Proxying to http://localhost/Global.asax.cs HTTP/1.1 RequestVersionExact 
 info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
-      Request starting HTTP/1.1 GET http://127.0.0.1:45587/Global.asax.cs - - -
+      Request starting HTTP/1.1 GET http://127.0.0.1:34613/Global.asax.cs - - -
 info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
-      Request finished HTTP/1.1 GET http://127.0.0.1:45587/Global.asax.cs - 404 215 text/html 0.6863ms
+      Request finished HTTP/1.1 GET http://127.0.0.1:34613/Global.asax.cs - 404 215 text/html 0.6342ms
 info: Yarp.ReverseProxy.Forwarder.HttpForwarder[56]
       Received HTTP/1.1 response 404.
 info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
-      Request finished HTTP/1.1 GET http://127.0.0.1:45587/Global.asax.cs - 404 215 text/html 0.9709ms
+      Request finished HTTP/1.1 GET http://127.0.0.1:34613/Global.asax.cs - 404 215 text/html 1.1431ms
 info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
-      Request starting HTTP/1.1 GET http://127.0.0.1:45587/obj/ - - -
+      Request starting HTTP/1.1 GET http://127.0.0.1:34613/obj/ - - -
 info: Yarp.ReverseProxy.Forwarder.HttpForwarder[9]
       Proxying to http://localhost/obj/ HTTP/1.1 RequestVersionExact 
 info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
-      Request starting HTTP/1.1 GET http://127.0.0.1:45587/obj/ - - -
+      Request starting HTTP/1.1 GET http://127.0.0.1:34613/obj/ - - -
 info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
-      Request finished HTTP/1.1 GET http://127.0.0.1:45587/obj/ - 404 252 text/html 0.6321ms
+      Request finished HTTP/1.1 GET http://127.0.0.1:34613/obj/ - 404 252 text/html 0.5868ms
 info: Yarp.ReverseProxy.Forwarder.HttpForwarder[56]
       Received HTTP/1.1 response 404.
 info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
-      Request finished HTTP/1.1 GET http://127.0.0.1:45587/obj/ - 404 252 text/html 1.0357ms
+      Request finished HTTP/1.1 GET http://127.0.0.1:34613/obj/ - 404 252 text/html 1.0400ms
 info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
-      Request starting HTTP/1.1 GET http://127.0.0.1:45587/packages.config - - -
+      Request starting HTTP/1.1 GET http://127.0.0.1:34613/packages.config - - -
 info: Yarp.ReverseProxy.Forwarder.HttpForwarder[9]
       Proxying to http://localhost/packages.config HTTP/1.1 RequestVersionExact 
 info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
-      Request starting HTTP/1.1 GET http://127.0.0.1:45587/packages.config - - -
+      Request starting HTTP/1.1 GET http://127.0.0.1:34613/packages.config - - -
 info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
-      Request finished HTTP/1.1 GET http://127.0.0.1:45587/packages.config - 404 215 text/html 0.7308ms
+      Request finished HTTP/1.1 GET http://127.0.0.1:34613/packages.config - 404 215 text/html 0.6387ms
 info: Yarp.ReverseProxy.Forwarder.HttpForwarder[56]
       Received HTTP/1.1 response 404.
 info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
-      Request finished HTTP/1.1 GET http://127.0.0.1:45587/packages.config - 404 215 text/html 0.9459ms
+      Request finished HTTP/1.1 GET http://127.0.0.1:34613/packages.config - 404 215 text/html 0.9968ms
 info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
-      Request starting HTTP/1.1 GET http://127.0.0.1:45587/bin_dotnet/SmartStore.Web.dll - - -
+      Request starting HTTP/1.1 GET http://127.0.0.1:34613/bin_dotnet/SmartStore.Web.dll - - -
 info: Yarp.ReverseProxy.Forwarder.HttpForwarder[9]
       Proxying to http://localhost/bin_dotnet/SmartStore.Web.dll HTTP/1.1 RequestVersionExact 
 info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
-      Request starting HTTP/1.1 GET http://127.0.0.1:45587/bin_dotnet/SmartStore.Web.dll - - -
+      Request starting HTTP/1.1 GET http://127.0.0.1:34613/bin_dotnet/SmartStore.Web.dll - - -
 info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
-      Request finished HTTP/1.1 GET http://127.0.0.1:45587/bin_dotnet/SmartStore.Web.dll - 404 252 text/html 1.5097ms
+      Request finished HTTP/1.1 GET http://127.0.0.1:34613/bin_dotnet/SmartStore.Web.dll - 404 252 text/html 1.4114ms
 info: Yarp.ReverseProxy.Forwarder.HttpForwarder[56]
       Received HTTP/1.1 response 404.
 info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
-      Request finished HTTP/1.1 GET http://127.0.0.1:45587/bin_dotnet/SmartStore.Web.dll - 404 252 text/html 1.9297ms
+      Request finished HTTP/1.1 GET http://127.0.0.1:34613/bin_dotnet/SmartStore.Web.dll - 404 252 text/html 1.7895ms
 info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
-      Request starting HTTP/1.1 GET http://127.0.0.1:45587/bin_dotnet/webforcore-host/webforcore-host.dll - - -
+      Request starting HTTP/1.1 GET http://127.0.0.1:34613/bin_dotnet/webforcore-host/webforcore-host.dll - - -
 info: Yarp.ReverseProxy.Forwarder.HttpForwarder[9]
       Proxying to http://localhost/bin_dotnet/webforcore-host/webforcore-host.dll HTTP/1.1 RequestVersionExact 
 info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
-      Request starting HTTP/1.1 GET http://127.0.0.1:45587/bin_dotnet/webforcore-host/webforcore-host.dll - - -
+      Request starting HTTP/1.1 GET http://127.0.0.1:34613/bin_dotnet/webforcore-host/webforcore-host.dll - - -
 info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
-      Request finished HTTP/1.1 GET http://127.0.0.1:45587/bin_dotnet/webforcore-host/webforcore-host.dll - 404 252 text/html 0.9323ms
+      Request finished HTTP/1.1 GET http://127.0.0.1:34613/bin_dotnet/webforcore-host/webforcore-host.dll - 404 252 text/html 0.8210ms
 info: Yarp.ReverseProxy.Forwarder.HttpForwarder[56]
       Received HTTP/1.1 response 404.
 info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
-      Request finished HTTP/1.1 GET http://127.0.0.1:45587/bin_dotnet/webforcore-host/webforcore-host.dll - 404 252 text/html 1.3054ms
+      Request finished HTTP/1.1 GET http://127.0.0.1:34613/bin_dotnet/webforcore-host/webforcore-host.dll - 404 252 text/html 1.2543ms
 info: Microsoft.Hosting.Lifetime[0]
       Application is shutting down...
 info: WebFormsForCore.Hosting.WorkerProcess.WorkerLifetime[0]
@@ -363,6 +435,6 @@ info: WebFormsForCore.Hosting.WorkerProcess.WorkerLifetime[0]
 info: Microsoft.Hosting.Lifetime[0]
       Application is shutting down...
 info: Microsoft.AspNetCore.Builder.WebFormsMiddleware[0]
-      Application e4593b15 is shutting down (HostingEnvironment).
+      Application /LM/W3SVC/1/ROOT is shutting down (HostingEnvironment).
 info: WebFormsForCore.Host.WorkerPool[0]
-      Worker 1 (process 3416930) exited (0).
+      Worker 1 (process 3696460) exited (0).

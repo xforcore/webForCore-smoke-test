@@ -13,7 +13,7 @@ kinds = ["mvc", "webapi"]
 licence = "GPL-3.0"
 status = "blocked"
 needs = ["mssql"]
-notes = "webForCore 0.9.0: builds (F87 fixed), installs with its sample data through [setup] and serves the store (catalog, search, theme SCSS, cart, log-in) on Linux, with the three plugins the cart needs migrated. Blocked: the administration is a 500 on every page (Telerik.Web.Mvc, checked in as a .NET Framework DLL, calls AppDomain.DefineDynamicAssembly: F166), and nine plugins aren't migrated."
+notes = "Blocked by F174 (webForCore#260, fixed in #261, merged, not released): with webForCore.Compat the administration works (F166 resolved: dashboard, lists, grids, a category created), 33/33 on Linux and Windows with 0.10.5, but its System Information page fails to compile (not probed). Nine of twelve plugins not migrated. Store front, cart, log-in as in round 0.10.5."
 
 # SmartStore's install wizard, as its page posts it (an AJAX POST that runs the whole install and answers JSON), into
 # an empty database: the sample data (catalog, blog, news, forums), the admin user, and the plugins found in Plugins/.
@@ -97,8 +97,10 @@ status = 302
 
 # Verbs: a book (Überman) added to the cart from the catalog (the AJAX POST), the cart with it (its totals need the shipping
 # and tax plugins), the item removed (the cart's AJAX delete), and the cart empty again; then the admin logs in
-# (the log-in form; it has no anti-forgery token), sees their account page, and logs out (the page then sends them to
-# log in). The administration's pages aren't probed: every one is a 500 (F166).
+# (the log-in form; it has no anti-forgery token), sees their account page, uses the administration (with
+# webForCore.Compat, F166): the dashboard, the products list and its Telerik grid's AJAX data, a category created through
+# its form (with the anti-forgery token) and found in the categories grid; then logs out (the page then sends them to log
+# in). The System Information page isn't probed: it fails to compile with webForCore.Compat 0.10.5 (F174).
 [[probes]]
 path = "/cart/addproductsimple/24?forceredirection=False"
 method = "POST"
@@ -135,6 +137,45 @@ form = { UsernameOrEmail = "admin@example.com", Password = "Smoke_test_1234", Re
 path = "/customer/info"
 cookies = true
 contains = "value=\"admin@example.com\""
+
+[[probes]]
+path = "/admin"
+cookies = true
+contains = "<title>Smartstore administration"
+
+[[probes]]
+path = "/admin/product/list"
+cookies = true
+contains = "<title>Manage products / Smartstore administration"
+
+[[probes]]
+path = "/admin/product/ProductList"
+method = "POST"
+cookies = true
+headers = { X-Requested-With = "XMLHttpRequest" }
+form = { page = "1", size = "100", orderBy = "", groupBy = "", filter = "" }
+contains = "Überman: The novel"
+
+[[probes]]
+path = "/admin/category/create"
+cookies = true
+contains = "<title>Add a new category / Smartstore administration"
+capture = { token = 'name="__RequestVerificationToken" type="hidden" value="([^"]+)"' }
+
+[[probes]]
+path = "/admin/category/create"
+method = "POST"
+cookies = true
+status = 302
+form = { __RequestVerificationToken = "{token}", Id = "0", Name = "Smoke test category", Published = "true", DisplayOrder = "0", save = "save" }
+
+[[probes]]
+path = "/admin/category/List"
+method = "POST"
+cookies = true
+headers = { X-Requested-With = "XMLHttpRequest" }
+form = { page = "1", size = "100" }
+contains = "Smoke test category"
 
 [[probes]]
 path = "/logout"

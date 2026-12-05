@@ -1,55 +1,55 @@
 info: WebFormsForCore.Host.WorkerPool[0]
-      Started worker 1 (process 3410155) for $WFC_CHECKOUTS/smartstorenet/src/Presentation/SmartStore.Web/bin_dotnet/SmartStore.Web.dll: the host started.
+      Started worker 1 (process 3658343) for <repo>/apps/smartstorenet/src/src/Presentation/SmartStore.Web/bin_dotnet/SmartStore.Web.dll: the host started.
 info: Microsoft.Hosting.Lifetime[14]
-      Now listening on: http://127.0.0.1:44429
+      Now listening on: http://127.0.0.1:37653
 info: Microsoft.Hosting.Lifetime[0]
       Application started. Press Ctrl+C to shut down.
 info: Microsoft.Hosting.Lifetime[0]
       Hosting environment: Production
 info: Microsoft.Hosting.Lifetime[0]
-      Content root path: $WFC_CHECKOUTS/smartstorenet/src/Presentation/SmartStore.Web
+      Content root path: <repo>/apps/smartstorenet/src/src/Presentation/SmartStore.Web
 info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
-      Request starting HTTP/1.1 GET http://127.0.0.1:44429/ - - -
+      Request starting HTTP/1.1 GET http://127.0.0.1:37653/ - - -
 info: Microsoft.AspNetCore.Builder.WebFormsMiddleware[0]
-      Started application e4593b15 in process 3410155 (worker 1 of webforcore-host).
+      Started application /LM/W3SVC/1/ROOT in process 3658343 (worker 1 of webforcore-host).
 info: Microsoft.Hosting.Lifetime[14]
-      Now listening on: http://unix:/tmp/webforcore-15clH6/worker-1.sock
-info: WebFormsForCore.Host.WorkerPool[0]
-      Worker 1 (process 3410155) is serving (0.4 s after it started).
+      Now listening on: http://unix:/tmp/webforcore-B18hH9/worker-1.sock
 info: Microsoft.Hosting.Lifetime[0]
       Application started. Press Ctrl+C to shut down.
 info: Microsoft.Hosting.Lifetime[0]
       Hosting environment: Production
 info: Microsoft.Hosting.Lifetime[0]
-      Content root path: $WFC_CHECKOUTS/smartstorenet/src/Presentation/SmartStore.Web
+      Content root path: <repo>/apps/smartstorenet/src/src/Presentation/SmartStore.Web
+info: WebFormsForCore.Host.WorkerPool[0]
+      Worker 1 (process 3658343) is serving (2.5 s after it started).
 info: Yarp.ReverseProxy.Forwarder.HttpForwarder[9]
       Proxying to http://localhost/ HTTP/1.1 RequestVersionExact 
 info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
-      Request starting HTTP/1.1 GET http://127.0.0.1:44429/ - - -
+      Request starting HTTP/1.1 GET http://127.0.0.1:37653/ - - -
 info: Yarp.ReverseProxy.Forwarder.HttpForwarder[56]
       Received HTTP/1.1 response 302.
 info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
-      Request finished HTTP/1.1 GET http://127.0.0.1:44429/ - 302 125 text/html;+charset=utf-8 445.0365ms
+      Request finished HTTP/1.1 GET http://127.0.0.1:37653/ - 302 125 text/html;+charset=utf-8 1190.2031ms
 info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
-      Request finished HTTP/1.1 GET http://127.0.0.1:44429/ - 302 125 text/html;+charset=utf-8 506.7975ms
+      Request finished HTTP/1.1 GET http://127.0.0.1:37653/ - 302 125 text/html;+charset=utf-8 3465.3750ms
 info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
-      Request starting HTTP/1.1 GET http://127.0.0.1:44429/install - - -
+      Request starting HTTP/1.1 GET http://127.0.0.1:37653/install - - -
 info: Yarp.ReverseProxy.Forwarder.HttpForwarder[9]
       Proxying to http://localhost/install HTTP/1.1 RequestVersionExact 
 info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
-      Request starting HTTP/1.1 GET http://127.0.0.1:44429/install - - -
+      Request starting HTTP/1.1 GET http://127.0.0.1:37653/install - - -
 info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
-      Request finished HTTP/1.1 GET http://127.0.0.1:44429/install - 200 21587 text/html;+charset=utf-8 122.4352ms
+      Request finished HTTP/1.1 GET http://127.0.0.1:37653/install - 200 21587 text/html;+charset=utf-8 879.7305ms
 info: Yarp.ReverseProxy.Forwarder.HttpForwarder[56]
       Received HTTP/1.1 response 200.
 info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
-      Request finished HTTP/1.1 GET http://127.0.0.1:44429/install - 200 21587 text/html;+charset=utf-8 125.4885ms
+      Request finished HTTP/1.1 GET http://127.0.0.1:37653/install - 200 21587 text/html;+charset=utf-8 882.8291ms
 info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
-      Request starting HTTP/1.1 POST http://127.0.0.1:44429/install/Install - application/x-www-form-urlencoded 514
+      Request starting HTTP/1.1 POST http://127.0.0.1:37653/install/Install - application/x-www-form-urlencoded 514
 info: Yarp.ReverseProxy.Forwarder.HttpForwarder[9]
       Proxying to http://localhost/install/Install HTTP/1.1 RequestVersionExact 
 info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
-      Request starting HTTP/1.1 POST http://127.0.0.1:44429/install/Install - application/x-www-form-urlencoded 514
+      Request starting HTTP/1.1 POST http://127.0.0.1:37653/install/Install - application/x-www-form-urlencoded 514
 An error occurred: 'matteblack_gray'
 An error occurred: 'matteblack_gray'
 An error occurred: 'matteblack_gray'
@@ -188,79 +188,79 @@ An error occurred: 'redline_fireiridium'
 info: Yarp.ReverseProxy.Forwarder.HttpForwarder[56]
       Received HTTP/1.1 response 200.
 info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
-      Request finished HTTP/1.1 POST http://127.0.0.1:44429/install/Install - 200 125 application/json;+charset=utf-8 20834.3799ms
+      Request finished HTTP/1.1 POST http://127.0.0.1:37653/install/Install - 200 125 application/json;+charset=utf-8 23570.9216ms
 info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
-      Request finished HTTP/1.1 POST http://127.0.0.1:44429/install/Install - 200 125 application/json;+charset=utf-8 20831.8315ms
+      Request finished HTTP/1.1 POST http://127.0.0.1:37653/install/Install - 200 125 application/json;+charset=utf-8 23575.0492ms
 info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
-      Request starting HTTP/1.1 POST http://127.0.0.1:44429/install/Finalize?restart=true - application/x-www-form-urlencoded 0
+      Request starting HTTP/1.1 POST http://127.0.0.1:37653/install/Finalize?restart=true - application/x-www-form-urlencoded 0
 info: Yarp.ReverseProxy.Forwarder.HttpForwarder[9]
       Proxying to http://localhost/install/Finalize?restart=true HTTP/1.1 RequestVersionExact 
 info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
-      Request starting HTTP/1.1 POST http://127.0.0.1:44429/install/Finalize?restart=true - application/x-www-form-urlencoded 0
+      Request starting HTTP/1.1 POST http://127.0.0.1:37653/install/Finalize?restart=true - application/x-www-form-urlencoded 0
 info: Microsoft.AspNetCore.Builder.WebFormsMiddleware[0]
-      Application e4593b15 is shutting down (UnloadAppDomainCalled).
+      Application /LM/W3SVC/1/ROOT is shutting down (UnloadAppDomainCalled).
 info: WebFormsForCore.Host.WorkerPool[0]
-      Recycling worker 1 (process 3410155): UnloadAppDomainCalled.
+      Recycling worker 1 (process 3658343): UnloadAppDomainCalled.
 info: WebFormsForCore.Host.WorkerPool[0]
-      Started worker 2 (process 3411166) for $WFC_CHECKOUTS/smartstorenet/src/Presentation/SmartStore.Web/bin_dotnet/SmartStore.Web.dll: worker 1 recycled.
-info: Microsoft.Hosting.Lifetime[0]
-      Application is shutting down...
+      Started worker 2 (process 3659649) for <repo>/apps/smartstorenet/src/src/Presentation/SmartStore.Web/bin_dotnet/SmartStore.Web.dll: worker 1 recycled.
 info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
-      Request finished HTTP/1.1 POST http://127.0.0.1:44429/install/Finalize?restart=true - 200 16 application/json;+charset=utf-8 268.1895ms
+      Request finished HTTP/1.1 POST http://127.0.0.1:37653/install/Finalize?restart=true - 200 16 application/json;+charset=utf-8 260.9281ms
 info: Yarp.ReverseProxy.Forwarder.HttpForwarder[56]
       Received HTTP/1.1 response 200.
 info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
-      Request finished HTTP/1.1 POST http://127.0.0.1:44429/install/Finalize?restart=true - 200 16 application/json;+charset=utf-8 269.7120ms
+      Request finished HTTP/1.1 POST http://127.0.0.1:37653/install/Finalize?restart=true - 200 16 application/json;+charset=utf-8 262.0156ms
 info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
-      Request starting HTTP/1.1 GET http://127.0.0.1:44429/ - - -
-info: WebFormsForCore.Host.WorkerPool[0]
-      Worker 1 (process 3410155) exited (0).
+      Request starting HTTP/1.1 GET http://127.0.0.1:37653/ - - -
 info: Microsoft.AspNetCore.Builder.WebFormsMiddleware[0]
-      Started application e4593b15 in process 3411166 (worker 2 of webforcore-host).
+      Started application /LM/W3SVC/1/ROOT in process 3659649 (worker 2 of webforcore-host).
 info: Microsoft.Hosting.Lifetime[14]
-      Now listening on: http://unix:/tmp/webforcore-15clH6/worker-2.sock
+      Now listening on: http://unix:/tmp/webforcore-B18hH9/worker-2.sock
 info: WebFormsForCore.Host.WorkerPool[0]
-      Worker 2 (process 3411166) is serving (0.5 s after it started).
-info: Microsoft.Hosting.Lifetime[0]
-      Application started. Press Ctrl+C to shut down.
+      Worker 2 (process 3659649) is serving (0.5 s after it started).
 info: Yarp.ReverseProxy.Forwarder.HttpForwarder[9]
       Proxying to http://localhost/ HTTP/1.1 RequestVersionExact 
 info: Microsoft.Hosting.Lifetime[0]
+      Application started. Press Ctrl+C to shut down.
+info: Microsoft.Hosting.Lifetime[0]
       Hosting environment: Production
 info: Microsoft.Hosting.Lifetime[0]
-      Content root path: $WFC_CHECKOUTS/smartstorenet/src/Presentation/SmartStore.Web
+      Content root path: <repo>/apps/smartstorenet/src/src/Presentation/SmartStore.Web
+info: Microsoft.Hosting.Lifetime[0]
+      Application is shutting down...
 info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
-      Request starting HTTP/1.1 GET http://127.0.0.1:44429/ - - -
+      Request starting HTTP/1.1 GET http://127.0.0.1:37653/ - - -
+info: WebFormsForCore.Host.WorkerPool[0]
+      Worker 1 (process 3658343) exited (0).
 info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
-      Request starting HTTP/1.1 GET http://127.0.0.1:44429/taskscheduler/noop - - -
+      Request starting HTTP/1.1 GET http://127.0.0.1:37653/taskscheduler/noop - - -
 info: Yarp.ReverseProxy.Forwarder.HttpForwarder[9]
       Proxying to http://localhost/taskscheduler/noop HTTP/1.1 RequestVersionExact 
 info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
-      Request starting HTTP/1.1 GET http://127.0.0.1:44429/taskscheduler/noop - - -
+      Request starting HTTP/1.1 GET http://127.0.0.1:37653/taskscheduler/noop - - -
 info: Yarp.ReverseProxy.Forwarder.HttpForwarder[56]
       Received HTTP/1.1 response 200.
 info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
-      Request finished HTTP/1.1 GET http://127.0.0.1:44429/taskscheduler/noop - 200 4 text/html;+charset=utf-8 29.2040ms
+      Request finished HTTP/1.1 GET http://127.0.0.1:37653/taskscheduler/noop - 200 4 text/html;+charset=utf-8 41.1851ms
 info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
-      Request finished HTTP/1.1 GET http://127.0.0.1:44429/taskscheduler/noop - 200 4 text/html;+charset=utf-8 27.6626ms
+      Request finished HTTP/1.1 GET http://127.0.0.1:37653/taskscheduler/noop - 200 4 text/html;+charset=utf-8 47.2292ms
 info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
-      Request starting HTTP/1.1 POST http://127.0.0.1:44429/TaskScheduler/Sweep - text/plain 0
+      Request starting HTTP/1.1 POST http://127.0.0.1:37653/TaskScheduler/Sweep - text/plain 0
 info: Yarp.ReverseProxy.Forwarder.HttpForwarder[9]
       Proxying to http://localhost/TaskScheduler/Sweep HTTP/1.1 RequestVersionExact 
 info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
-      Request starting HTTP/1.1 POST http://127.0.0.1:44429/TaskScheduler/Sweep - text/plain 0
-info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
-      Request finished HTTP/1.1 POST http://127.0.0.1:44429/TaskScheduler/Sweep - 200 29 text/html;+charset=utf-8 259.3734ms
+      Request starting HTTP/1.1 POST http://127.0.0.1:37653/TaskScheduler/Sweep - text/plain 0
 info: Yarp.ReverseProxy.Forwarder.HttpForwarder[56]
       Received HTTP/1.1 response 200.
 info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
-      Request finished HTTP/1.1 POST http://127.0.0.1:44429/TaskScheduler/Sweep - 200 29 text/html;+charset=utf-8 261.4008ms
+      Request finished HTTP/1.1 POST http://127.0.0.1:37653/TaskScheduler/Sweep - 200 29 text/html;+charset=utf-8 205.5702ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/1.1 POST http://127.0.0.1:37653/TaskScheduler/Sweep - 200 29 text/html;+charset=utf-8 202.7821ms
 info: Yarp.ReverseProxy.Forwarder.HttpForwarder[56]
       Received HTTP/1.1 response 200.
 info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
-      Request finished HTTP/1.1 GET http://127.0.0.1:44429/ - 200 78203 text/html;+charset=utf-8 22639.6328ms
+      Request finished HTTP/1.1 GET http://127.0.0.1:37653/ - 200 78194 text/html;+charset=utf-8 23013.5392ms
 info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
-      Request finished HTTP/1.1 GET http://127.0.0.1:44429/ - 200 78203 text/html;+charset=utf-8 22875.2879ms
+      Request finished HTTP/1.1 GET http://127.0.0.1:37653/ - 200 78194 text/html;+charset=utf-8 23282.3322ms
 info: Microsoft.Hosting.Lifetime[0]
       Application is shutting down...
 info: WebFormsForCore.Hosting.WorkerProcess.WorkerLifetime[0]
@@ -268,6 +268,6 @@ info: WebFormsForCore.Hosting.WorkerProcess.WorkerLifetime[0]
 info: Microsoft.Hosting.Lifetime[0]
       Application is shutting down...
 info: Microsoft.AspNetCore.Builder.WebFormsMiddleware[0]
-      Application e4593b15 is shutting down (HostingEnvironment).
+      Application /LM/W3SVC/1/ROOT is shutting down (HostingEnvironment).
 info: WebFormsForCore.Host.WorkerPool[0]
-      Worker 2 (process 3411166) exited (0).
+      Worker 2 (process 3659649) exited (0).

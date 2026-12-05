@@ -19,3 +19,10 @@ Appended by `scripts/wfc.py`, one line per stage run.
 - 2026-11-05T12:22:09+00:00 **setup**: pass (4/4 steps)
 - 2026-11-05T12:24:06+00:00 **smoke**: pass (27/27 probes)
 - 2026-11-05T12:24:29+00:00 **smoke**: pass (27/27 probes)
+- 2026-12-05T00:00:44+00:00 **fetch**: pass at `b6520754a379`
+- 2026-12-05T00:02:12+00:00 **build**: pass
+- 2026-12-05T00:03:05+00:00 **setup**: pass (4/4 steps)
+- 2026-12-05T00:03:52+00:00 **build**: pass
+- 2026-12-05T00:10:48+00:00 **build**: pass
+- 2026-12-05T00:13:12+00:00 **build**: pass
+- 2026-12-05T00:13:45+00:00 **smoke**: pass (33/33 probes)
