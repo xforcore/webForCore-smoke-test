@@ -30,117 +30,117 @@
       ]
     },
     "build": {
-      "at": "2026-12-04T08:51:14+00:00",
+      "at": "2026-12-05T11:12:33+00:00",
       "error_count": 0,
       "errors": [],
       "log": "apps/opserver-mvc5/logs/build.log",
-      "seconds": 17,
+      "seconds": 21,
       "status": "pass",
       "summary": null,
-      "webforcore": "packages 0.10.5"
+      "webforcore": "packages 0.10.6"
     },
     "fetch": {
-      "at": "2026-12-04T08:50:56+00:00",
+      "at": "2026-12-05T11:12:12+00:00",
       "commit": "ed57f51d26a061e75359c1a3245786b795ae93b7",
       "overlay": true,
       "status": "pass"
     },
     "smoke": {
-      "at": "2026-12-04T08:51:28+00:00",
+      "at": "2026-12-05T11:12:47+00:00",
       "checks": [
         {
-          "ms": 697,
+          "ms": 557,
           "ok": true,
           "path": "/login",
           "status": 200
         },
         {
-          "ms": 9,
+          "ms": 6,
           "ok": true,
           "path": "/",
           "status": 302
         },
         {
-          "ms": 5,
+          "ms": 4,
           "ok": true,
           "path": "/dashboard",
           "status": 302
         },
         {
-          "ms": 24,
+          "ms": 19,
           "ok": true,
           "path": "/Content/js/Scripts.js",
           "status": 200
         },
         {
           "method": "POST",
-          "ms": 40,
+          "ms": 33,
           "ok": true,
           "path": "/login",
           "status": 302
         },
         {
-          "ms": 3404,
+          "ms": 2383,
           "ok": true,
           "path": "{next}",
           "status": 200
         },
         {
-          "ms": 13,
+          "ms": 10,
           "ok": true,
           "path": "/debug",
           "status": 200
         },
         {
-          "ms": 8,
+          "ms": 6,
           "ok": true,
           "path": "/logout",
           "status": 302
         },
         {
-          "ms": 4,
+          "ms": 3,
           "ok": true,
           "path": "/sql/servers",
           "status": 302
         },
         {
-          "ms": 6,
+          "ms": 5,
           "ok": true,
           "path": "/web.config",
           "status": 404
         },
         {
-          "ms": 2,
+          "ms": 1,
           "ok": true,
           "path": "/App_Data/",
           "status": 404
         },
         {
-          "ms": 2,
+          "ms": 1,
           "ok": true,
           "path": "/Global.asax.cs",
           "status": 404
         },
         {
-          "ms": 2,
+          "ms": 1,
           "ok": true,
           "path": "/obj/",
           "status": 404
         },
         {
-          "ms": 2,
+          "ms": 1,
           "ok": true,
           "path": "/packages.config",
           "status": 404
         },
         {
-          "ms": 3,
+          "ms": 2,
           "ok": true,
           "path": "/bin_dotnet/StackExchange.Opserver.dll",
           "status": 404
         },
         {
-          "ms": 2,
+          "ms": 1,
           "ok": true,
           "path": "/bin_dotnet/webforcore-host/webforcore-host.dll",
           "status": 404

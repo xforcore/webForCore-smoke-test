@@ -2,23 +2,23 @@
   "id": "eshop-legacy-webforms",
   "stages": {
     "build": {
-      "at": "2026-12-04T08:44:05+00:00",
+      "at": "2026-12-05T11:07:35+00:00",
       "error_count": 0,
       "errors": [],
       "log": "apps\\eshop-legacy-webforms\\logs.windows\\build.log",
-      "seconds": 30,
+      "seconds": 31,
       "status": "pass",
       "summary": null,
-      "webforcore": "packages 0.10.5"
+      "webforcore": "packages 0.10.6"
     },
     "fetch": {
-      "at": "2026-12-04T08:43:34+00:00",
+      "at": "2026-12-05T11:07:04+00:00",
       "commit": "63bc9ec4414d7e281dc9f9d7bdcf70030950457d",
       "overlay": true,
       "status": "pass"
     },
     "smoke": {
-      "at": "2026-12-04T08:44:18+00:00",
+      "at": "2026-12-05T11:07:49+00:00",
       "checks": [
         {
           "ms": 17,
@@ -33,7 +33,7 @@
           "status": 200
         },
         {
-          "ms": 482,
+          "ms": 466,
           "ok": true,
           "path": "/Catalog/Details/1",
           "status": 200
@@ -57,13 +57,13 @@
           "status": 200
         },
         {
-          "ms": 16,
+          "ms": 15,
           "ok": true,
           "path": "/bundles/MsAjaxJs",
           "status": 200
         },
         {
-          "ms": 16,
+          "ms": 15,
           "ok": true,
           "path": "/Pics/1.png",
           "status": 200
@@ -76,13 +76,13 @@
         },
         {
           "method": "POST",
-          "ms": 47,
+          "ms": 44,
           "ok": true,
           "path": "/Catalog/Create",
           "status": 302
         },
         {
-          "ms": 8,
+          "ms": 7,
           "ok": true,
           "path": "/Default/index/0/size/50",
           "status": 200
@@ -107,19 +107,19 @@
           "status": 302
         },
         {
-          "ms": 7,
+          "ms": 5,
           "ok": true,
           "path": "/Default/index/0/size/50",
           "status": 200
         },
         {
-          "ms": 8,
+          "ms": 6,
           "ok": true,
           "path": "/Catalog/Details/{item}",
           "status": 200
         },
         {
-          "ms": 19,
+          "ms": 15,
           "ok": true,
           "path": "/Catalog/Delete/{item}",
           "status": 200
@@ -138,7 +138,7 @@
           "status": 200
         },
         {
-          "ms": 8,
+          "ms": 9,
           "ok": true,
           "path": "/web.config",
           "status": 404

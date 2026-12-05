@@ -2,335 +2,335 @@
   "id": "mojoportal",
   "stages": {
     "build": {
-      "at": "2026-12-04T08:47:11+00:00",
+      "at": "2026-12-05T11:11:46+00:00",
       "error_count": 0,
       "errors": [],
       "log": "apps\\mojoportal\\logs.windows\\build.log",
-      "seconds": 100,
+      "seconds": 125,
       "status": "pass",
       "summary": null,
-      "webforcore": "packages 0.10.5"
+      "webforcore": "packages 0.10.6"
     },
     "fetch": {
-      "at": "2026-12-04T08:45:30+00:00",
+      "at": "2026-12-05T11:09:40+00:00",
       "commit": "31b4fb1efd121dba2aab58af5ad6b0f30161259e",
       "overlay": true,
       "status": "pass"
     },
     "setup": {
-      "at": "2026-12-04T08:47:12+00:00",
+      "at": "2026-12-05T11:11:47+00:00",
       "created": [
         "mojoportal"
       ],
-      "date": "2026-12-04",
+      "date": "2026-12-05",
       "status": "pass",
       "steps": [],
       "summary": "created mojoportal"
     },
     "smoke": {
-      "at": "2026-12-04T08:47:48+00:00",
+      "at": "2026-12-05T11:12:38+00:00",
       "checks": [
         {
-          "ms": 8279,
+          "ms": 8756,
           "ok": true,
           "path": "/Setup/Default.aspx",
           "status": 200
         },
         {
-          "ms": 4592,
+          "ms": 6755,
           "ok": true,
           "path": "/",
           "status": 200
         },
         {
-          "ms": 465,
+          "ms": 768,
           "ok": true,
           "path": "/Secure/Login.aspx",
           "status": 200
         },
         {
-          "ms": 194,
+          "ms": 269,
           "ok": true,
           "path": "/Secure/Register.aspx",
           "status": 200
         },
         {
-          "ms": 574,
+          "ms": 761,
           "ok": true,
           "path": "/FileManager",
           "status": 200
         },
         {
-          "ms": 57,
+          "ms": 73,
           "ok": true,
           "path": "/api/UserProfile/Property/FirstName",
           "status": 401
         },
         {
-          "ms": 25,
+          "ms": 26,
           "ok": true,
           "path": "/csshandler.ashx?s=1&skin=framework",
           "status": 200
         },
         {
-          "ms": 5,
+          "ms": 6,
           "ok": true,
           "path": "/SearchEngineInfo.ashx",
           "status": 200
         },
         {
-          "ms": 13,
+          "ms": 17,
           "ok": true,
           "path": "/Data/Sites/1/skins/framework/img/favicons/favicon-16x16.png",
           "status": 200
         },
         {
-          "ms": 171,
+          "ms": 232,
           "ok": true,
           "path": "/Secure/Register.aspx",
           "status": 200
         },
         {
           "method": "POST",
-          "ms": 427,
+          "ms": 565,
           "ok": true,
           "path": "/Secure/Register.aspx",
           "status": 200
         },
         {
-          "ms": 36,
+          "ms": 46,
           "ok": true,
           "path": "/Logoff.aspx",
           "status": 302
         },
         {
-          "ms": 184,
+          "ms": 210,
           "ok": true,
           "path": "/Secure/Login.aspx",
           "status": 200
         },
         {
           "method": "POST",
-          "ms": 151,
+          "ms": 189,
           "ok": true,
           "path": "/Secure/Login.aspx",
           "status": 200
         },
         {
-          "ms": 173,
+          "ms": 244,
           "ok": true,
           "path": "/Secure/Login.aspx",
           "status": 200
         },
         {
           "method": "POST",
-          "ms": 139,
+          "ms": 204,
           "ok": true,
           "path": "/Secure/Login.aspx",
           "status": 302
         },
         {
-          "ms": 31,
+          "ms": 44,
           "ok": true,
           "path": "/api/UserProfile/Property/FirstName",
           "status": 200
         },
         {
           "method": "POST",
-          "ms": 32,
+          "ms": 46,
           "ok": true,
           "path": "/api/UserProfile/Property/FirstName",
           "status": 200
         },
         {
-          "ms": 8,
+          "ms": 11,
           "ok": true,
           "path": "/api/UserProfile/Property/FirstName",
           "status": 200
         },
         {
           "method": "POST",
-          "ms": 15,
+          "ms": 19,
           "ok": true,
           "path": "/BadWord/CheckString",
           "status": 200
         },
         {
-          "ms": 7,
+          "ms": 9,
           "ok": true,
           "path": "/Logoff.aspx",
           "status": 302
         },
         {
-          "ms": 150,
+          "ms": 201,
           "ok": true,
           "path": "/Secure/Login.aspx",
           "status": 200
         },
         {
           "method": "POST",
-          "ms": 163,
+          "ms": 230,
           "ok": true,
           "path": "/Secure/Login.aspx",
           "status": 302
         },
         {
-          "ms": 3448,
+          "ms": 4583,
           "ok": true,
           "path": "/Admin/ServerLog.aspx",
           "status": 200
         },
         {
-          "ms": 236,
+          "ms": 280,
           "ok": true,
           "path": "/Admin/PageSettings.aspx?start=1",
           "status": 200
         },
         {
           "method": "POST",
-          "ms": 55,
+          "ms": 69,
           "ok": true,
           "path": "/Admin/PageSettings.aspx?start=1",
           "status": 302
         },
         {
-          "ms": 137,
+          "ms": 191,
           "ok": true,
           "path": "/smoke-probe-page",
           "status": 200
         },
         {
-          "ms": 278,
+          "ms": 250,
           "ok": true,
           "path": "/Admin/PageLayout.aspx?pageid={page}",
           "status": 200
         },
         {
           "method": "POST",
-          "ms": 238,
+          "ms": 256,
           "ok": true,
           "path": "/Admin/PageLayout.aspx?pageid={page}",
           "status": 200
         },
         {
-          "ms": 139,
+          "ms": 229,
           "ok": true,
           "path": "/smoke-probe-page",
           "status": 200
         },
         {
-          "ms": 178,
+          "ms": 250,
           "ok": true,
           "path": "/HtmlEdit.aspx?pageid={page}&mid={module}",
           "status": 200
         },
         {
           "method": "POST",
-          "ms": 179,
+          "ms": 157,
           "ok": true,
           "path": "/HtmlEdit.aspx?pageid={page}&mid={module}",
           "status": 302
         },
         {
-          "ms": 127,
+          "ms": 197,
           "ok": true,
           "path": "/smoke-probe-page",
           "status": 200
         },
         {
-          "ms": 167,
+          "ms": 221,
           "ok": true,
           "path": "/Admin/PageSettings.aspx?pageid={page}",
           "status": 200
         },
         {
           "method": "POST",
-          "ms": 243,
+          "ms": 70,
           "ok": true,
           "path": "/Admin/PageSettings.aspx?pageid={page}",
           "status": 302
         },
         {
-          "ms": 195,
+          "ms": 169,
           "ok": true,
           "path": "/smoke-probe-page",
           "status": 404
         },
         {
-          "ms": 401,
+          "ms": 458,
           "ok": true,
           "path": "/MemberList.aspx?search=smokeprobe",
           "status": 200
         },
         {
-          "ms": 220,
+          "ms": 295,
           "ok": true,
           "path": "/Admin/ManageUsers.aspx?userid={user}",
           "status": 200
         },
         {
           "method": "POST",
-          "ms": 114,
+          "ms": 65,
           "ok": true,
           "path": "/Admin/ManageUsers.aspx?userid={user}",
           "status": 302
         },
         {
-          "ms": 148,
+          "ms": 210,
           "ok": true,
           "path": "/MemberList.aspx",
           "status": 200
         },
         {
-          "ms": 5,
+          "ms": 8,
           "ok": true,
           "path": "/Logoff.aspx",
           "status": 302
         },
         {
-          "ms": 7,
+          "ms": 11,
           "ok": true,
           "path": "/Admin/PageSettings.aspx?start=1",
           "status": 302
         },
         {
-          "ms": 5,
+          "ms": 6,
           "ok": true,
           "path": "/web.config",
           "status": 404
         },
         {
-          "ms": 1,
+          "ms": 2,
           "ok": true,
           "path": "/App_Data/",
           "status": 404
         },
         {
-          "ms": 1,
+          "ms": 2,
           "ok": true,
           "path": "/Global.asax.cs",
           "status": 404
         },
         {
-          "ms": 1,
+          "ms": 2,
           "ok": true,
           "path": "/obj/",
           "status": 404
         },
         {
-          "ms": 1,
+          "ms": 2,
           "ok": true,
           "path": "/packages.config",
           "status": 404
         },
         {
-          "ms": 2,
+          "ms": 3,
           "ok": true,
           "path": "/bin_dotnet/mojoPortal.Web.dll",
           "status": 404
         },
         {
-          "ms": 1,
+          "ms": 2,
           "ok": true,
           "path": "/bin_dotnet/webforcore-host/webforcore-host.dll",
           "status": 404

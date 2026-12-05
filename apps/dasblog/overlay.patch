@@ -146,8 +146,8 @@ index 043030b..5288f42 100644
 -    <Compile Include="StringOperations.cs">
 -      <SubType>Code</SubType>
 -    </Compile>
-+    <!-- webForCore 0.10.5 packages (GitHub release): "webForCore" is the "Always" set. -->
-+    <PackageReference Include="webForCore" Version="0.10.5" />
++    <!-- webForCore 0.10.6 packages (GitHub release): "webForCore" is the "Always" set. -->
++    <PackageReference Include="webForCore" Version="0.10.6" />
    </ItemGroup>
 -  <ItemGroup>
 -    <BootstrapperPackage Include="Microsoft.Net.Client.3.5">
@@ -483,8 +483,8 @@ index 1f01767..abd218c 100644
 -    <Compile Include="InvalidResponseException.cs">
 -      <SubType>Code</SubType>
 -    </Compile>
-+    <!-- webForCore 0.10.5 packages (GitHub release): "webForCore" is the "Always" set. -->
-+    <PackageReference Include="webForCore" Version="0.10.5" />
++    <!-- webForCore 0.10.6 packages (GitHub release): "webForCore" is the "Always" set. -->
++    <PackageReference Include="webForCore" Version="0.10.6" />
    </ItemGroup>
 -  <ItemGroup>
 -    <BootstrapperPackage Include="Microsoft.Net.Client.3.5">
@@ -818,9 +818,9 @@ index 0b8754a..05d6ce8 100644
 -      <SubType>Code</SubType>
 -    </Compile>
 -    <EmbeddedResource Include="CaptchaControl.bmp" />
-+    <!-- webForCore 0.10.5 packages (GitHub release): "webForCore" is the "Always" set (System.Web, and System.Drawing
++    <!-- webForCore 0.10.6 packages (GitHub release): "webForCore" is the "Always" set (System.Web, and System.Drawing
 +         through drawingForCore). -->
-+    <PackageReference Include="webForCore" Version="0.10.5" />
++    <PackageReference Include="webForCore" Version="0.10.6" />
    </ItemGroup>
 -  <ItemGroup>
 -    <Folder Include="My Project\" />
@@ -1223,8 +1223,8 @@ index f423aa2..155beb4 100644
 -      <DependentUpon>XmlStorageSystemClientProxy.cs</DependentUpon>
 -      <SubType>Designer</SubType>
 -    </EmbeddedResource>
-+    <!-- webForCore 0.10.5 packages (GitHub release): "webForCore" is the "Always" set. -->
-+    <PackageReference Include="webForCore" Version="0.10.5" />
++    <!-- webForCore 0.10.6 packages (GitHub release): "webForCore" is the "Always" set. -->
++    <PackageReference Include="webForCore" Version="0.10.6" />
    </ItemGroup>
 +
    <ItemGroup>
@@ -1811,8 +1811,8 @@ index 33f128c..c0acf3a 100644
 -      <SubType>Designer</SubType>
 -    </EmbeddedResource>
 -    <Content Include="license.txt" />
-+    <!-- webForCore 0.10.5 packages (GitHub release): "webForCore" is the "Always" set. -->
-+    <PackageReference Include="webForCore" Version="0.10.5" />
++    <!-- webForCore 0.10.6 packages (GitHub release): "webForCore" is the "Always" set. -->
++    <PackageReference Include="webForCore" Version="0.10.6" />
    </ItemGroup>
 +
    <ItemGroup>
@@ -2448,8 +2448,8 @@ index 7114a59..61b5837 100644
 +
    <ItemGroup>
 -    <Content Include="Resources\PerformCheck.js" />
-+    <!-- webForCore 0.10.5 packages (GitHub release): "webForCore" is the "Always" set. -->
-+    <PackageReference Include="webForCore" Version="0.10.5" />
++    <!-- webForCore 0.10.6 packages (GitHub release): "webForCore" is the "Always" set. -->
++    <PackageReference Include="webForCore" Version="0.10.6" />
    </ItemGroup>
 -  <ItemGroup>
 -    <BootstrapperPackage Include="Microsoft.Net.Client.3.5">
@@ -3209,10 +3209,10 @@ index 6d3684f..66e2360 100644
 -      <ProductName>.NET Framework 3.5 SP1</ProductName>
 -      <Install>false</Install>
 -    </BootstrapperPackage>
-+    <!-- webForCore 0.10.5 packages (GitHub release): "webForCore" is the "Always" set. -->
-+    <PackageReference Include="webForCore" Version="0.10.5" />
++    <!-- webForCore 0.10.6 packages (GitHub release): "webForCore" is the "Always" set. -->
++    <PackageReference Include="webForCore" Version="0.10.6" />
 +    <!-- System.Web.Mobile (SharedBasePage uses its device capabilities). -->
-+    <PackageReference Include="webForCore.Web.Mobile" Version="0.10.5" />
++    <PackageReference Include="webForCore.Web.Mobile" Version="0.10.6" />
    </ItemGroup>
 -  <Import Project="$(MSBuildBinPath)\Microsoft.CSharp.targets" />
 -  <PropertyGroup>
@@ -3925,8 +3925,8 @@ index e4dc1d8..2f5754e 100644
 -      <ProductName>.NET Framework 3.5 SP1</ProductName>
 -      <Install>false</Install>
 -    </BootstrapperPackage>
-+    <!-- webForCore 0.10.5 packages (GitHub release): "webForCore" is the "Always" set. -->
-+    <PackageReference Include="webForCore" Version="0.10.5" />
++    <!-- webForCore 0.10.6 packages (GitHub release): "webForCore" is the "Always" set. -->
++    <PackageReference Include="webForCore" Version="0.10.6" />
 +    <PackageReference Include="System.Resources.Extensions" Version="10.0.0" />
    </ItemGroup>
 -  <Import Project="$(MSBuildBinPath)\Microsoft.CSharp.targets" />
@@ -5891,8 +5891,8 @@ index 672a6b6..e8c3c31 100644
 \ No newline at end of file
 +
 +  <ItemGroup>
-+    <!-- webForCore 0.10.5 packages (GitHub release): "webForCore" is the "Always" set. -->
-+    <PackageReference Include="webForCore" Version="0.10.5" />
++    <!-- webForCore 0.10.6 packages (GitHub release): "webForCore" is the "Always" set. -->
++    <PackageReference Include="webForCore" Version="0.10.6" />
 +  </ItemGroup>
 +
 +  <ItemGroup>

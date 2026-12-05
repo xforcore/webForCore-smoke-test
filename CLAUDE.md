@@ -21,7 +21,7 @@ or solution.
    `status` to `verified`, or `rejected` with the reason in `notes`.
 2. `dotnet run scripts/wfc.cs -- fetch <id>` and `dotnet run scripts/wfc.cs -- assess <id>`. Write the assessment in `apps/<id>/NOTES.md`.
 3. Migrate in `apps/<id>/src/` following `docs/AGENT-MIGRATION.md`, against webForCore's release packages
-   (`PackageReference Include="webForCore" Version="0.10.5"` and the framework packages; `dotnet run scripts/wfc.cs -- packages`
+   (`PackageReference Include="webForCore" Version="0.10.6"` and the framework packages; `dotnet run scripts/wfc.cs -- packages`
    downloads them), not its source. Keep changes minimal; don't modernise the app. Record each change and its
    reason in `NOTES.md` as you go, not afterwards.
 4. `dotnet run scripts/wfc.cs -- build <id>` and `dotnet run scripts/wfc.cs -- smoke <id>` on Linux while migrating, then the CI workflow for

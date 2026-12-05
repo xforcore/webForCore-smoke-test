@@ -151,9 +151,9 @@ index ce64f0b..20050bd 100644
 -    <Compile Include="Properties\AssemblyInfo.cs" />
 -    <Compile Include="Startup.cs" />
 +    <!-- webForCore 0.4.0 packages (GitHub release): "webForCore" is the "Always" set. -->
-+    <PackageReference Include="webForCore" Version="0.10.5" />
-+    <PackageReference Include="webForCore.Web.Http.Owin" Version="0.10.5" />
-+    <PackageReference Include="webForCore.Microsoft.Owin.Host.SystemWeb" Version="0.10.5" />
++    <PackageReference Include="webForCore" Version="0.10.6" />
++    <PackageReference Include="webForCore.Web.Http.Owin" Version="0.10.6" />
++    <PackageReference Include="webForCore.Microsoft.Owin.Host.SystemWeb" Version="0.10.6" />
    </ItemGroup>
 +
    <ItemGroup>

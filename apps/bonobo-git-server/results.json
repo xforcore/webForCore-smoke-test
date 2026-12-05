@@ -26,192 +26,192 @@
       ]
     },
     "build": {
-      "at": "2026-12-04T08:42:24+00:00",
+      "at": "2026-12-05T11:05:31+00:00",
       "error_count": 0,
       "errors": [],
       "log": "apps/bonobo-git-server/logs/build.log",
-      "seconds": 15,
+      "seconds": 20,
       "status": "pass",
       "summary": null,
-      "webforcore": "packages 0.10.5, webForCore-thirdparty 0.8.0"
+      "webforcore": "packages 0.10.6, webForCore-thirdparty 0.8.0"
     },
     "fetch": {
-      "at": "2026-12-04T08:42:09+00:00",
+      "at": "2026-12-05T11:05:11+00:00",
       "commit": "6277ecfe1015b4612795bf8bb0f03ae2dd25b1ad",
       "overlay": true,
       "status": "pass"
     },
     "smoke": {
-      "at": "2026-12-04T08:42:40+00:00",
+      "at": "2026-12-05T11:05:49+00:00",
       "checks": [
         {
-          "ms": 1992,
+          "ms": 2541,
           "ok": true,
           "path": "/Home/LogOn",
           "status": 200
         },
         {
           "method": "POST",
-          "ms": 70,
+          "ms": 93,
           "ok": true,
           "path": "/Home/LogOn",
-          "status": 200
-        },
-        {
-          "method": "POST",
-          "ms": 63,
-          "ok": true,
-          "path": "/Home/LogOn",
-          "status": 302
-        },
-        {
-          "ms": 293,
-          "ok": true,
-          "path": "/Account/Create",
-          "status": 200
-        },
-        {
-          "method": "POST",
-          "ms": 79,
-          "ok": true,
-          "path": "/Account/Create",
-          "status": 302
-        },
-        {
-          "ms": 76,
-          "ok": true,
-          "path": "/Account/Index",
-          "status": 200
-        },
-        {
-          "ms": 41,
-          "ok": true,
-          "path": "/Account/Edit/{user}",
-          "status": 200
-        },
-        {
-          "method": "POST",
-          "ms": 64,
-          "ok": true,
-          "path": "/Account/Edit/{user}",
-          "status": 200
-        },
-        {
-          "ms": 29,
-          "ok": true,
-          "path": "/Account/Detail/{user}",
-          "status": 200
-        },
-        {
-          "ms": 24,
-          "ok": true,
-          "path": "/Account/Delete/{user}",
-          "status": 200
-        },
-        {
-          "method": "POST",
-          "ms": 43,
-          "ok": true,
-          "path": "/Account/Delete/{user}",
-          "status": 302
-        },
-        {
-          "ms": 33,
-          "ok": true,
-          "path": "/Account/Index",
-          "status": 200
-        },
-        {
-          "ms": 306,
-          "ok": true,
-          "path": "/Team/Create",
-          "status": 200
-        },
-        {
-          "method": "POST",
-          "ms": 29,
-          "ok": true,
-          "path": "/Team/Create",
-          "status": 302
-        },
-        {
-          "ms": 41,
-          "ok": true,
-          "path": "/Team/Index",
-          "status": 200
-        },
-        {
-          "ms": 29,
-          "ok": true,
-          "path": "/Team/Delete/{team}",
-          "status": 200
-        },
-        {
-          "method": "POST",
-          "ms": 27,
-          "ok": true,
-          "path": "/Team/Delete/{team}",
-          "status": 302
-        },
-        {
-          "ms": 18,
-          "ok": true,
-          "path": "/Team/Index",
-          "status": 200
-        },
-        {
-          "ms": 615,
-          "ok": true,
-          "path": "/Repository/Create",
-          "status": 200
-        },
-        {
-          "method": "POST",
-          "ms": 60,
-          "ok": true,
-          "path": "/Repository/Create",
-          "status": 302
-        },
-        {
-          "ms": 56,
-          "ok": true,
-          "path": "/Repository/Index",
-          "status": 200
-        },
-        {
-          "ms": 64,
-          "ok": true,
-          "path": "/Repository/Detail/{repo}",
-          "status": 200
-        },
-        {
-          "ms": 55,
-          "ok": true,
-          "path": "/smoke-repo.git/info/refs?service=git-upload-pack",
           "status": 200
         },
         {
           "method": "POST",
           "ms": 40,
           "ok": true,
-          "path": "/smoke-repo.git/git-upload-pack",
+          "path": "/Home/LogOn",
+          "status": 302
+        },
+        {
+          "ms": 422,
+          "ok": true,
+          "path": "/Account/Create",
+          "status": 200
+        },
+        {
+          "method": "POST",
+          "ms": 108,
+          "ok": true,
+          "path": "/Account/Create",
+          "status": 302
+        },
+        {
+          "ms": 101,
+          "ok": true,
+          "path": "/Account/Index",
+          "status": 200
+        },
+        {
+          "ms": 51,
+          "ok": true,
+          "path": "/Account/Edit/{user}",
+          "status": 200
+        },
+        {
+          "method": "POST",
+          "ms": 88,
+          "ok": true,
+          "path": "/Account/Edit/{user}",
           "status": 200
         },
         {
           "ms": 31,
+          "ok": true,
+          "path": "/Account/Detail/{user}",
+          "status": 200
+        },
+        {
+          "ms": 27,
+          "ok": true,
+          "path": "/Account/Delete/{user}",
+          "status": 200
+        },
+        {
+          "method": "POST",
+          "ms": 80,
+          "ok": true,
+          "path": "/Account/Delete/{user}",
+          "status": 302
+        },
+        {
+          "ms": 66,
+          "ok": true,
+          "path": "/Account/Index",
+          "status": 200
+        },
+        {
+          "ms": 311,
+          "ok": true,
+          "path": "/Team/Create",
+          "status": 200
+        },
+        {
+          "method": "POST",
+          "ms": 37,
+          "ok": true,
+          "path": "/Team/Create",
+          "status": 302
+        },
+        {
+          "ms": 50,
+          "ok": true,
+          "path": "/Team/Index",
+          "status": 200
+        },
+        {
+          "ms": 34,
+          "ok": true,
+          "path": "/Team/Delete/{team}",
+          "status": 200
+        },
+        {
+          "method": "POST",
+          "ms": 33,
+          "ok": true,
+          "path": "/Team/Delete/{team}",
+          "status": 302
+        },
+        {
+          "ms": 22,
+          "ok": true,
+          "path": "/Team/Index",
+          "status": 200
+        },
+        {
+          "ms": 852,
+          "ok": true,
+          "path": "/Repository/Create",
+          "status": 200
+        },
+        {
+          "method": "POST",
+          "ms": 56,
+          "ok": true,
+          "path": "/Repository/Create",
+          "status": 302
+        },
+        {
+          "ms": 71,
+          "ok": true,
+          "path": "/Repository/Index",
+          "status": 200
+        },
+        {
+          "ms": 85,
+          "ok": true,
+          "path": "/Repository/Detail/{repo}",
+          "status": 200
+        },
+        {
+          "ms": 73,
+          "ok": true,
+          "path": "/smoke-repo.git/info/refs?service=git-upload-pack",
+          "status": 200
+        },
+        {
+          "method": "POST",
+          "ms": 49,
+          "ok": true,
+          "path": "/smoke-repo.git/git-upload-pack",
+          "status": 200
+        },
+        {
+          "ms": 42,
           "ok": true,
           "path": "/Repository/Delete/{repo}",
           "status": 200
         },
         {
           "method": "POST",
-          "ms": 34,
+          "ms": 46,
           "ok": true,
           "path": "/Repository/Delete/{repo}",
           "status": 302
         },
         {
-          "ms": 23,
+          "ms": 27,
           "ok": true,
           "path": "/Repository/Index",
           "status": 200
@@ -235,13 +235,13 @@
           "status": 404
         },
         {
-          "ms": 1,
+          "ms": 2,
           "ok": true,
           "path": "/obj/",
           "status": 404
         },
         {
-          "ms": 20,
+          "ms": 24,
           "ok": true,
           "path": "/packages.config",
           "status": 200
@@ -253,7 +253,7 @@
           "status": 404
         },
         {
-          "ms": 1,
+          "ms": 2,
           "ok": true,
           "path": "/bin_dotnet/webforcore-host/webforcore-host.dll",
           "status": 404

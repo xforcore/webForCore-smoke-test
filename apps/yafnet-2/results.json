@@ -64,25 +64,25 @@
       ]
     },
     "build": {
-      "at": "2026-12-04T08:47:15+00:00",
+      "at": "2026-12-05T11:12:48+00:00",
       "error_count": 1,
       "errors": [
         "error CS0246: The type or namespace name 'NetStandardPclExport' could not be found (are you missing a using directive or an assembly reference?) "
       ],
       "log": "apps/yafnet-2/logs/build.log",
-      "seconds": 27,
+      "seconds": 20,
       "status": "fail",
       "summary": "1 distinct errors",
-      "webforcore": "packages 0.10.5"
+      "webforcore": "packages 0.10.6"
     },
     "fetch": {
-      "at": "2026-12-04T08:46:47+00:00",
+      "at": "2026-12-05T11:12:28+00:00",
       "commit": "7435be389709e493854b09cdc622115e537544b8",
       "overlay": true,
       "status": "pass"
     },
     "smoke": {
-      "at": "2026-12-04T08:47:15+00:00",
+      "at": "2026-12-05T11:12:49+00:00",
       "status": "skip",
       "summary": "not built (apps/yafnet-2/src/yafsrc/YetAnotherForum.NET/bin_dotnet/YAF.dll missing)"
     }

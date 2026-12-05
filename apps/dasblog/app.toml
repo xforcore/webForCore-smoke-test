@@ -7,8 +7,8 @@ site = "source/newtelligence.DasBlog.Web"
 project = "source/newtelligence.DasBlog.Web/newtelligence.DasBlog.Web.csproj"
 kinds = ["webforms"]
 licence = "MIT"
-status = "blocked"
-notes = "Blocked by F172 (webForCore#257): the post editor fails parsing (BasicDatePicker's System.Design designer), not probed. Otherwise 21/21 on Linux and Windows on webForCore 0.10.5 (round 0.10.5; F171 fixed in 0.10.5). Impersonation of its own identity made a no-op on .NET; VB captcha project by hand."
+status = "migrated"
+notes = "webForCore 0.10.6: passes all probes, 24/24 on Linux and Windows (round 0.10.6), with the blog, archives, search, RSS and Atom, log-in (a Web Forms postback), the administration, and a post written in the editor (F172 fixed in 0.10.6) and shown on the home page. Impersonation of its own identity made a no-op on .NET; VB captcha project by hand. SyndicationService.asmx's help page is a 500 from the app's own [return: XmlAnyElement] on a non-XmlNode type (as on .NET Framework). Not probed: comments, MetaWeblog, e-mail posting."
 
 # The first request compiles the site, so it gets 120 s. The blog (posts are XML files in content/, no database): the
 # home page with the sample post, its permalink (DasBlog's TitleMapper module rewrites the title URL), the archives,
@@ -60,6 +60,25 @@ method = "POST"
 cookies = true
 status = 302
 form = { "__VIEWSTATE" = "{viewstate}", "__VIEWSTATEGENERATOR" = "{generator}", "__EVENTVALIDATION" = "{validation}", "LoginBox$username" = "admin", "LoginBox$password" = "admin", "LoginBox$doSignIn" = "Sign In" }
+
+# The post editor (BasicFrame's BasicDatePicker, a prebuilt control with a System.Design designer: F172), a post saved
+# through it (a postback with its view state), and the post on the home page.
+[[probes]]
+path = "/EditEntry.aspx"
+cookies = true
+contains = "id=\"ctl04_textDate_TextBox\""
+capture = { viewstate = 'id="__VIEWSTATE" value="([^"]*)"', generator = 'id="__VIEWSTATEGENERATOR" value="([^"]*)"', validation = 'id="__EVENTVALIDATION" value="([^"]*)"' }
+
+[[probes]]
+path = "/EditEntry.aspx"
+method = "POST"
+cookies = true
+status = 302
+form = { "__VIEWSTATE" = "{viewstate}", "__VIEWSTATEGENERATOR" = "{generator}", "__EVENTVALIDATION" = "{validation}", "ctl04$entryTitle" = "Smoke test post", "ctl04$MCEID" = "<p>Written through the post editor.</p>", "ctl04$textDate$TextBox" = "", "ctl04$checkBoxPublish" = "on", "ctl04$checkBoxSyndicated" = "on", "ctl04$checkBoxAllowComments" = "on", "ctl04$listLanguages" = "", "ctl04$buttonSave" = "Save" }
+
+[[probes]]
+path = "/default.aspx"
+contains = "Written through the post editor."
 
 [[probes]]
 path = "/EditConfig.aspx"

@@ -13,7 +13,7 @@ kinds = ["mvc", "webapi"]
 licence = "GPL-3.0"
 status = "blocked"
 needs = ["mssql"]
-notes = "Blocked by F174 (webForCore#260, fixed in #261, merged, not released): with webForCore.Compat the administration works (F166 resolved: dashboard, lists, grids, a category created), 33/33 on Linux and Windows with 0.10.5, but its System Information page fails to compile (not probed). Nine of twelve plugins not migrated. Store front, cart, log-in as in round 0.10.5."
+notes = "Blocked: nine of its twelve plugins aren't migrated. Otherwise 34/34 on Linux and Windows on webForCore 0.10.6 (round 0.10.6): the store, cart, log-in, and with webForCore.Compat the administration (F166 resolved: dashboard, lists, grids, a category created, System Information since F174's fix in 0.10.6)."
 
 # SmartStore's install wizard, as its page posts it (an AJAX POST that runs the whole install and answers JSON), into
 # an empty database: the sample data (catalog, blog, news, forums), the admin user, and the plugins found in Plugins/.
@@ -100,7 +100,7 @@ status = 302
 # (the log-in form; it has no anti-forgery token), sees their account page, uses the administration (with
 # webForCore.Compat, F166): the dashboard, the products list and its Telerik grid's AJAX data, a category created through
 # its form (with the anti-forgery token) and found in the categories grid; then logs out (the page then sends them to log
-# in). The System Information page isn't probed: it fails to compile with webForCore.Compat 0.10.5 (F174).
+# in), and the System Information page (it failed to compile with webForCore.Compat 0.10.5, F174).
 [[probes]]
 path = "/cart/addproductsimple/24?forceredirection=False"
 method = "POST"
@@ -168,6 +168,11 @@ method = "POST"
 cookies = true
 status = 302
 form = { __RequestVerificationToken = "{token}", Id = "0", Name = "Smoke test category", Published = "true", DisplayOrder = "0", save = "save" }
+
+[[probes]]
+path = "/admin/common/systeminfo"
+cookies = true
+contains = "<title>System information / Smartstore administration"
 
 [[probes]]
 path = "/admin/category/List"

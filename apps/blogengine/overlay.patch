@@ -462,8 +462,8 @@ index 47d8bb3..2ad030b 100644
 +
 +  <ItemGroup>
 +    <!-- webForCore 0.9.0 packages (GitHub release): "webForCore" is the "Always" set. -->
-+    <PackageReference Include="webForCore" Version="0.10.5" />
-+    <PackageReference Include="webForCore.Serialization.Formatters" Version="0.10.5" />
++    <PackageReference Include="webForCore" Version="0.10.6" />
++    <PackageReference Include="webForCore.Serialization.Formatters" Version="0.10.6" />
 +  </ItemGroup>
 +
 +  <ItemGroup>
@@ -3222,13 +3222,13 @@ index 8c97c76..a1b906e 100644
 -      <DependentUpon>PostList.ascx</DependentUpon>
 -    </Compile>
 +    <!-- webForCore 0.9.0 packages (GitHub release): "webForCore" is the "Always" set. -->
-+    <PackageReference Include="webForCore" Version="0.10.5" />
-+    <PackageReference Include="webForCore.Web.Http.WebHost" Version="0.10.5" />
-+    <PackageReference Include="webForCore.Web.Helpers" Version="0.10.5" />
-+    <PackageReference Include="webForCore.Web.WebPages.Razor" Version="0.10.5" />
-+    <PackageReference Include="webForCore.Web.WebPages.Deployment" Version="0.10.5" />
-+    <PackageReference Include="webForCore.Web.Optimization" Version="0.10.5" />
-+    <PackageReference Include="webForCore.WebGrease" Version="0.10.5" />
++    <PackageReference Include="webForCore" Version="0.10.6" />
++    <PackageReference Include="webForCore.Web.Http.WebHost" Version="0.10.6" />
++    <PackageReference Include="webForCore.Web.Helpers" Version="0.10.6" />
++    <PackageReference Include="webForCore.Web.WebPages.Razor" Version="0.10.6" />
++    <PackageReference Include="webForCore.Web.WebPages.Deployment" Version="0.10.6" />
++    <PackageReference Include="webForCore.Web.Optimization" Version="0.10.6" />
++    <PackageReference Include="webForCore.WebGrease" Version="0.10.6" />
    </ItemGroup>
 +
    <ItemGroup>
