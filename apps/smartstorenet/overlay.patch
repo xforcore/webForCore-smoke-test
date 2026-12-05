@@ -73,7 +73,7 @@ index d8a3f158a..315bc0563 100644
  
              Logger.DebugFormat("Setting native DLL path to '{0}'.", dir);
 diff --git a/src/Libraries/SmartStore.Core/SmartStore.Core.csproj b/src/Libraries/SmartStore.Core/SmartStore.Core.csproj
-index cd84ae426..f8d4dfd18 100644
+index cd84ae426..c34bcc2c4 100644
 --- a/src/Libraries/SmartStore.Core/SmartStore.Core.csproj
 +++ b/src/Libraries/SmartStore.Core/SmartStore.Core.csproj
 @@ -1,810 +1,51 @@
@@ -1784,7 +1784,7 @@ index 8f1ac6d21..85b53d004 100644
                  var buffer = File.ReadAllBytes(path);
                  var now = DateTime.UtcNow;
 diff --git a/src/Libraries/SmartStore.Data/SmartStore.Data.csproj b/src/Libraries/SmartStore.Data/SmartStore.Data.csproj
-index fb594ed6a..0f94a5786 100644
+index fb594ed6a..580118703 100644
 --- a/src/Libraries/SmartStore.Data/SmartStore.Data.csproj
 +++ b/src/Libraries/SmartStore.Data/SmartStore.Data.csproj
 @@ -1,1016 +1,51 @@
@@ -3908,7 +3908,7 @@ index 37045b041..1ddaac229 100644
  namespace SmartStore.Services.Messages
  {
 diff --git a/src/Libraries/SmartStore.Services/SmartStore.Services.csproj b/src/Libraries/SmartStore.Services/SmartStore.Services.csproj
-index 377945466..fb87be09d 100644
+index 377945466..7d81b554d 100644
 --- a/src/Libraries/SmartStore.Services/SmartStore.Services.csproj
 +++ b/src/Libraries/SmartStore.Services/SmartStore.Services.csproj
 @@ -1,845 +1,60 @@
@@ -5671,7 +5671,7 @@ similarity index 100%
 rename from src/Libraries/SmartStore.Services/packages.config
 rename to src/Libraries/SmartStore.Services/packages.config.netfx
 diff --git a/src/Plugins/SmartStore.OfflinePayment/SmartStore.OfflinePayment.csproj b/src/Plugins/SmartStore.OfflinePayment/SmartStore.OfflinePayment.csproj
-index b392fe891..fa100dfd9 100644
+index b392fe891..60d74be10 100644
 --- a/src/Plugins/SmartStore.OfflinePayment/SmartStore.OfflinePayment.csproj
 +++ b/src/Plugins/SmartStore.OfflinePayment/SmartStore.OfflinePayment.csproj
 @@ -1,271 +1,52 @@
@@ -6266,7 +6266,7 @@ index 000000000..b392fe891
 +</Project>
 \ No newline at end of file
 diff --git a/src/Plugins/SmartStore.Shipping/SmartStore.Shipping.csproj b/src/Plugins/SmartStore.Shipping/SmartStore.Shipping.csproj
-index 77449e7c9..799edaa7c 100644
+index 77449e7c9..1304b08ea 100644
 --- a/src/Plugins/SmartStore.Shipping/SmartStore.Shipping.csproj
 +++ b/src/Plugins/SmartStore.Shipping/SmartStore.Shipping.csproj
 @@ -1,275 +1,50 @@
@@ -6867,7 +6867,7 @@ index 000000000..77449e7c9
 +</Project>
 \ No newline at end of file
 diff --git a/src/Plugins/SmartStore.Tax/SmartStore.Tax.csproj b/src/Plugins/SmartStore.Tax/SmartStore.Tax.csproj
-index 4f0f0c8a6..1b8d8e871 100644
+index 4f0f0c8a6..275a69e66 100644
 --- a/src/Plugins/SmartStore.Tax/SmartStore.Tax.csproj
 +++ b/src/Plugins/SmartStore.Tax/SmartStore.Tax.csproj
 @@ -1,277 +1,52 @@
@@ -7499,7 +7499,7 @@ index 1ee8d1b69..63ec85ea8 100644
              {
                  foreach (FileSystemAccessRule rule in rules)
 diff --git a/src/Presentation/SmartStore.Web.Framework/SmartStore.Web.Framework.csproj b/src/Presentation/SmartStore.Web.Framework/SmartStore.Web.Framework.csproj
-index 3af5f9ff8..c150162e6 100644
+index 3af5f9ff8..87d2e16d8 100644
 --- a/src/Presentation/SmartStore.Web.Framework/SmartStore.Web.Framework.csproj
 +++ b/src/Presentation/SmartStore.Web.Framework/SmartStore.Web.Framework.csproj
 @@ -1,521 +1,70 @@
@@ -8650,7 +8650,7 @@ index 88b2d9018..e31d0ec40 100644
  namespace SmartStore.Admin.Controllers
  {
 diff --git a/src/Presentation/SmartStore.Web/Administration/SmartStore.Admin.csproj b/src/Presentation/SmartStore.Web/Administration/SmartStore.Admin.csproj
-index 27cf819bd..46d05f10a 100644
+index 27cf819bd..53068abd9 100644
 --- a/src/Presentation/SmartStore.Web/Administration/SmartStore.Admin.csproj
 +++ b/src/Presentation/SmartStore.Web/Administration/SmartStore.Admin.csproj
 @@ -1,1390 +1,55 @@
@@ -11527,10 +11527,10 @@ index 000000000..5d40232a1
 +    }
 +}
 diff --git a/src/Presentation/SmartStore.Web/SmartStore.Web.csproj b/src/Presentation/SmartStore.Web/SmartStore.Web.csproj
-index c96f601e5..ceedbe069 100644
+index c96f601e5..2bf6c6b10 100644
 --- a/src/Presentation/SmartStore.Web/SmartStore.Web.csproj
 +++ b/src/Presentation/SmartStore.Web/SmartStore.Web.csproj
-@@ -1,2170 +1,97 @@
+@@ -1,2170 +1,100 @@
 -﻿<?xml version="1.0" encoding="utf-8"?>
 -<Project ToolsVersion="15.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
 -  <Import Project="..\..\packages\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.3.6.0\build\net472\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.targets" Condition="Exists('..\..\packages\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.3.6.0\build\net472\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.targets')" />
@@ -13544,6 +13544,9 @@ index c96f601e5..ceedbe069 100644
 -    </Content>
 +    <!-- webForCore 0.8.0 packages (GitHub release): "webForCore" is the "Always" set. -->
 +    <PackageReference Include="webForCore" Version="0.10.5" />
++    <!-- smoke test: webForCore.Compat (optional), for Telerik.Web.Mvc, SmartStore's checked-in .NET Framework build, which
++         calls AppDomain.DefineDynamicAssembly (F166; webForCore's MIGRATING.md). -->
++    <PackageReference Include="webForCore.Compat" Version="0.10.5" />
 +    <PackageReference Include="webForCore.Web.Mvc" Version="0.10.5" />
 +    <PackageReference Include="webForCore.Web.WebPages.Deployment" Version="0.10.5" />
 +    <PackageReference Include="webForCore.Web.Optimization" Version="0.10.5" />

@@ -195,7 +195,7 @@ Repro sites are small enough to paste: a `Program.cs` as in
 | [F159](#f159) | `AppDomain.CurrentDomain.RelativeSearchPath` is null on .NET (the application's `bin` on IIS) | guide gap | carrotcake-cms-mvc | [#177](https://github.com/xforcore/webForCore/issues/177) |
 | [F164](#f164) | The guide adds `UseAspNetCoreSessionProvider()` (out-of-process, serialized session state) to every app that uses `Session`; an `InProc` app with values that aren't serializable (MVC `TempData`) fails | guide gap | mvcforum | [#180](https://github.com/xforcore/webForCore/issues/180) |
 | [F165](#f165) | webForCore.AutoMapperLegacy needs C# 14, so F83's `<LangVersion>` fix can't be used: `array.Contains(x)` in an expression tree becomes `MemoryExtensions.Contains(op_Implicit(array), x)`, which Umbraco 7's SQL expression visitor rejects | app/environment (webForCore-thirdparty) | umbraco-7 | [thirdparty#14](https://github.com/xforcore/webForCore-thirdparty/issues/14) |
-| [F166](#f166) | Telerik.Web.Mvc (SmartStoreNET's checked-in .NET Framework build) calls `AppDomain.DefineDynamicAssembly`, which .NET doesn't have: every administration page is a 500 | app/environment | smartstorenet | - |
+| [F166](#f166) | Telerik.Web.Mvc (SmartStoreNET's checked-in .NET Framework build) calls `AppDomain.DefineDynamicAssembly`, which .NET doesn't have: every administration page is a 500 (works with webForCore.Compat 0.10.5) | app/environment | smartstorenet | - |
 | [F167](#f167) | Windows: a long request (DNN's install) is cut about 5 s after its own change to `bin` recycles the worker; .NET Framework drains in-flight requests for `<httpRuntime shutdownTimeout>` (DNN: 120 s) | webForCore bug (cause not confirmed) | dnn-platform-9 | [#181](https://github.com/xforcore/webForCore/issues/181) |
 | [F168](#f168) | Windows, intermittent: Umbraco 7's content save answers "Error mapping types. IContent -> ContentItemDisplay" (AutoMapper 12 through webForCore.AutoMapperLegacy) | not classified (cause not found) | umbraco-7 | - |
 | [F169](#f169) | `HttpResponse.ClientDisconnectedToken` throws `PlatformNotSupportedException` (an integrated-pipeline API): ASP.NET Boilerplate passes it to every EF query, so logging in fails (fixed in 0.10.5) | webForCore bug | abp-mvc5-template | [#252](https://github.com/xforcore/webForCore/issues/252) |
@@ -203,6 +203,7 @@ Repro sites are small enough to paste: a `Program.cs` as in
 | [F171](#f171) | A web.config that declares `<section name="uri">` as .NET Framework's machine.config does is a Configuration Error ("already defined") (fixed in 0.10.5) | webForCore bug | dasblog | [#255](https://github.com/xforcore/webForCore/issues/255) |
 | [F172](#f172) | A prebuilt control whose `[Designer(typeof(...))]` derives from System.Design fails page parsing (BasicDatePicker in DasBlog's post editor) | webForCore gap | dasblog | [#257](https://github.com/xforcore/webForCore/issues/257) |
 | [F173](#f173) | `licenses.licx` fails the build: .NET's MSBuild has no license compiler (MSB4803) | guide gap | dasblog | [#258](https://github.com/xforcore/webForCore/issues/258) |
+| [F174](#f174) | With webForCore.Compat, a page or view that names `AppDomain` fails to compile at run time (CS0433: the type in both WebFormsForCore.Compat and System.Private.CoreLib) | webForCore bug | smartstorenet | [#260](https://github.com/xforcore/webForCore/issues/260), fixed in [#261](https://github.com/xforcore/webForCore/pull/261) (not merged yet) |
 ---
 
 ## F1
@@ -2702,6 +2703,9 @@ App/environment (the library's, the same kind as Castle.Core 3's in F100; webFor
   rebuilt or replaced, beyond a migration. The store front doesn't use it and works.
 - The guide's symptom table (AGENT-MIGRATION.md, MIGRATING.md) names this error for Autofac.Configuration 3, Castle.Core
   3 and NHibernate 4 only; Telerik.Web.Mvc could join the list, but there is no newer version to point to.
+- **Works with webForCore.Compat (0.10.5)**, the optional package that gives .NET Framework DLLs `AppDomain`'s removed
+  members: with it the administration works on Linux, its dashboard, lists, Telerik grids' AJAX data and forms (a
+  category created), 33/33 with the probes added for it. Its System Information page then fails to compile (F174).
 
 ## F167
 
@@ -2808,3 +2812,18 @@ Guide gap. Raised as [#258](https://github.com/xforcore/webForCore/issues/258). 
 
 - **Apps:** dasblog (its licx lists FreeTextBox). `<EmbeddedResource Remove="licenses.licx" />` builds it; FreeTextBox's
   free edition needs no compiled license.
+
+## F174
+
+**With webForCore.Compat, a page, view or App_Code file that names `AppDomain` fails to compile at run time: `CS0433:
+The type 'AppDomain' exists in both 'WebFormsForCore.Compat' and 'System.Private.CoreLib'`.** webForCore bug. Raised as
+[#260](https://github.com/xforcore/webForCore/issues/260), fixed in [#261](https://github.com/xforcore/webForCore/pull/261)
+(not merged yet). Found on 0.10.5, on Linux.
+
+- **Apps:** smartstorenet (with webForCore.Compat, F166): the administration's System Information page
+  (`Administration/Views/Common/SystemInfo.cshtml`, line 248).
+- **Cause:** Compat's assemblies are runtime-only for the application's own build, but run-time compilation references
+  every assembly in bin (`<add assembly="*"/>`), WebFormsForCore.Compat.dll included.
+- **Reproduction:** webForCore's compat smoke test (`tools/ci/compat-smoke.sh`) gains `Uses.aspx`, whose inline code uses
+  `AppDomain`: a compilation error with the 0.10.5 packages and webForCore.Compat, `System.Private.CoreLib`'s `AppDomain`
+  with #261.

@@ -1,8 +1,8 @@
 # SmartStoreNET: migration notes
 
-Status: blocked (round 0.9.0, webForCore 0.9.0): it builds (F87 fixed), installs and serves the store, 27/27 on Linux, but
-the administration is a 500 on every page ([F166](../../FINDINGS.md#f166): Telerik.Web.Mvc on .NET), and nine of its
-twelve plugins aren't migrated. Source:
+Status: blocked by [F174](../../FINDINGS.md#f174) (webForCore#260, fixed in #261, not released): with webForCore.Compat
+the administration works (F166 resolved), 33/33 on Linux with webForCore 0.10.5, but its System Information page fails
+to compile. Nine of its twelve plugins aren't migrated. Source:
 https://github.com/smartstore/SmartStoreNET at `b6520754` (the head of the default branch, `4.x`: 4.2.x, the last
 release line on .NET Framework before Smartstore moved to ASP.NET Core). GPL-3.0. The web project
 (`src/Presentation/SmartStore.Web`) targets .NET Framework 4.7.2 with System.Web.
@@ -151,11 +151,26 @@ From the assessment, not reached yet:
   `Application_Start` instead of before it (webForCore#251, fixed in 0.10.5; 0.9.0 passed when the JIT profile's replay
   happened to load the assembly first).
 - **Round 0.10.5:** 27/27 on Linux and Windows.
+- **webForCore.Compat 0.10.5 (Linux):** 33/33, with six probes for the administration after the admin logs in: the
+  dashboard, the products list, its grid's AJAX data (POST), the new-category form, the category posted with its
+  anti-forgery token (302), and the categories grid listing it. Checked by hand as well: orders, customers, categories,
+  manufacturers, catalog settings, plugins, stores, topics, blog, news, forums, languages, currencies, scheduled tasks
+  and the log render, and the orders and customers grids return their data. The System Information page fails to
+  compile (F174, not probed); with #261's packages (a local 0.10.5.1 build) it renders.
+
+## webForCore.Compat (F166)
+
+`SmartStore.Web.csproj` references `webForCore.Compat` (0.10.5), webForCore's optional package for .NET Framework DLLs
+that call `AppDomain` members .NET removed (MIGRATING.md). Telerik.Web.Mvc (`lib/Telerik`, SmartStore's checked-in
+.NET Framework build) builds its grids' types with `AppDomain.DefineDynamicAssembly`; with the package every
+administration page renders. No other change.
 
 ## Open problems
 
-- [F166](../../FINDINGS.md#f166) (app/environment): Telerik.Web.Mvc calls `AppDomain.DefineDynamicAssembly`; the
-  administration is a 500 on every page.
+- [F174](../../FINDINGS.md#f174) (webForCore bug, #260): with webForCore.Compat, the System Information page fails to
+  compile; fixed in #261, not released.
+- [F166](../../FINDINGS.md#f166) (app/environment): Telerik.Web.Mvc calls `AppDomain.DefineDynamicAssembly`; resolved
+  with webForCore.Compat 0.10.5.
 - Nine plugins not migrated (above).
 - [F87](../../FINDINGS.md#f87): fixed in 0.9.0.
 - [F84](../../FINDINGS.md#f84) (guide gap): `AppDomain.DynamicDirectory` is null; fixed in the overlay.
