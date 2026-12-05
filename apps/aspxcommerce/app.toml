@@ -8,6 +8,7 @@ project = "SageFrame/SageFrame.csproj"
 kinds = ["webforms"]
 licence = "MIT"
 status = "verified"
+needs = ["mssql"]
 # The install writes the connection string, the version and their backups; the store bundles its scripts and
 # stylesheets into Optimized/; webForCore writes App_Data/machine.config.
 generated = ["SageFrame/connectionstring.config", "SageFrame/version.config", "SageFrame/Config/**", "SageFrame/Optimized/**", "SageFrame/App_Data/machine.config"]
