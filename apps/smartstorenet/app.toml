@@ -100,7 +100,7 @@ status = 302
 # (the log-in form; it has no anti-forgery token), sees their account page, uses the administration (with
 # webForCore.Compat, F166): the dashboard, the products list and its Telerik grid's AJAX data, a category created through
 # its form (with the anti-forgery token) and found in the categories grid; then logs out (the page then sends them to log
-# in). The System Information page isn't probed: it fails to compile with webForCore.Compat 0.10.5 (F174).
+# in), and the System Information page (it failed to compile with webForCore.Compat 0.10.5, F174).
 [[probes]]
 path = "/cart/addproductsimple/24?forceredirection=False"
 method = "POST"
@@ -168,6 +168,11 @@ method = "POST"
 cookies = true
 status = 302
 form = { __RequestVerificationToken = "{token}", Id = "0", Name = "Smoke test category", Published = "true", DisplayOrder = "0", save = "save" }
+
+[[probes]]
+path = "/admin/common/systeminfo"
+cookies = true
+contains = "<title>System information / Smartstore administration"
 
 [[probes]]
 path = "/admin/category/List"

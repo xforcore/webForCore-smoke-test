@@ -797,10 +797,10 @@ index ae39b67..43495c8 100644
 -      <DependentUpon>HAProxy.cshtml</DependentUpon>
 -    </Content>
 +    <!-- webForCore 0.5.0 packages (GitHub release): "webForCore" is the "Always" set. -->
-+    <PackageReference Include="webForCore" Version="0.10.5" />
-+    <PackageReference Include="webForCore.Web.Mvc" Version="0.10.5" />
-+    <PackageReference Include="webForCore.Web.Optimization" Version="0.10.5" />
-+    <PackageReference Include="webForCore.WebGrease" Version="0.10.5" />
++    <PackageReference Include="webForCore" Version="0.10.6" />
++    <PackageReference Include="webForCore.Web.Mvc" Version="0.10.6" />
++    <PackageReference Include="webForCore.Web.Optimization" Version="0.10.6" />
++    <PackageReference Include="webForCore.WebGrease" Version="0.10.6" />
    </ItemGroup>
 +
    <ItemGroup>

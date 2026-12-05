@@ -169,9 +169,9 @@ index 22bff01..691356b 100644
 -    <Compile Include="Models\MyDataContext.cs" />
 -    <Compile Include="Properties\AssemblyInfo.cs" />
 +    <!-- webForCore 0.4.0 packages (GitHub release): "webForCore" is the "Always" set. -->
-+    <PackageReference Include="webForCore" Version="0.10.5" />
-+    <PackageReference Include="webForCore.Web.Mvc" Version="0.10.5" />
-+    <PackageReference Include="webForCore.Web.WebPages.Deployment" Version="0.10.5" />
++    <PackageReference Include="webForCore" Version="0.10.6" />
++    <PackageReference Include="webForCore.Web.Mvc" Version="0.10.6" />
++    <PackageReference Include="webForCore.Web.WebPages.Deployment" Version="0.10.6" />
    </ItemGroup>
 +
    <ItemGroup>
