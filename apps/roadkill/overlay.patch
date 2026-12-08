@@ -673,13 +673,13 @@ index 5987c72..87b0b2d 100644
 +
 +  <ItemGroup>
 +    <!-- webForCore 0.4.0 packages (GitHub release): "webForCore" is the "Always" set. -->
-+    <PackageReference Include="webForCore" Version="0.10.6" />
-+    <PackageReference Include="webForCore.Web.Mvc" Version="0.10.6" />
-+    <PackageReference Include="webForCore.Web.Http.WebHost" Version="0.10.6" />
-+    <PackageReference Include="webForCore.Web.Http.Owin" Version="0.10.6" />
-+    <PackageReference Include="webForCore.Web.WebPages.Deployment" Version="0.10.6" />
-+    <PackageReference Include="webForCore.Microsoft.Owin.Host.SystemWeb" Version="0.10.6" />
-+    <PackageReference Include="webForCore.WebGrease" Version="0.10.6" />
++    <PackageReference Include="webForCore" Version="0.10.7" />
++    <PackageReference Include="webForCore.Web.Mvc" Version="0.10.7" />
++    <PackageReference Include="webForCore.Web.Http.WebHost" Version="0.10.7" />
++    <PackageReference Include="webForCore.Web.Http.Owin" Version="0.10.7" />
++    <PackageReference Include="webForCore.Web.WebPages.Deployment" Version="0.10.7" />
++    <PackageReference Include="webForCore.Microsoft.Owin.Host.SystemWeb" Version="0.10.7" />
++    <PackageReference Include="webForCore.WebGrease" Version="0.10.7" />
 +  </ItemGroup>
 +
 +  <ItemGroup>
@@ -1543,9 +1543,9 @@ index 3eab60a..e208b16 100644
 -    <Compile Include="Text\BuiltIn\ToC\TocPlugin.cs" />
 -    <Compile Include="Text\BuiltIn\ToC\Tree.cs" />
 +    <!-- webForCore 0.4.0 packages (GitHub release): "webForCore" is the "Always" set. -->
-+    <PackageReference Include="webForCore" Version="0.10.6" />
-+    <PackageReference Include="webForCore.Web.Mvc" Version="0.10.6" />
-+    <PackageReference Include="webForCore.Web.WebPages.Deployment" Version="0.10.6" />
++    <PackageReference Include="webForCore" Version="0.10.7" />
++    <PackageReference Include="webForCore.Web.Mvc" Version="0.10.7" />
++    <PackageReference Include="webForCore.Web.WebPages.Deployment" Version="0.10.7" />
    </ItemGroup>
 +
    <ItemGroup>
@@ -2542,11 +2542,11 @@ index 00fdc71..e5a1ac7 100644
 +
 +  <ItemGroup>
 +    <!-- webForCore 0.4.0 packages (GitHub release): "webForCore" is the "Always" set. -->
-+    <PackageReference Include="webForCore" Version="0.10.6" />
-+    <PackageReference Include="webForCore.Web.Mvc" Version="0.10.6" />
-+    <PackageReference Include="webForCore.Web.Http.WebHost" Version="0.10.6" />
-+    <PackageReference Include="webForCore.Web.WebPages.Deployment" Version="0.10.6" />
-+    <PackageReference Include="webForCore.Microsoft.Owin.Host.SystemWeb" Version="0.10.6" />
++    <PackageReference Include="webForCore" Version="0.10.7" />
++    <PackageReference Include="webForCore.Web.Mvc" Version="0.10.7" />
++    <PackageReference Include="webForCore.Web.Http.WebHost" Version="0.10.7" />
++    <PackageReference Include="webForCore.Web.WebPages.Deployment" Version="0.10.7" />
++    <PackageReference Include="webForCore.Microsoft.Owin.Host.SystemWeb" Version="0.10.7" />
 +  </ItemGroup>
 +
 +  <ItemGroup>

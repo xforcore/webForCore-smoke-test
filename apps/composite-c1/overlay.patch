@@ -1555,9 +1555,9 @@ index 7d475107..094d1659 100644
 +
 +  <ItemGroup>
 +    <!-- webForCore 0.8.0 packages (GitHub release): "webForCore" is the "Always" set. -->
-+    <PackageReference Include="webForCore" Version="0.10.6" />
-+    <PackageReference Include="webForCore.Web.Helpers" Version="0.10.6" />
-+    <PackageReference Include="webForCore.Web.WebPages.Razor" Version="0.10.6" />
++    <PackageReference Include="webForCore" Version="0.10.7" />
++    <PackageReference Include="webForCore.Web.Helpers" Version="0.10.7" />
++    <PackageReference Include="webForCore.Web.WebPages.Razor" Version="0.10.7" />
 +  </ItemGroup>
 +
 +  <ItemGroup>
@@ -5776,9 +5776,9 @@ index d889d78e..97edfb85 100644
 +
 +  <ItemGroup>
 +    <!-- webForCore 0.8.0 packages (GitHub release): "webForCore" is the "Always" set. -->
-+    <PackageReference Include="webForCore" Version="0.10.6" />
-+    <PackageReference Include="webForCore.Web.Helpers" Version="0.10.6" />
-+    <PackageReference Include="webForCore.Web.WebPages.Razor" Version="0.10.6" />
++    <PackageReference Include="webForCore" Version="0.10.7" />
++    <PackageReference Include="webForCore.Web.Helpers" Version="0.10.7" />
++    <PackageReference Include="webForCore.Web.WebPages.Razor" Version="0.10.7" />
 +  </ItemGroup>
 +
 +  <ItemGroup>
@@ -11625,10 +11625,10 @@ index 48fd1e83..bd36724b 100644
 +
 +  <ItemGroup>
 +    <!-- webForCore 0.8.0 packages (GitHub release): "webForCore" is the "Always" set. -->
-+    <PackageReference Include="webForCore" Version="0.10.6" />
-+    <PackageReference Include="webForCore.Web.Helpers" Version="0.10.6" />
-+    <PackageReference Include="webForCore.Web.WebPages.Razor" Version="0.10.6" />
-+    <PackageReference Include="webForCore.Web.WebPages.Deployment" Version="0.10.6" />
++    <PackageReference Include="webForCore" Version="0.10.7" />
++    <PackageReference Include="webForCore.Web.Helpers" Version="0.10.7" />
++    <PackageReference Include="webForCore.Web.WebPages.Razor" Version="0.10.7" />
++    <PackageReference Include="webForCore.Web.WebPages.Deployment" Version="0.10.7" />
 +  </ItemGroup>
 +
 +  <ItemGroup>

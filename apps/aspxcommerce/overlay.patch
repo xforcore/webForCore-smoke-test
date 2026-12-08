@@ -158,8 +158,8 @@ index d682f30..68c0feb 100644
 -      <Project>{E01DB85D-70F0-4A32-AD9D-9D5CA1771D85}</Project>
 -      <Name>SageFrame.Core</Name>
 -    </ProjectReference>
-+    <!-- webForCore 0.10.6 packages (GitHub release): "webForCore" is the "Always" set. -->
-+    <PackageReference Include="webForCore" Version="0.10.6" />
++    <!-- webForCore 0.10.7 packages (GitHub release): "webForCore" is the "Always" set. -->
++    <PackageReference Include="webForCore" Version="0.10.7" />
    </ItemGroup>
 +
    <ItemGroup>
@@ -423,8 +423,8 @@ index 56fbafe..2ff4734 100644
 -    <Compile Include="Services\AdminNotificationWebService.cs">
 -      <SubType>Component</SubType>
 -    </Compile>
-+    <!-- webForCore 0.10.6 packages (GitHub release): "webForCore" is the "Always" set. -->
-+    <PackageReference Include="webForCore" Version="0.10.6" />
++    <!-- webForCore 0.10.7 packages (GitHub release): "webForCore" is the "Always" set. -->
++    <PackageReference Include="webForCore" Version="0.10.7" />
    </ItemGroup>
 +
    <ItemGroup>
@@ -653,8 +653,8 @@ index 3572727..f87af9a 100644
 -      <Project>{E01DB85D-70F0-4A32-AD9D-9D5CA1771D85}</Project>
 -      <Name>SageFrame.Core</Name>
 -    </ProjectReference>
-+    <!-- webForCore 0.10.6 packages (GitHub release): "webForCore" is the "Always" set. -->
-+    <PackageReference Include="webForCore" Version="0.10.6" />
++    <!-- webForCore 0.10.7 packages (GitHub release): "webForCore" is the "Always" set. -->
++    <PackageReference Include="webForCore" Version="0.10.7" />
    </ItemGroup>
 +
    <ItemGroup>
@@ -930,8 +930,8 @@ index 1dd2391..96eddac 100644
 -      <Project>{E01DB85D-70F0-4A32-AD9D-9D5CA1771D85}</Project>
 -      <Name>SageFrame.Core</Name>
 -    </ProjectReference>
-+    <!-- webForCore 0.10.6 packages (GitHub release): "webForCore" is the "Always" set. -->
-+    <PackageReference Include="webForCore" Version="0.10.6" />
++    <!-- webForCore 0.10.7 packages (GitHub release): "webForCore" is the "Always" set. -->
++    <PackageReference Include="webForCore" Version="0.10.7" />
    </ItemGroup>
 +
    <ItemGroup>
@@ -1208,8 +1208,8 @@ index 845aa9f..26c2f5e 100644
 -    <Content Include="web.Debug.config">
 -      <DependentUpon>web.config</DependentUpon>
 -    </Content>
-+    <!-- webForCore 0.10.6 packages (GitHub release): "webForCore" is the "Always" set. -->
-+    <PackageReference Include="webForCore" Version="0.10.6" />
++    <!-- webForCore 0.10.7 packages (GitHub release): "webForCore" is the "Always" set. -->
++    <PackageReference Include="webForCore" Version="0.10.7" />
    </ItemGroup>
 +
    <ItemGroup>
@@ -1463,8 +1463,8 @@ index 53408e2..aa09e14 100644
 -    <Compile Include="Entity\SaveCompareItemInfo.cs" />
 -    <Compile Include="Properties\AssemblyInfo.cs" />
 -    <Compile Include="Provider\CompareItemProvider.cs" />
-+    <!-- webForCore 0.10.6 packages (GitHub release): "webForCore" is the "Always" set. -->
-+    <PackageReference Include="webForCore" Version="0.10.6" />
++    <!-- webForCore 0.10.7 packages (GitHub release): "webForCore" is the "Always" set. -->
++    <PackageReference Include="webForCore" Version="0.10.7" />
    </ItemGroup>
 +
    <ItemGroup>
@@ -2210,10 +2210,10 @@ index c2d720a..804eca1 100644
 +
    <ItemGroup>
 -    <Folder Include="Shared\" />
-+    <!-- webForCore 0.10.6 packages (GitHub release): "webForCore" is the "Always" set. -->
++    <!-- webForCore 0.10.7 packages (GitHub release): "webForCore" is the "Always" set. -->
 +    <PackageReference Include="DocumentFormat.OpenXml" Version="2.20.0" /> <!-- smoke test: was bin's DocumentFormat.OpenXml 2.0 (not in the repository) -->
 +    <PackageReference Include="iTextSharp" Version="5.5.13.4" /> <!-- smoke test: was itextsharp 5.1.1 (not in the repository) -->
-+    <PackageReference Include="webForCore" Version="0.10.6" />
++    <PackageReference Include="webForCore" Version="0.10.7" />
    </ItemGroup>
 +
    <ItemGroup>
@@ -2972,8 +2972,8 @@ index 14c2614..a450724 100644
 -    <Compile Include="Entity\ImageSettings.cs" />
 -    <Compile Include="Entity\ImageTypeInfo.cs" />
 -    <Compile Include="Properties\AssemblyInfo.cs" />
-+    <!-- webForCore 0.10.6 packages (GitHub release): "webForCore" is the "Always" set. -->
-+    <PackageReference Include="webForCore" Version="0.10.6" />
++    <!-- webForCore 0.10.7 packages (GitHub release): "webForCore" is the "Always" set. -->
++    <PackageReference Include="webForCore" Version="0.10.7" />
    </ItemGroup>
 +
    <ItemGroup>
@@ -3227,8 +3227,8 @@ index 6de550b..e503104 100644
 -      <Project>{E01DB85D-70F0-4A32-AD9D-9D5CA1771D85}</Project>
 -      <Name>SageFrame.Core</Name>
 -    </ProjectReference>
-+    <!-- webForCore 0.10.6 packages (GitHub release): "webForCore" is the "Always" set. -->
-+    <PackageReference Include="webForCore" Version="0.10.6" />
++    <!-- webForCore 0.10.7 packages (GitHub release): "webForCore" is the "Always" set. -->
++    <PackageReference Include="webForCore" Version="0.10.7" />
    </ItemGroup>
 +
    <ItemGroup>
@@ -3509,8 +3509,8 @@ index 611780c..a66d048 100644
 +
    <ItemGroup>
 -    <WCFMetadata Include="Service References\" />
-+    <!-- webForCore 0.10.6 packages (GitHub release): "webForCore" is the "Always" set. -->
-+    <PackageReference Include="webForCore" Version="0.10.6" />
++    <!-- webForCore 0.10.7 packages (GitHub release): "webForCore" is the "Always" set. -->
++    <PackageReference Include="webForCore" Version="0.10.7" />
    </ItemGroup>
 +
    <ItemGroup>
@@ -3783,8 +3783,8 @@ index 57d53fb..ce551c2 100644
 -      <Project>{E01DB85D-70F0-4A32-AD9D-9D5CA1771D85}</Project>
 -      <Name>SageFrame.Core</Name>
 -    </ProjectReference>
-+    <!-- webForCore 0.10.6 packages (GitHub release): "webForCore" is the "Always" set. -->
-+    <PackageReference Include="webForCore" Version="0.10.6" />
++    <!-- webForCore 0.10.7 packages (GitHub release): "webForCore" is the "Always" set. -->
++    <PackageReference Include="webForCore" Version="0.10.7" />
    </ItemGroup>
 +
    <ItemGroup>
@@ -4132,8 +4132,8 @@ index d6afd28..d61ea47 100644
 -    <Content Include="web.Debug.config">
 -      <DependentUpon>web.config</DependentUpon>
 -    </Content>
-+    <!-- webForCore 0.10.6 packages (GitHub release): "webForCore" is the "Always" set. -->
-+    <PackageReference Include="webForCore" Version="0.10.6" />
++    <!-- webForCore 0.10.7 packages (GitHub release): "webForCore" is the "Always" set. -->
++    <PackageReference Include="webForCore" Version="0.10.7" />
    </ItemGroup>
 +
    <ItemGroup>
@@ -4470,10 +4470,10 @@ index 64103aa..99fe707 100644
 -      <Project>{E01DB85D-70F0-4A32-AD9D-9D5CA1771D85}</Project>
 -      <Name>SageFrame.Core</Name>
 -    </ProjectReference>
-+    <!-- webForCore 0.10.6 packages (GitHub release): "webForCore" is the "Always" set. -->
-+    <PackageReference Include="webForCore" Version="0.10.6" />
-+    <PackageReference Include="webForCore.Microsoft.Owin.Host.SystemWeb" Version="0.10.6" />
-+    <PackageReference Include="webForCore.Microsoft.AspNet.SignalR.SystemWeb" Version="0.10.6" />
++    <!-- webForCore 0.10.7 packages (GitHub release): "webForCore" is the "Always" set. -->
++    <PackageReference Include="webForCore" Version="0.10.7" />
++    <PackageReference Include="webForCore.Microsoft.Owin.Host.SystemWeb" Version="0.10.7" />
++    <PackageReference Include="webForCore.Microsoft.AspNet.SignalR.SystemWeb" Version="0.10.7" />
    </ItemGroup>
 +
    <ItemGroup>
@@ -4755,8 +4755,8 @@ index 378175e..39cac74 100644
 -    <Content Include="web.Debug.config">
 -      <DependentUpon>web.config</DependentUpon>
 -    </Content>
-+    <!-- webForCore 0.10.6 packages (GitHub release): "webForCore" is the "Always" set. -->
-+    <PackageReference Include="webForCore" Version="0.10.6" />
++    <!-- webForCore 0.10.7 packages (GitHub release): "webForCore" is the "Always" set. -->
++    <PackageReference Include="webForCore" Version="0.10.7" />
    </ItemGroup>
 +
    <ItemGroup>
@@ -5033,8 +5033,8 @@ index 9908fb5..334570f 100644
 -    <Compile Include="Services\ServiceItemWebServices.cs">
 -      <SubType>Component</SubType>
 -    </Compile>
-+    <!-- webForCore 0.10.6 packages (GitHub release): "webForCore" is the "Always" set. -->
-+    <PackageReference Include="webForCore" Version="0.10.6" />
++    <!-- webForCore 0.10.7 packages (GitHub release): "webForCore" is the "Always" set. -->
++    <PackageReference Include="webForCore" Version="0.10.7" />
    </ItemGroup>
 -  <ItemGroup />
 +
@@ -5227,8 +5227,8 @@ index c8b6692..c54623b 100644
 -    <Compile Include="Entity\SpecialItemsSettingInfo.cs" />
 -    <Compile Include="Properties\AssemblyInfo.cs" />
 -    <Compile Include="Provider\SpecialItemsProvider.cs" />
-+    <!-- webForCore 0.10.6 packages (GitHub release): "webForCore" is the "Always" set. -->
-+    <PackageReference Include="webForCore" Version="0.10.6" />
++    <!-- webForCore 0.10.7 packages (GitHub release): "webForCore" is the "Always" set. -->
++    <PackageReference Include="webForCore" Version="0.10.7" />
    </ItemGroup>
 +
    <ItemGroup>
@@ -5465,8 +5465,8 @@ index 5887d6d..4f5aff7 100644
 -      <ProductName>Windows Installer 3.1</ProductName>
 -      <Install>true</Install>
 -    </BootstrapperPackage>
-+    <!-- webForCore 0.10.6 packages (GitHub release): "webForCore" is the "Always" set. -->
-+    <PackageReference Include="webForCore" Version="0.10.6" />
++    <!-- webForCore 0.10.7 packages (GitHub release): "webForCore" is the "Always" set. -->
++    <PackageReference Include="webForCore" Version="0.10.7" />
    </ItemGroup>
 +
    <ItemGroup>
@@ -5704,8 +5704,8 @@ index cd2f013..9fb6641 100644
 -    <Compile Include="Entity\WishItemsSettingInfo.cs" />
 -    <Compile Include="Properties\AssemblyInfo.cs" />
 -    <Compile Include="Provider\WishItemProvider.cs" />
-+    <!-- webForCore 0.10.6 packages (GitHub release): "webForCore" is the "Always" set. -->
-+    <PackageReference Include="webForCore" Version="0.10.6" />
++    <!-- webForCore 0.10.7 packages (GitHub release): "webForCore" is the "Always" set. -->
++    <PackageReference Include="webForCore" Version="0.10.7" />
    </ItemGroup>
 +
    <ItemGroup>
@@ -5935,8 +5935,8 @@ index d0d4117..668b89b 100644
 -      <Project>{6AF77849-4E47-4E74-8944-4BDAD509C0A3}</Project>
 -      <Name>SageFrame.Common</Name>
 -    </ProjectReference>
-+    <!-- webForCore 0.10.6 packages (GitHub release): "webForCore" is the "Always" set. -->
-+    <PackageReference Include="webForCore" Version="0.10.6" />
++    <!-- webForCore 0.10.7 packages (GitHub release): "webForCore" is the "Always" set. -->
++    <PackageReference Include="webForCore" Version="0.10.7" />
    </ItemGroup>
 +
    <ItemGroup>
@@ -6229,8 +6229,8 @@ index 367f029..25edb7d 100644
 -      <ProductName>Windows Installer 3.1</ProductName>
 -      <Install>true</Install>
 -    </BootstrapperPackage>
-+    <!-- webForCore 0.10.6 packages (GitHub release): "webForCore" is the "Always" set. -->
-+    <PackageReference Include="webForCore" Version="0.10.6" />
++    <!-- webForCore 0.10.7 packages (GitHub release): "webForCore" is the "Always" set. -->
++    <PackageReference Include="webForCore" Version="0.10.7" />
    </ItemGroup>
 -  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
 -  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
@@ -6499,8 +6499,8 @@ index 2823107..f7aa6b6 100644
 -      <ProductName>.NET Framework 3.5 SP1</ProductName>
 -      <Install>false</Install>
 -    </BootstrapperPackage>
-+    <!-- webForCore 0.10.6 packages (GitHub release): "webForCore" is the "Always" set. -->
-+    <PackageReference Include="webForCore" Version="0.10.6" />
++    <!-- webForCore 0.10.7 packages (GitHub release): "webForCore" is the "Always" set. -->
++    <PackageReference Include="webForCore" Version="0.10.7" />
    </ItemGroup>
 -  <Import Project="$(MSBuildBinPath)\Microsoft.CSharp.targets" />
 -  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
@@ -6744,8 +6744,8 @@ index fb30425..68f05e3 100644
 -      <Project>{6AF77849-4E47-4E74-8944-4BDAD509C0A3}</Project>
 -      <Name>SageFrame.Common</Name>
 -    </ProjectReference>
-+    <!-- webForCore 0.10.6 packages (GitHub release): "webForCore" is the "Always" set. -->
-+    <PackageReference Include="webForCore" Version="0.10.6" />
++    <!-- webForCore 0.10.7 packages (GitHub release): "webForCore" is the "Always" set. -->
++    <PackageReference Include="webForCore" Version="0.10.7" />
    </ItemGroup>
 +
    <ItemGroup>
@@ -7001,8 +7001,8 @@ index 19b60ac..acd255b 100644
 -      <Project>{6AF77849-4E47-4E74-8944-4BDAD509C0A3}</Project>
 -      <Name>SageFrame.Common</Name>
 -    </ProjectReference>
-+    <!-- webForCore 0.10.6 packages (GitHub release): "webForCore" is the "Always" set. -->
-+    <PackageReference Include="webForCore" Version="0.10.6" />
++    <!-- webForCore 0.10.7 packages (GitHub release): "webForCore" is the "Always" set. -->
++    <PackageReference Include="webForCore" Version="0.10.7" />
    </ItemGroup>
 +
    <ItemGroup>
@@ -7338,8 +7338,8 @@ index 73c8014..d360799 100644
 -      <ProductName>Windows Installer 3.1</ProductName>
 -      <Install>true</Install>
 -    </BootstrapperPackage>
-+    <!-- webForCore 0.10.6 packages (GitHub release): "webForCore" is the "Always" set. -->
-+    <PackageReference Include="webForCore" Version="0.10.6" />
++    <!-- webForCore 0.10.7 packages (GitHub release): "webForCore" is the "Always" set. -->
++    <PackageReference Include="webForCore" Version="0.10.7" />
    </ItemGroup>
 -  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
 -  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
@@ -7761,8 +7761,8 @@ index 7c27e25..0ed227b 100644
 -      <Project>{E01DB85D-70F0-4A32-AD9D-9D5CA1771D85}</Project>
 -      <Name>SageFrame.Core</Name>
 -    </ProjectReference>
-+    <!-- webForCore 0.10.6 packages (GitHub release): "webForCore" is the "Always" set. -->
-+    <PackageReference Include="webForCore" Version="0.10.6" />
++    <!-- webForCore 0.10.7 packages (GitHub release): "webForCore" is the "Always" set. -->
++    <PackageReference Include="webForCore" Version="0.10.7" />
    </ItemGroup>
 +
    <ItemGroup>
@@ -8202,11 +8202,11 @@ index 01f1493..d2e792a 100644
 -      <Project>{0548FFEE-28AF-4A67-A41E-4783A38E952C}</Project>
 -      <Name>SageFrame.Templating</Name>
 -    </ProjectReference>
-+    <!-- webForCore 0.10.6 packages (GitHub release): "webForCore" is the "Always" set. -->
++    <!-- webForCore 0.10.7 packages (GitHub release): "webForCore" is the "Always" set. -->
 +    <PackageReference Include="SharpZipLib" Version="0.86.0" /> <!-- smoke test: was bin's ICSharpCode.SharpZipLib 0.85.1 (not in the repository) -->
 +    <PackageReference Include="DotNetZip" Version="1.16.0" /> <!-- smoke test: was bin's Ionic.Zip 1.9.1.8 (not in the repository) -->
 +    <PackageReference Include="System.Management" Version="10.0.0" /> <!-- smoke test: System.Management, a .NET Framework assembly before -->
-+    <PackageReference Include="webForCore" Version="0.10.6" />
++    <PackageReference Include="webForCore" Version="0.10.7" />
    </ItemGroup>
 +
    <ItemGroup>
@@ -8710,8 +8710,8 @@ index 802f987..8d6d337 100644
 -      <ProductName>Windows Installer 3.1</ProductName>
 -      <Install>true</Install>
 -    </BootstrapperPackage>
-+    <!-- webForCore 0.10.6 packages (GitHub release): "webForCore" is the "Always" set. -->
-+    <PackageReference Include="webForCore" Version="0.10.6" />
++    <!-- webForCore 0.10.7 packages (GitHub release): "webForCore" is the "Always" set. -->
++    <PackageReference Include="webForCore" Version="0.10.7" />
    </ItemGroup>
 +
    <ItemGroup>
@@ -8959,8 +8959,8 @@ index fbd94e9..ce24f58 100644
 -      <Project>{6AF77849-4E47-4E74-8944-4BDAD509C0A3}</Project>
 -      <Name>SageFrame.Common</Name>
 -    </ProjectReference>
-+    <!-- webForCore 0.10.6 packages (GitHub release): "webForCore" is the "Always" set. -->
-+    <PackageReference Include="webForCore" Version="0.10.6" />
++    <!-- webForCore 0.10.7 packages (GitHub release): "webForCore" is the "Always" set. -->
++    <PackageReference Include="webForCore" Version="0.10.7" />
    </ItemGroup>
 +
    <ItemGroup>
@@ -9231,9 +9231,9 @@ index 7134120..dcbe63a 100644
 -      <Project>{6AF77849-4E47-4E74-8944-4BDAD509C0A3}</Project>
 -      <Name>SageFrame.Common</Name>
 -    </ProjectReference>
-+    <!-- webForCore 0.10.6 packages (GitHub release): "webForCore" is the "Always" set. -->
++    <!-- webForCore 0.10.7 packages (GitHub release): "webForCore" is the "Always" set. -->
 +    <PackageReference Include="SharpZipLib" Version="0.86.0" /> <!-- smoke test: was bin's ICSharpCode.SharpZipLib 0.85.1 (not in the repository) -->
-+    <PackageReference Include="webForCore" Version="0.10.6" />
++    <PackageReference Include="webForCore" Version="0.10.7" />
    </ItemGroup>
 +
    <ItemGroup>
@@ -9516,8 +9516,8 @@ index 7384825..bcbb099 100644
 -      <ProductName>Windows Installer 3.1</ProductName>
 -      <Install>true</Install>
 -    </BootstrapperPackage>
-+    <!-- webForCore 0.10.6 packages (GitHub release): "webForCore" is the "Always" set. -->
-+    <PackageReference Include="webForCore" Version="0.10.6" />
++    <!-- webForCore 0.10.7 packages (GitHub release): "webForCore" is the "Always" set. -->
++    <PackageReference Include="webForCore" Version="0.10.7" />
    </ItemGroup>
 -  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
 -  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
@@ -9736,8 +9736,8 @@ index 8f33aa6..4bd6266 100644
 -      <Project>{6AF77849-4E47-4E74-8944-4BDAD509C0A3}</Project>
 -      <Name>SageFrame.Common</Name>
 -    </ProjectReference>
-+    <!-- webForCore 0.10.6 packages (GitHub release): "webForCore" is the "Always" set. -->
-+    <PackageReference Include="webForCore" Version="0.10.6" />
++    <!-- webForCore 0.10.7 packages (GitHub release): "webForCore" is the "Always" set. -->
++    <PackageReference Include="webForCore" Version="0.10.7" />
    </ItemGroup>
 +
    <ItemGroup>
@@ -10016,9 +10016,9 @@ index c1a8b1f..5c52682 100644
 +
    <ItemGroup>
 -    <Content Include="bin\ICSharpCode.SharpZipLib.dll" />
-+    <!-- webForCore 0.10.6 packages (GitHub release): "webForCore" is the "Always" set. -->
++    <!-- webForCore 0.10.7 packages (GitHub release): "webForCore" is the "Always" set. -->
 +    <PackageReference Include="SharpZipLib" Version="0.86.0" /> <!-- smoke test: was bin's ICSharpCode.SharpZipLib 0.85.1 (not in the repository) -->
-+    <PackageReference Include="webForCore" Version="0.10.6" />
++    <PackageReference Include="webForCore" Version="0.10.7" />
    </ItemGroup>
 +
    <ItemGroup>
@@ -10315,8 +10315,8 @@ index 8e04e4a..cbee8ab 100644
 -      <ProductName>Windows Installer 3.1</ProductName>
 -      <Install>true</Install>
 -    </BootstrapperPackage>
-+    <!-- webForCore 0.10.6 packages (GitHub release): "webForCore" is the "Always" set. -->
-+    <PackageReference Include="webForCore" Version="0.10.6" />
++    <!-- webForCore 0.10.7 packages (GitHub release): "webForCore" is the "Always" set. -->
++    <PackageReference Include="webForCore" Version="0.10.7" />
    </ItemGroup>
 +
    <ItemGroup>
@@ -10562,8 +10562,8 @@ index a82ee89..cd593e2 100644
 -      <Project>{C714C93B-B55D-4842-9D7F-98C7A2272FA4}</Project>
 -      <Name>SageFrame.Pages</Name>
 -    </ProjectReference>
-+    <!-- webForCore 0.10.6 packages (GitHub release): "webForCore" is the "Always" set. -->
-+    <PackageReference Include="webForCore" Version="0.10.6" />
++    <!-- webForCore 0.10.7 packages (GitHub release): "webForCore" is the "Always" set. -->
++    <PackageReference Include="webForCore" Version="0.10.7" />
    </ItemGroup>
 +
    <ItemGroup>
@@ -10828,8 +10828,8 @@ index cfdade0..9ed303b 100644
 -      <Project>{6AF77849-4E47-4E74-8944-4BDAD509C0A3}</Project>
 -      <Name>SageFrame.Common</Name>
 -    </ProjectReference>
-+    <!-- webForCore 0.10.6 packages (GitHub release): "webForCore" is the "Always" set. -->
-+    <PackageReference Include="webForCore" Version="0.10.6" />
++    <!-- webForCore 0.10.7 packages (GitHub release): "webForCore" is the "Always" set. -->
++    <PackageReference Include="webForCore" Version="0.10.7" />
    </ItemGroup>
 +
    <ItemGroup>
@@ -11083,8 +11083,8 @@ index d465a95..1af1814 100644
 -      <Project>{E01DB85D-70F0-4A32-AD9D-9D5CA1771D85}</Project>
 -      <Name>SageFrame.Core</Name>
 -    </ProjectReference>
-+    <!-- webForCore 0.10.6 packages (GitHub release): "webForCore" is the "Always" set. -->
-+    <PackageReference Include="webForCore" Version="0.10.6" />
++    <!-- webForCore 0.10.7 packages (GitHub release): "webForCore" is the "Always" set. -->
++    <PackageReference Include="webForCore" Version="0.10.7" />
    </ItemGroup>
 +
    <ItemGroup>
@@ -11349,9 +11349,9 @@ index ba0a961..2b67c77 100644
 -      <Project>{6AF77849-4E47-4E74-8944-4BDAD509C0A3}</Project>
 -      <Name>SageFrame.Common</Name>
 -    </ProjectReference>
-+    <!-- webForCore 0.10.6 packages (GitHub release): "webForCore" is the "Always" set. -->
++    <!-- webForCore 0.10.7 packages (GitHub release): "webForCore" is the "Always" set. -->
 +    <PackageReference Include="System.Json" Version="4.7.1" /> <!-- smoke test: for JsonParser.cs -->
-+    <PackageReference Include="webForCore" Version="0.10.6" />
++    <PackageReference Include="webForCore" Version="0.10.7" />
    </ItemGroup>
 +
    <ItemGroup>
@@ -11595,8 +11595,8 @@ index 77771af..569f602 100644
 -      <Project>{6AF77849-4E47-4E74-8944-4BDAD509C0A3}</Project>
 -      <Name>SageFrame.Common</Name>
 -    </ProjectReference>
-+    <!-- webForCore 0.10.6 packages (GitHub release): "webForCore" is the "Always" set. -->
-+    <PackageReference Include="webForCore" Version="0.10.6" />
++    <!-- webForCore 0.10.7 packages (GitHub release): "webForCore" is the "Always" set. -->
++    <PackageReference Include="webForCore" Version="0.10.7" />
    </ItemGroup>
 +
    <ItemGroup>
@@ -11843,8 +11843,8 @@ index d70a165..a9c9f6e 100644
 -      <Project>{6AF77849-4E47-4E74-8944-4BDAD509C0A3}</Project>
 -      <Name>SageFrame.Common</Name>
 -    </ProjectReference>
-+    <!-- webForCore 0.10.6 packages (GitHub release): "webForCore" is the "Always" set. -->
-+    <PackageReference Include="webForCore" Version="0.10.6" />
++    <!-- webForCore 0.10.7 packages (GitHub release): "webForCore" is the "Always" set. -->
++    <PackageReference Include="webForCore" Version="0.10.7" />
    </ItemGroup>
 +
    <ItemGroup>
@@ -12091,8 +12091,8 @@ index 8fe7b96..3a615d1 100644
 -      <Project>{6AF77849-4E47-4E74-8944-4BDAD509C0A3}</Project>
 -      <Name>SageFrame.Common</Name>
 -    </ProjectReference>
-+    <!-- webForCore 0.10.6 packages (GitHub release): "webForCore" is the "Always" set. -->
-+    <PackageReference Include="webForCore" Version="0.10.6" />
++    <!-- webForCore 0.10.7 packages (GitHub release): "webForCore" is the "Always" set. -->
++    <PackageReference Include="webForCore" Version="0.10.7" />
    </ItemGroup>
 +
    <ItemGroup>
@@ -12342,8 +12342,8 @@ index 89a020f..da16fde 100644
 -      <Project>{6AF77849-4E47-4E74-8944-4BDAD509C0A3}</Project>
 -      <Name>SageFrame.Common</Name>
 -    </ProjectReference>
-+    <!-- webForCore 0.10.6 packages (GitHub release): "webForCore" is the "Always" set. -->
-+    <PackageReference Include="webForCore" Version="0.10.6" />
++    <!-- webForCore 0.10.7 packages (GitHub release): "webForCore" is the "Always" set. -->
++    <PackageReference Include="webForCore" Version="0.10.7" />
    </ItemGroup>
 +
    <ItemGroup>
@@ -12629,8 +12629,8 @@ index d1d9360..7430da0 100644
 -      <Project>{6AF77849-4E47-4E74-8944-4BDAD509C0A3}</Project>
 -      <Name>SageFrame.Common</Name>
 -    </ProjectReference>
-+    <!-- webForCore 0.10.6 packages (GitHub release): "webForCore" is the "Always" set. -->
-+    <PackageReference Include="webForCore" Version="0.10.6" />
++    <!-- webForCore 0.10.7 packages (GitHub release): "webForCore" is the "Always" set. -->
++    <PackageReference Include="webForCore" Version="0.10.7" />
    </ItemGroup>
 +
    <ItemGroup>
@@ -12967,8 +12967,8 @@ index 775f5a5..9f79272 100644
 -      <ProductName>Windows Installer 3.1</ProductName>
 -      <Install>true</Install>
 -    </BootstrapperPackage>
-+    <!-- webForCore 0.10.6 packages (GitHub release): "webForCore" is the "Always" set. -->
-+    <PackageReference Include="webForCore" Version="0.10.6" />
++    <!-- webForCore 0.10.7 packages (GitHub release): "webForCore" is the "Always" set. -->
++    <PackageReference Include="webForCore" Version="0.10.7" />
    </ItemGroup>
 +
    <ItemGroup>
@@ -13238,8 +13238,8 @@ index 26963a7..316fe1f 100644
 -      <Project>{6AF77849-4E47-4E74-8944-4BDAD509C0A3}</Project>
 -      <Name>SageFrame.Common</Name>
 -    </ProjectReference>
-+    <!-- webForCore 0.10.6 packages (GitHub release): "webForCore" is the "Always" set. -->
-+    <PackageReference Include="webForCore" Version="0.10.6" />
++    <!-- webForCore 0.10.7 packages (GitHub release): "webForCore" is the "Always" set. -->
++    <PackageReference Include="webForCore" Version="0.10.7" />
    </ItemGroup>
 +
    <ItemGroup>
@@ -13528,8 +13528,8 @@ index 5c38a55..5946766 100644
 -      <Project>{6AF77849-4E47-4E74-8944-4BDAD509C0A3}</Project>
 -      <Name>SageFrame.Common</Name>
 -    </ProjectReference>
-+    <!-- webForCore 0.10.6 packages (GitHub release): "webForCore" is the "Always" set. -->
-+    <PackageReference Include="webForCore" Version="0.10.6" />
++    <!-- webForCore 0.10.7 packages (GitHub release): "webForCore" is the "Always" set. -->
++    <PackageReference Include="webForCore" Version="0.10.7" />
    </ItemGroup>
 +
    <ItemGroup>
@@ -13836,8 +13836,8 @@ index c35ca43..ea73be0 100644
 -      <ProductName>Windows Installer 3.1</ProductName>
 -      <Install>true</Install>
 -    </BootstrapperPackage>
-+    <!-- webForCore 0.10.6 packages (GitHub release): "webForCore" is the "Always" set. -->
-+    <PackageReference Include="webForCore" Version="0.10.6" />
++    <!-- webForCore 0.10.7 packages (GitHub release): "webForCore" is the "Always" set. -->
++    <PackageReference Include="webForCore" Version="0.10.7" />
    </ItemGroup>
 +
    <ItemGroup>
@@ -14044,8 +14044,8 @@ index c6e119e..bd7f7b0 100644
    <ItemGroup>
 -    <Compile Include="Properties\AssemblyInfo.cs" />
 -    <Compile Include="SageFrameVersion.cs" />
-+    <!-- webForCore 0.10.6 packages (GitHub release): "webForCore" is the "Always" set. -->
-+    <PackageReference Include="webForCore" Version="0.10.6" />
++    <!-- webForCore 0.10.7 packages (GitHub release): "webForCore" is the "Always" set. -->
++    <PackageReference Include="webForCore" Version="0.10.7" />
    </ItemGroup>
 -  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
 -  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
@@ -14591,12 +14591,12 @@ index 0000000..193cdb5
 +  </ItemGroup>
 +
 +  <ItemGroup>
-+    <!-- webForCore 0.10.6 packages (GitHub release): "webForCore" is the "Always" set. -->
++    <!-- webForCore 0.10.7 packages (GitHub release): "webForCore" is the "Always" set. -->
 +    <PackageReference Include="DotNetOpenAuth" Version="3.4.7.11121" /> <!-- smoke test: was bin's DotNetOpenAuth (not in the repository); the log-in control's OpenID -->
 +    <PackageReference Include="System.Json" Version="4.7.1" /> <!-- smoke test: was bin's System.Json (not in the repository); the log-in control's Facebook sign-in -->
-+    <PackageReference Include="webForCore" Version="0.10.6" />
-+    <PackageReference Include="webForCore.Microsoft.Owin.Host.SystemWeb" Version="0.10.6" />
-+    <PackageReference Include="webForCore.Microsoft.AspNet.SignalR.SystemWeb" Version="0.10.6" />
++    <PackageReference Include="webForCore" Version="0.10.7" />
++    <PackageReference Include="webForCore.Microsoft.Owin.Host.SystemWeb" Version="0.10.7" />
++    <PackageReference Include="webForCore.Microsoft.AspNet.SignalR.SystemWeb" Version="0.10.7" />
 +  </ItemGroup>
 +
 +  <ItemGroup>
@@ -14876,8 +14876,8 @@ index 986cd62..c585b3f 100644
    <ItemGroup>
 -    <Content Include="config.txt" />
 -    <Content Include="global.txt" />
-+    <!-- webForCore 0.10.6 packages (GitHub release): "webForCore" is the "Always" set. -->
-+    <PackageReference Include="webForCore" Version="0.10.6" />
++    <!-- webForCore 0.10.7 packages (GitHub release): "webForCore" is the "Always" set. -->
++    <PackageReference Include="webForCore" Version="0.10.7" />
    </ItemGroup>
 +
    <ItemGroup>

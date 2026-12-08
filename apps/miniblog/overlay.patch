@@ -32,10 +32,10 @@ index 0000000..888ba12
 +
 +  <ItemGroup>
 +    <!-- webForCore 0.4.0 packages: the "Always" set, Web Pages and Helpers. -->
-+    <PackageReference Include="webForCore" Version="0.10.6" />
-+    <PackageReference Include="webForCore.Web.WebPages.Razor" Version="0.10.6" />
-+    <PackageReference Include="webForCore.Web.WebPages.Deployment" Version="0.10.6" />
-+    <PackageReference Include="webForCore.Web.Helpers" Version="0.10.6" />
++    <PackageReference Include="webForCore" Version="0.10.7" />
++    <PackageReference Include="webForCore.Web.WebPages.Razor" Version="0.10.7" />
++    <PackageReference Include="webForCore.Web.WebPages.Deployment" Version="0.10.7" />
++    <PackageReference Include="webForCore.Web.Helpers" Version="0.10.7" />
 +  </ItemGroup>
 +
 +  <ItemGroup>

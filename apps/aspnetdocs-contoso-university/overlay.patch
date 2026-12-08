@@ -261,11 +261,11 @@ index d90fb284..7a51142b 100644
 -    <Content Include="Views\Department\Index.cshtml" />
 -    <Content Include="Views\Course\UpdateCourseCredits.cshtml" />
 +    <!-- webForCore 0.8.0 packages (GitHub release): "webForCore" is the "Always" set. -->
-+    <PackageReference Include="webForCore" Version="0.10.6" />
-+    <PackageReference Include="webForCore.Web.Mvc" Version="0.10.6" />
-+    <PackageReference Include="webForCore.Web.WebPages.Deployment" Version="0.10.6" />
-+    <PackageReference Include="webForCore.Web.Optimization" Version="0.10.6" />
-+    <PackageReference Include="webForCore.WebGrease" Version="0.10.6" />
++    <PackageReference Include="webForCore" Version="0.10.7" />
++    <PackageReference Include="webForCore.Web.Mvc" Version="0.10.7" />
++    <PackageReference Include="webForCore.Web.WebPages.Deployment" Version="0.10.7" />
++    <PackageReference Include="webForCore.Web.Optimization" Version="0.10.7" />
++    <PackageReference Include="webForCore.WebGrease" Version="0.10.7" />
    </ItemGroup>
 +
    <ItemGroup>

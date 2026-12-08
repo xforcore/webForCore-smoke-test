@@ -286,8 +286,8 @@ index 4cfe9cd..df2c0d2 100644
 +
 +  <ItemGroup>
 +    <!-- webForCore 0.8.0 packages (GitHub release): "webForCore" is the "Always" set. -->
-+    <PackageReference Include="webForCore" Version="0.10.6" />
-+    <PackageReference Include="webForCore.Web.Mvc" Version="0.10.6" />
++    <PackageReference Include="webForCore" Version="0.10.7" />
++    <PackageReference Include="webForCore.Web.Mvc" Version="0.10.7" />
 +  </ItemGroup>
 +
 +  <ItemGroup>

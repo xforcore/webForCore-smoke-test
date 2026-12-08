@@ -74,8 +74,8 @@ index 18dfc980..5bf1e3e1 100644
 -      <DependentUpon>Resources.resx</DependentUpon>
 -    </Compile>
 -    <Compile Include="Services\ConsoleLogger.cs" />
-+    <!-- webForCore 0.10.6 packages (GitHub release): "webForCore" is the "Always" set. -->
-+    <PackageReference Include="webForCore" Version="0.10.6" />
++    <!-- webForCore 0.10.7 packages (GitHub release): "webForCore" is the "Always" set. -->
++    <PackageReference Include="webForCore" Version="0.10.7" />
    </ItemGroup>
 +
    <ItemGroup>
@@ -450,8 +450,8 @@ index d4ffe37a..62ccaa80 100644
 -      <DesignTime>True</DesignTime>
 -      <DependentUpon>Resources.resx</DependentUpon>
 -    </Compile>
-+    <!-- webForCore 0.10.6 packages (GitHub release): "webForCore" is the "Always" set. -->
-+    <PackageReference Include="webForCore" Version="0.10.6" />
++    <!-- webForCore 0.10.7 packages (GitHub release): "webForCore" is the "Always" set. -->
++    <PackageReference Include="webForCore" Version="0.10.7" />
    </ItemGroup>
 +
    <ItemGroup>
@@ -1268,11 +1268,11 @@ index 344339c3..16146ac7 100644
 -    <Content Include="Scripts\starter.sh">
 -      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
 -    </Content>
-+    <!-- webForCore 0.10.6 packages (GitHub release): "webForCore" is the "Always" set. -->
++    <!-- webForCore 0.10.7 packages (GitHub release): "webForCore" is the "Always" set. -->
 +    <!-- smoke test: ASP.NET Core 1.0's Data Protection and the abstractions it brought (14 packages) removed: .NET 10's
 +         shared framework has them (NU1605 against webForCore's 8.x and 10.x). -->
 +    <FrameworkReference Include="Microsoft.AspNetCore.App" />
-+    <PackageReference Include="webForCore" Version="0.10.6" />
++    <PackageReference Include="webForCore" Version="0.10.7" />
    </ItemGroup>
 +
    <ItemGroup>
@@ -2301,14 +2301,14 @@ index 1835e843..46498bfd 100644
 +  </ItemGroup>
 +
 +  <ItemGroup>
-+    <!-- webForCore 0.10.6 packages (GitHub release): "webForCore" is the "Always" set. -->
-+    <PackageReference Include="webForCore" Version="0.10.6" />
-+    <PackageReference Include="webForCore.Web.Http.WebHost" Version="0.10.6" />
-+    <PackageReference Include="webForCore.Web.Helpers" Version="0.10.6" />
-+    <PackageReference Include="webForCore.Web.WebPages.Razor" Version="0.10.6" />
-+    <PackageReference Include="webForCore.Web.WebPages.Deployment" Version="0.10.6" />
-+    <PackageReference Include="webForCore.Microsoft.Owin.Host.SystemWeb" Version="0.10.6" />
-+    <PackageReference Include="webForCore.Microsoft.AspNet.SignalR.SystemWeb" Version="0.10.6" />
++    <!-- webForCore 0.10.7 packages (GitHub release): "webForCore" is the "Always" set. -->
++    <PackageReference Include="webForCore" Version="0.10.7" />
++    <PackageReference Include="webForCore.Web.Http.WebHost" Version="0.10.7" />
++    <PackageReference Include="webForCore.Web.Helpers" Version="0.10.7" />
++    <PackageReference Include="webForCore.Web.WebPages.Razor" Version="0.10.7" />
++    <PackageReference Include="webForCore.Web.WebPages.Deployment" Version="0.10.7" />
++    <PackageReference Include="webForCore.Microsoft.Owin.Host.SystemWeb" Version="0.10.7" />
++    <PackageReference Include="webForCore.Microsoft.AspNet.SignalR.SystemWeb" Version="0.10.7" />
 +  </ItemGroup>
 +
 +  <ItemGroup>
@@ -2949,13 +2949,13 @@ index 802f4cbb..26823a28 100644
 -    <Compile Include="Settings\SettingsController.cs" />
 -    <Compile Include="SourceControl\LiveScmController.cs" />
 -    <Compile Include="Zip\ZipController.cs" />
-+    <!-- webForCore 0.10.6 packages (GitHub release): "webForCore" is the "Always" set. -->
-+    <PackageReference Include="webForCore" Version="0.10.6" />
-+    <PackageReference Include="webForCore.Web.Mvc" Version="0.10.6" />
-+    <PackageReference Include="webForCore.Web.Http" Version="0.10.6" />
-+    <PackageReference Include="webForCore.Net.Http.Formatting" Version="0.10.6" />
-+    <PackageReference Include="webForCore.Web.WebPages.Deployment" Version="0.10.6" />
-+    <PackageReference Include="webForCore.Microsoft.AspNet.SignalR.SystemWeb" Version="0.10.6" />
++    <!-- webForCore 0.10.7 packages (GitHub release): "webForCore" is the "Always" set. -->
++    <PackageReference Include="webForCore" Version="0.10.7" />
++    <PackageReference Include="webForCore.Web.Mvc" Version="0.10.7" />
++    <PackageReference Include="webForCore.Web.Http" Version="0.10.7" />
++    <PackageReference Include="webForCore.Net.Http.Formatting" Version="0.10.7" />
++    <PackageReference Include="webForCore.Web.WebPages.Deployment" Version="0.10.7" />
++    <PackageReference Include="webForCore.Microsoft.AspNet.SignalR.SystemWeb" Version="0.10.7" />
    </ItemGroup>
 +
    <ItemGroup>

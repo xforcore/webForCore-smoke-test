@@ -76,7 +76,7 @@ index 7095bac..75fa635 100644
 -    <Compile Include="Extension.cs" />
 -    <Compile Include="Properties\AssemblyInfo.cs" />
 +    <!-- webForCore 0.4.0 packages (GitHub release): "webForCore" is the "Always" set. -->
-+    <PackageReference Include="webForCore" Version="0.10.6" />
++    <PackageReference Include="webForCore" Version="0.10.7" />
    </ItemGroup>
 +
    <ItemGroup>
@@ -748,11 +748,11 @@ index d3312f3..2b9755c 100644
 -    <Folder Include="App_Data\" />
 -    <Folder Include="Scripts\Views\" />
 +    <!-- webForCore 0.4.0 packages (GitHub release): "webForCore" is the "Always" set. -->
-+    <PackageReference Include="webForCore" Version="0.10.6" />
-+    <PackageReference Include="webForCore.Web.Mvc" Version="0.10.6" />
-+    <PackageReference Include="webForCore.Web.WebPages.Deployment" Version="0.10.6" />
-+    <PackageReference Include="webForCore.Web.Optimization" Version="0.10.6" />
-+    <PackageReference Include="webForCore.WebGrease" Version="0.10.6" />
++    <PackageReference Include="webForCore" Version="0.10.7" />
++    <PackageReference Include="webForCore.Web.Mvc" Version="0.10.7" />
++    <PackageReference Include="webForCore.Web.WebPages.Deployment" Version="0.10.7" />
++    <PackageReference Include="webForCore.Web.Optimization" Version="0.10.7" />
++    <PackageReference Include="webForCore.WebGrease" Version="0.10.7" />
    </ItemGroup>
 +
    <ItemGroup>
@@ -1945,8 +1945,8 @@ index 1e5f1bf..d352585 100644
 +
 +  <ItemGroup>
 +    <!-- webForCore 0.4.0 packages (GitHub release): "webForCore" is the "Always" set. -->
-+    <PackageReference Include="webForCore" Version="0.10.6" />
-+    <PackageReference Include="webForCore.Web.Mvc" Version="0.10.6" />
++    <PackageReference Include="webForCore" Version="0.10.7" />
++    <PackageReference Include="webForCore.Web.Mvc" Version="0.10.7" />
 +  </ItemGroup>
 +
 +  <ItemGroup>
