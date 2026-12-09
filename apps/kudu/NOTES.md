@@ -1,6 +1,6 @@
 # Kudu: migration notes
 
-Status: blocked by F178 (webForCore#265, fixed in #266, not merged): 20/23 on Linux and Windows with webForCore 0.10.6 (CI), its three Web Pages pages failing to compile; 23/23 with #266 (a local 0.10.6.1 build). https://github.com/projectkudu/kudu at `7e7e310d` (master, 2024-09-04, archived;
+Status: migrated (webForCore 0.10.7, 23/23 on Linux and Windows, CI run 48197927094). F178 (webForCore#265) was fixed in 0.10.7.
 the last commit). Licence: Apache-2.0 (checked on 2026-12-05). The web project is `Kudu.Services.Web`, .NET Framework
 4.6 with System.Web.
 
@@ -64,6 +64,7 @@ webForCore 0.10.6, webForCore-thirdparty 0.8.0 (WebActivatorEx).
 - **Round 0.10.7 (CI run 48193728113):** 23/23 on Linux, 22/23 on Windows: the debug console's probe looked for the
   Linux console's `KuduExecConsole`; Kudu renders `WindowsConsole.cshtml` on Windows (as on IIS), so the probe checks the
   page's title now.
+- **CI (run 48197927094):** 23/23 on Linux and on Windows.
 
 ## Open problems
 

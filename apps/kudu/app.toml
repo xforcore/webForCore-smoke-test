@@ -7,9 +7,9 @@ site = "Kudu.Services.Web"
 project = "Kudu.Services.Web/Kudu.Services.Web.csproj"
 kinds = ["webapi", "signalr"]
 licence = "Apache-2.0"
-status = "blocked"
+status = "migrated"
 
-notes = "Blocked by F178 (webForCore#265, fixed in #266): its Web Pages pages fail to compile on 0.10.6 (its web.config clears <compilation><assemblies>), 20/23 on Linux; 23/23 with #266. Web API REST (vfs PUT/GET/DELETE, a command POST), SignalR persistent connections. HOME is App_Data ({site}). Ninject 3.3.6; Kudu.Core on .NET 10's ASP.NET Core; Linux mode needs F179's workarounds."
+notes = "webForCore 0.10.7: passes all probes, 23/23 on Linux and Windows (CI run 48197927094): its Web Pages pages (F178 fixed in 0.10.7), the Web API REST (vfs PUT/GET/DELETE, a command POST), SignalR persistent connections. HOME is App_Data ({site}). Ninject 3.3.6; Kudu.Core on .NET 10's ASP.NET Core; Linux mode needs F179's workarounds (/api/environment, processes, runtime diagnostics don't work on Linux, not probed)."
 
 # App Service's environment: HOME is the site's home folder (site/wwwroot, LogFiles, deployments, ...), here the web
 # project's App_Data (webForCore creates it before Kudu starts; Kudu's .gitignore ignores it); KUDU_RUN_USER is the
@@ -19,7 +19,7 @@ HOME = "{site}/App_Data"
 KUDU_RUN_USER = "kudu"
 
 # The first request compiles the site, so it gets 120 s. Kudu's pages (Web Pages): the home page, the environment page and
-# the debug console; its REST API (Web API): settings, the source control's info, the virtual file system's folders,
+# the debug console (Windows' or Linux's, as Kudu chooses by OS: its title); its REST API (Web API): settings, the source control's info, the virtual file system's folders,
 # deployments, WebJobs, a folder as a zip; and the debug console's SignalR persistent connection.
 [[probes]]
 path = "/"
@@ -32,7 +32,7 @@ contains = "<h3 id=\"sysInfo\">System info"
 
 [[probes]]
 path = "/DebugConsole/"
-contains = "id=\"KuduExecConsole\""
+contains = "<title>Diagnostic Console"
 
 [[probes]]
 path = "/api/settings"
