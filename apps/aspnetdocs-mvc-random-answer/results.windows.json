@@ -2,26 +2,26 @@
   "id": "aspnetdocs-mvc-random-answer",
   "stages": {
     "build": {
-      "at": "2026-12-05T15:56:45+00:00",
+      "at": "2026-12-09T00:14:17+00:00",
       "error_count": 0,
       "errors": [],
       "log": "apps\\aspnetdocs-mvc-random-answer\\logs.windows\\build.log",
-      "seconds": 25,
+      "seconds": 39,
       "status": "pass",
       "summary": null,
-      "webforcore": "packages 0.10.6"
+      "webforcore": "packages 0.10.7"
     },
     "fetch": {
-      "at": "2026-12-05T15:56:19+00:00",
+      "at": "2026-12-09T00:13:38+00:00",
       "commit": "546ffe728556a60591b93ab4fcbd4437f71e2449",
       "overlay": true,
       "status": "pass"
     },
     "smoke": {
-      "at": "2026-12-05T15:56:59+00:00",
+      "at": "2026-12-09T00:14:32+00:00",
       "checks": [
         {
-          "ms": 15,
+          "ms": 14,
           "ok": true,
           "path": "/",
           "status": 200
@@ -33,45 +33,45 @@
           "status": 200
         },
         {
-          "ms": 5,
+          "ms": 6,
           "ok": true,
           "path": "/",
           "status": 200
         },
         {
           "method": "POST",
-          "ms": 43,
+          "ms": 32,
           "ok": true,
           "path": "/",
           "status": 200
         },
         {
           "method": "POST",
-          "ms": 36,
+          "ms": 24,
           "ok": true,
           "path": "/",
           "status": 500
         },
         {
-          "ms": 4,
+          "ms": 3,
           "ok": true,
           "path": "/",
           "status": 200
         },
         {
-          "ms": 6,
+          "ms": 7,
           "ok": true,
           "path": "/web.config",
           "status": 404
         },
         {
-          "ms": 2,
+          "ms": 3,
           "ok": true,
           "path": "/App_Data/",
           "status": 404
         },
         {
-          "ms": 2,
+          "ms": 3,
           "ok": true,
           "path": "/Global.asax.cs",
           "status": 404
@@ -89,7 +89,7 @@
           "status": 404
         },
         {
-          "ms": 2,
+          "ms": 3,
           "ok": true,
           "path": "/bin_dotnet/MVCRandomAnswerGenerator.dll",
           "status": 404

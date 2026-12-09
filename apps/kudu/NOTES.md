@@ -61,10 +61,13 @@ webForCore 0.10.6, webForCore-thirdparty 0.8.0 (WebActivatorEx).
   compile (F178).
 - **CI (run 47538907903):** 20/23 on Linux and on Windows, the same three pages (F178).
 - **With #266's packages (a local 0.10.6.1 build, Linux):** 23/23.
+- **Round 0.10.7 (CI run 48193728113):** 23/23 on Linux, 22/23 on Windows: the debug console's probe looked for the
+  Linux console's `KuduExecConsole`; Kudu renders `WindowsConsole.cshtml` on Windows (as on IIS), so the probe checks the
+  page's title now.
 
 ## Open problems
 
-- [F178](../../FINDINGS.md#f178) (webForCore bug, #265): fixed in #266, not merged.
+- [F178](../../FINDINGS.md#f178) (webForCore bug, #265): fixed in 0.10.7.
 - [F179](../../FINDINGS.md#f179) (app/environment): Kudu's Linux mode; `/api/environment`, processes and runtime
   diagnostics don't work on Linux (not probed).
 - Not probed: git push deployments (the `/git` endpoint; needs a git client), zip deployments (a binary body), WebJobs

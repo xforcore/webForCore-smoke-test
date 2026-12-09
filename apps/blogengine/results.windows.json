@@ -2,80 +2,80 @@
   "id": "blogengine",
   "stages": {
     "build": {
-      "at": "2026-12-05T15:57:38+00:00",
+      "at": "2026-12-09T00:21:13+00:00",
       "error_count": 0,
       "errors": [],
       "log": "apps\\blogengine\\logs.windows\\build.log",
-      "seconds": 83,
+      "seconds": 61,
       "status": "pass",
       "summary": null,
-      "webforcore": "packages 0.10.6"
+      "webforcore": "packages 0.10.7"
     },
     "fetch": {
-      "at": "2026-12-05T15:56:15+00:00",
+      "at": "2026-12-09T00:20:11+00:00",
       "commit": "95c84261ed94402f45094c1fda85afbbf6f4d833",
       "overlay": true,
       "status": "pass"
     },
     "smoke": {
-      "at": "2026-12-05T15:58:29+00:00",
+      "at": "2026-12-09T00:22:03+00:00",
       "checks": [
         {
-          "ms": 6614,
+          "ms": 6561,
           "ok": true,
           "path": "/",
           "status": 200
         },
         {
-          "ms": 1266,
+          "ms": 1221,
           "ok": true,
           "path": "/post/welcome-to-blogengine-net",
           "status": 200
         },
         {
-          "ms": 1322,
+          "ms": 1234,
           "ok": true,
           "path": "/page/example-page",
           "status": 200
         },
         {
-          "ms": 1142,
+          "ms": 1181,
           "ok": true,
           "path": "/archive",
           "status": 200
         },
         {
-          "ms": 1381,
+          "ms": 1226,
           "ok": true,
           "path": "/category/BlogEngineNET",
           "status": 200
         },
         {
-          "ms": 1125,
+          "ms": 1205,
           "ok": true,
           "path": "/?tag=welcome",
           "status": 200
         },
         {
-          "ms": 1134,
+          "ms": 1168,
           "ok": true,
           "path": "/search?q=welcome",
           "status": 200
         },
         {
-          "ms": 1166,
+          "ms": 1168,
           "ok": true,
           "path": "/contact",
           "status": 200
         },
         {
-          "ms": 24,
+          "ms": 21,
           "ok": true,
           "path": "/syndication.axd",
           "status": 200
         },
         {
-          "ms": 6,
+          "ms": 5,
           "ok": true,
           "path": "/syndication.axd?format=atom",
           "status": 200
@@ -87,7 +87,7 @@
           "status": 200
         },
         {
-          "ms": 4,
+          "ms": 3,
           "ok": true,
           "path": "/opensearch.axd",
           "status": 200
@@ -99,25 +99,25 @@
           "status": 200
         },
         {
-          "ms": 779,
+          "ms": 765,
           "ok": true,
           "path": "/Account/login.aspx",
           "status": 200
         },
         {
-          "ms": 1360,
+          "ms": 1376,
           "ok": true,
           "path": "/admin/",
           "status": 302
         },
         {
-          "ms": 21,
+          "ms": 20,
           "ok": true,
           "path": "/Custom/Themes/Standard/src/css/styles.min.css",
           "status": 200
         },
         {
-          "ms": 5,
+          "ms": 4,
           "ok": true,
           "path": "/Scripts/Auto/blog.js",
           "status": 200
@@ -130,13 +130,13 @@
         },
         {
           "method": "POST",
-          "ms": 30,
+          "ms": 28,
           "ok": true,
           "path": "/Account/login.aspx?ReturnURL=/admin/",
           "status": 302
         },
         {
-          "ms": 80,
+          "ms": 91,
           "ok": true,
           "path": "/admin/",
           "status": 200
@@ -148,123 +148,123 @@
           "status": 200
         },
         {
-          "ms": 290,
+          "ms": 313,
           "ok": true,
           "path": "/api/tools/check1",
           "status": 200
         },
         {
           "method": "POST",
-          "ms": 86,
+          "ms": 81,
           "ok": true,
           "path": "/api/posts",
           "status": 201
         },
         {
-          "ms": 1175,
+          "ms": 1153,
           "ok": true,
           "path": "/post/smoke-probe-post",
           "status": 200
         },
         {
           "method": "PUT",
-          "ms": 12,
+          "ms": 11,
           "ok": true,
           "path": "/api/posts/update/foo",
           "status": 200
         },
         {
-          "ms": 9,
+          "ms": 8,
           "ok": true,
           "path": "/api/posts/{post}",
           "status": 200
         },
         {
-          "ms": 1096,
+          "ms": 1156,
           "ok": true,
           "path": "/post/smoke-probe-post",
           "status": 200
         },
         {
           "method": "POST",
-          "ms": 1128,
+          "ms": 1222,
           "ok": true,
           "path": "/post/smoke-probe-post",
           "status": 200
         },
         {
-          "ms": 1124,
+          "ms": 1127,
           "ok": true,
           "path": "/post/smoke-probe-post",
           "status": 200
         },
         {
           "method": "PUT",
-          "ms": 18,
+          "ms": 17,
           "ok": true,
           "path": "/api/comments/processchecked/unapprove",
           "status": 200
         },
         {
-          "ms": 1116,
+          "ms": 1117,
           "ok": true,
           "path": "/post/smoke-probe-post",
           "status": 200
         },
         {
           "method": "PUT",
-          "ms": 8,
+          "ms": 7,
           "ok": true,
           "path": "/api/comments/processchecked/approve",
           "status": 200
         },
         {
-          "ms": 1137,
+          "ms": 1204,
           "ok": true,
           "path": "/post/smoke-probe-post",
           "status": 200
         },
         {
           "method": "DELETE",
-          "ms": 11,
+          "ms": 9,
           "ok": true,
           "path": "/api/comments/{comment}",
           "status": 200
         },
         {
-          "ms": 1110,
+          "ms": 1181,
           "ok": true,
           "path": "/post/smoke-probe-post",
           "status": 200
         },
         {
           "method": "DELETE",
-          "ms": 8,
+          "ms": 7,
           "ok": true,
           "path": "/api/posts/{post}",
           "status": 200
         },
         {
-          "ms": 9,
+          "ms": 8,
           "ok": true,
           "path": "/post/smoke-probe-post",
           "status": 404
         },
         {
           "method": "PUT",
-          "ms": 10,
+          "ms": 8,
           "ok": true,
           "path": "/api/trash/purgeall/all",
           "status": 200
         },
         {
-          "ms": 26,
+          "ms": 24,
           "ok": true,
           "path": "/api/trash?type=0",
           "status": 200
         },
         {
-          "ms": 4,
+          "ms": 3,
           "ok": true,
           "path": "/Account/login.aspx?logoff",
           "status": 302
@@ -282,7 +282,7 @@
           "status": 404
         },
         {
-          "ms": 2,
+          "ms": 1,
           "ok": true,
           "path": "/App_Data/",
           "status": 404

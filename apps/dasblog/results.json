@@ -42,26 +42,26 @@
       ]
     },
     "build": {
-      "at": "2026-12-05T15:56:16+00:00",
+      "at": "2026-12-09T00:20:07+00:00",
       "error_count": 0,
       "errors": [],
       "log": "apps/dasblog/logs/build.log",
-      "seconds": 30,
+      "seconds": 29,
       "status": "pass",
       "summary": null,
-      "webforcore": "packages 0.10.6"
+      "webforcore": "packages 0.10.7"
     },
     "fetch": {
-      "at": "2026-12-05T15:55:46+00:00",
+      "at": "2026-12-09T00:19:38+00:00",
       "commit": "036f9f29c2056124d4e976ede2c9d75e8c026ea2",
       "overlay": true,
       "status": "pass"
     },
     "smoke": {
-      "at": "2026-12-05T15:56:27+00:00",
+      "at": "2026-12-09T00:20:23+00:00",
       "checks": [
         {
-          "ms": 29,
+          "ms": 23,
           "ok": true,
           "path": "/",
           "status": 200
@@ -73,93 +73,93 @@
           "status": 200
         },
         {
-          "ms": 21,
+          "ms": 17,
           "ok": true,
           "path": "/Archives.aspx",
           "status": 200
         },
         {
-          "ms": 22,
+          "ms": 16,
           "ok": true,
           "path": "/CategoryView.aspx?category=DasBlog",
           "status": 200
         },
         {
-          "ms": 24,
+          "ms": 19,
           "ok": true,
           "path": "/SearchView.aspx?q=dasblog",
           "status": 200
         },
         {
-          "ms": 61,
+          "ms": 57,
           "ok": true,
           "path": "/SyndicationService.asmx/GetRss",
           "status": 200
         },
         {
-          "ms": 27,
+          "ms": 22,
           "ok": true,
           "path": "/SyndicationService.asmx/GetAtom",
           "status": 200
         },
         {
-          "ms": 24,
+          "ms": 21,
           "ok": true,
           "path": "/themes/dasBlog/dasBlog.css",
           "status": 200
         },
         {
-          "ms": 68,
+          "ms": 64,
           "ok": true,
           "path": "/Login.aspx",
           "status": 200
         },
         {
           "method": "POST",
-          "ms": 32,
+          "ms": 29,
           "ok": true,
           "path": "/Login.aspx",
           "status": 302
         },
         {
-          "ms": 342,
+          "ms": 484,
           "ok": true,
           "path": "/EditEntry.aspx",
           "status": 200
         },
         {
           "method": "POST",
-          "ms": 38,
+          "ms": 51,
           "ok": true,
           "path": "/EditEntry.aspx",
           "status": 302
         },
         {
-          "ms": 19,
+          "ms": 15,
           "ok": true,
           "path": "/default.aspx",
           "status": 200
         },
         {
-          "ms": 460,
+          "ms": 425,
           "ok": true,
           "path": "/EditConfig.aspx",
           "status": 200
         },
         {
-          "ms": 21,
+          "ms": 15,
           "ok": true,
           "path": "/EditUser.aspx",
           "status": 200
         },
         {
-          "ms": 29,
+          "ms": 20,
           "ok": true,
           "path": "/Eventlog.aspx",
           "status": 200
         },
         {
-          "ms": 25,
+          "ms": 15,
           "ok": true,
           "path": "/Referrers.aspx",
           "status": 200
@@ -183,7 +183,7 @@
           "status": 404
         },
         {
-          "ms": 1,
+          "ms": 2,
           "ok": true,
           "path": "/obj/",
           "status": 404
@@ -201,7 +201,7 @@
           "status": 404
         },
         {
-          "ms": 1,
+          "ms": 2,
           "ok": true,
           "path": "/bin_dotnet/webforcore-host/webforcore-host.dll",
           "status": 404

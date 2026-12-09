@@ -47,27 +47,27 @@
       ]
     },
     "build": {
-      "at": "2026-12-05T16:05:06+00:00",
+      "at": "2026-12-09T00:25:12+00:00",
       "error_count": 0,
       "errors": [],
       "log": "apps/n2cms/logs/build.log",
       "seconds": 27,
       "status": "pass",
       "summary": null,
-      "webforcore": "packages 0.10.6"
+      "webforcore": "packages 0.10.7"
     },
     "fetch": {
-      "at": "2026-12-05T16:04:39+00:00",
+      "at": "2026-12-09T00:24:44+00:00",
       "commit": "db0ec9d193040e64ccbec65604c4599da67a4271",
       "overlay": true,
       "status": "pass"
     },
     "setup": {
-      "at": "2026-12-05T16:05:17+00:00",
+      "at": "2026-12-09T00:25:23+00:00",
       "created": [
         "N2CMS"
       ],
-      "date": "2026-12-05",
+      "date": "2026-12-09",
       "status": "pass",
       "steps": [
         {
@@ -89,7 +89,7 @@
       "summary": "3/3 steps"
     },
     "smoke": {
-      "at": "2026-12-05T16:05:29+00:00",
+      "at": "2026-12-09T00:25:36+00:00",
       "checks": [
         {
           "ms": 15,
@@ -98,19 +98,19 @@
           "status": 302
         },
         {
-          "ms": 2348,
+          "ms": 2194,
           "ok": true,
           "path": "/en",
           "status": 200
         },
         {
-          "ms": 64,
+          "ms": 128,
           "ok": true,
           "path": "/sv/",
           "status": 200
         },
         {
-          "ms": 545,
+          "ms": 551,
           "ok": true,
           "path": "/en/dinamico",
           "status": 200
@@ -134,7 +134,7 @@
           "status": 302
         },
         {
-          "ms": 74,
+          "ms": 72,
           "ok": true,
           "path": "/n2/login.aspx?ReturnUrl=%2fN2%2f",
           "status": 200
@@ -153,19 +153,19 @@
           "status": 200
         },
         {
-          "ms": 1113,
+          "ms": 1206,
           "ok": true,
           "path": "/N2/Content/Navigation/Tree.aspx",
           "status": 200
         },
         {
-          "ms": 2728,
+          "ms": 2916,
           "ok": true,
           "path": "/N2/Content/Edit.aspx?selected=%2flanguages%2fen%2fdinamico%2f",
           "status": 200
         },
         {
-          "ms": 1025,
+          "ms": 1066,
           "ok": true,
           "path": "/N2/Users/Users.aspx",
           "status": 200

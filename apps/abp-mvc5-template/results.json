@@ -27,27 +27,27 @@
       ]
     },
     "build": {
-      "at": "2026-12-05T15:56:47+00:00",
+      "at": "2026-12-09T00:16:13+00:00",
       "error_count": 0,
       "errors": [],
       "log": "apps/abp-mvc5-template/logs/build.log",
-      "seconds": 24,
+      "seconds": 23,
       "status": "pass",
       "summary": null,
-      "webforcore": "packages 0.10.6"
+      "webforcore": "packages 0.10.7"
     },
     "fetch": {
-      "at": "2026-12-05T15:56:23+00:00",
+      "at": "2026-12-09T00:15:50+00:00",
       "commit": "5b7647636dfb7601147acc1eaae92944223d701f",
       "overlay": true,
       "status": "pass"
     },
     "setup": {
-      "at": "2026-12-05T15:57:16+00:00",
+      "at": "2026-12-09T00:16:39+00:00",
       "created": [
         "AbpProjectName"
       ],
-      "date": "2026-12-05",
+      "date": "2026-12-09",
       "status": "pass",
       "steps": [
         {
@@ -59,101 +59,115 @@
       "summary": "1/1 steps"
     },
     "smoke": {
-      "at": "2026-12-05T15:57:31+00:00",
+      "at": "2026-12-09T00:16:54+00:00",
       "checks": [
         {
-          "ms": 21,
+          "ms": 19,
           "ok": true,
           "path": "/",
           "status": 302
         },
         {
-          "ms": 1423,
+          "ms": 1429,
           "ok": true,
           "path": "/Account/Login",
           "status": 200
         },
         {
-          "ms": 65,
+          "ms": 75,
           "ok": true,
           "path": "/AbpScripts/GetScripts",
           "status": 200
         },
         {
-          "ms": 710,
+          "ms": 666,
           "ok": true,
           "path": "/signalr/hubs",
           "status": 200
         },
         {
-          "ms": 16,
+          "ms": 17,
           "ok": true,
           "path": "/lib/bootstrap/dist/css/bootstrap.min.css",
           "status": 200
         },
         {
           "method": "POST",
-          "ms": 393,
+          "ms": 400,
           "ok": true,
           "path": "/Account/Login",
           "status": 200
         },
         {
-          "ms": 3204,
+          "ms": 3400,
           "ok": true,
           "path": "/",
           "status": 200
         },
         {
-          "ms": 732,
+          "ms": 706,
           "ok": true,
           "path": "/Users",
           "status": 200
         },
         {
-          "ms": 461,
+          "ms": 458,
           "ok": true,
           "path": "/Roles",
           "status": 200
         },
         {
-          "ms": 553,
+          "ms": 488,
           "ok": true,
           "path": "/Tenants",
           "status": 200
         },
         {
-          "ms": 295,
+          "ms": 320,
           "ok": true,
           "path": "/About",
           "status": 200
         },
         {
           "method": "POST",
-          "ms": 135,
+          "ms": 139,
           "ok": true,
           "path": "/api/services/app/session/getCurrentLoginInformations",
           "status": 200
         },
         {
           "method": "POST",
-          "ms": 111,
+          "ms": 104,
           "ok": true,
           "path": "/api/services/app/role/getAll",
           "status": 200
         },
         {
           "method": "POST",
-          "ms": 82,
+          "ms": 75,
           "ok": true,
           "path": "/api/services/app/tenant/getAll",
           "status": 200
         },
         {
           "method": "POST",
-          "ms": 283,
+          "ms": 266,
           "ok": true,
           "path": "/api/services/app/user/create",
+          "status": 200
+        },
+        {
+          "method": "POST",
+          "ms": 62,
+          "ok": true,
+          "path": "/api/services/app/user/getAll",
+          "status": 200
+        },
+        {
+          "method": "POST",
+          "ms": 288,
+          "ok": true,
+          "path": "/api/services/app/user/delete",
           "status": 200
         },
         {
@@ -164,33 +178,19 @@
           "status": 200
         },
         {
-          "method": "POST",
-          "ms": 275,
-          "ok": true,
-          "path": "/api/services/app/user/delete",
-          "status": 200
-        },
-        {
-          "method": "POST",
-          "ms": 44,
-          "ok": true,
-          "path": "/api/services/app/user/getAll",
-          "status": 200
-        },
-        {
-          "ms": 58,
+          "ms": 45,
           "ok": true,
           "path": "/Account/Logout",
           "status": 302
         },
         {
-          "ms": 8,
+          "ms": 7,
           "ok": true,
           "path": "/",
           "status": 302
         },
         {
-          "ms": 5,
+          "ms": 6,
           "ok": true,
           "path": "/web.config",
           "status": 404
@@ -208,13 +208,13 @@
           "status": 404
         },
         {
-          "ms": 1,
+          "ms": 2,
           "ok": true,
           "path": "/obj/",
           "status": 404
         },
         {
-          "ms": 2,
+          "ms": 1,
           "ok": true,
           "path": "/packages.config",
           "status": 404

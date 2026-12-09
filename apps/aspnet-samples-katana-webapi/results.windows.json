@@ -2,58 +2,58 @@
   "id": "aspnet-samples-katana-webapi",
   "stages": {
     "build": {
-      "at": "2026-12-05T16:04:03+00:00",
+      "at": "2026-12-09T00:14:31+00:00",
       "error_count": 0,
       "errors": [],
       "log": "apps\\aspnet-samples-katana-webapi\\logs.windows\\build.log",
-      "seconds": 24,
+      "seconds": 25,
       "status": "pass",
       "summary": null,
-      "webforcore": "packages 0.10.6"
+      "webforcore": "packages 0.10.7"
     },
     "fetch": {
-      "at": "2026-12-05T16:03:38+00:00",
+      "at": "2026-12-09T00:14:05+00:00",
       "commit": "f7d4a776327df09c13b39489b122209c5d04693b",
       "overlay": true,
       "status": "pass"
     },
     "smoke": {
-      "at": "2026-12-05T16:04:12+00:00",
+      "at": "2026-12-09T00:14:40+00:00",
       "checks": [
         {
-          "ms": 66,
+          "ms": 40,
           "ok": true,
           "path": "/Customer/7",
           "status": 200
         },
         {
-          "ms": 11,
+          "ms": 6,
           "ok": true,
           "path": "/Customer/7?$format=xml",
           "status": 200
         },
         {
           "method": "POST",
-          "ms": 23,
+          "ms": 10,
           "ok": true,
           "path": "/Customer/7",
           "status": 405
         },
         {
           "method": "DELETE",
-          "ms": 5,
+          "ms": 3,
           "ok": true,
           "path": "/Customer/7",
           "status": 405
         },
         {
-          "ms": 3,
+          "ms": 2,
           "ok": true,
           "path": "/Customer/7",
           "status": 200
         },
         {
-          "ms": 8,
+          "ms": 6,
           "ok": true,
           "path": "/web.config",
           "status": 404
@@ -65,31 +65,31 @@
           "status": 404
         },
         {
-          "ms": 2,
+          "ms": 1,
           "ok": true,
           "path": "/Global.asax.cs",
           "status": 404
         },
         {
-          "ms": 2,
+          "ms": 1,
           "ok": true,
           "path": "/obj/",
           "status": 404
         },
         {
-          "ms": 2,
+          "ms": 1,
           "ok": true,
           "path": "/packages.config",
           "status": 404
         },
         {
-          "ms": 2,
+          "ms": 1,
           "ok": true,
           "path": "/bin_dotnet/WebApi.dll",
           "status": 404
         },
         {
-          "ms": 2,
+          "ms": 1,
           "ok": true,
           "path": "/bin_dotnet/webforcore-host/webforcore-host.dll",
           "status": 404

@@ -2,27 +2,27 @@
   "id": "rabbit-webpages",
   "stages": {
     "build": {
-      "at": "2026-12-05T16:13:24+00:00",
+      "at": "2026-12-09T00:28:54+00:00",
       "error_count": 0,
       "errors": [],
       "log": "apps\\rabbit-webpages\\logs.windows\\build.log",
-      "seconds": 27,
+      "seconds": 26,
       "status": "pass",
       "summary": null,
-      "webforcore": "packages 0.10.6"
+      "webforcore": "packages 0.10.7"
     },
     "fetch": {
-      "at": "2026-12-05T16:12:56+00:00",
+      "at": "2026-12-09T00:28:27+00:00",
       "commit": "a819ee234c8cdb8b734f4e6e577f73517e7872a1",
       "overlay": true,
       "status": "pass"
     },
     "setup": {
-      "at": "2026-12-05T16:13:36+00:00",
+      "at": "2026-12-09T00:29:07+00:00",
       "created": [
         "RabbitStarterSite"
       ],
-      "date": "2026-12-05",
+      "date": "2026-12-09",
       "status": "pass",
       "steps": [
         {
@@ -44,7 +44,7 @@
       "summary": "3/3 steps"
     },
     "smoke": {
-      "at": "2026-12-05T16:13:43+00:00",
+      "at": "2026-12-09T00:29:14+00:00",
       "checks": [
         {
           "ms": 12,
@@ -53,13 +53,13 @@
           "status": 302
         },
         {
-          "ms": 151,
+          "ms": 155,
           "ok": true,
           "path": "/Pages",
           "status": 200
         },
         {
-          "ms": 7,
+          "ms": 8,
           "ok": true,
           "path": "/Pages/About",
           "status": 200
@@ -77,7 +77,7 @@
           "status": 200
         },
         {
-          "ms": 9,
+          "ms": 10,
           "ok": true,
           "path": "/Account/Register",
           "status": 200
@@ -95,25 +95,25 @@
           "status": 302
         },
         {
-          "ms": 2376,
+          "ms": 2421,
           "ok": true,
           "path": "/Rabbit-Admin/",
           "status": 200
         },
         {
-          "ms": 8,
+          "ms": 10,
           "ok": true,
           "path": "/Rabbit-Admin/CodeGen",
           "status": 200
         },
         {
-          "ms": 25,
+          "ms": 27,
           "ok": true,
           "path": "/Rabbit-Admin/Test",
           "status": 200
         },
         {
-          "ms": 34,
+          "ms": 29,
           "ok": true,
           "path": "/Templates/Sample1/Site.css",
           "status": 200
@@ -131,33 +131,33 @@
           "status": 404
         },
         {
-          "ms": 236,
+          "ms": 247,
           "ok": true,
           "path": "/Pages/Create",
           "status": 200
         },
         {
           "method": "POST",
-          "ms": 55,
+          "ms": 56,
           "ok": true,
           "path": "/Pages/Create",
           "status": 302
         },
         {
-          "ms": 12,
+          "ms": 11,
           "ok": true,
           "path": "/Pages/{page}",
           "status": 200
         },
         {
-          "ms": 18,
+          "ms": 19,
           "ok": true,
           "path": "/Pages/Edit/{page}",
           "status": 200
         },
         {
           "method": "POST",
-          "ms": 20,
+          "ms": 25,
           "ok": true,
           "path": "/Pages/Edit",
           "status": 200
@@ -182,47 +182,47 @@
         },
         {
           "method": "POST",
-          "ms": 10,
+          "ms": 11,
           "ok": true,
           "path": "/Pages/Delete/{page}",
           "status": 302
         },
         {
-          "ms": 24,
+          "ms": 25,
           "ok": true,
           "path": "/Pages/List",
           "status": 200
         },
         {
           "method": "POST",
-          "ms": 28,
+          "ms": 29,
           "ok": true,
           "path": "/Account/Login",
           "status": 200
         },
         {
           "method": "POST",
-          "ms": 22,
+          "ms": 24,
           "ok": true,
           "path": "/Account/Login",
           "status": 302
         },
         {
           "method": "POST",
-          "ms": 27,
+          "ms": 29,
           "ok": true,
           "path": "/Account/ChangePassword",
           "status": 200
         },
         {
           "method": "POST",
-          "ms": 10,
+          "ms": 12,
           "ok": true,
           "path": "/Account/ChangePassword",
           "status": 200
         },
         {
-          "ms": 15,
+          "ms": 17,
           "ok": true,
           "path": "/Account/Logout",
           "status": 302
@@ -234,43 +234,43 @@
           "status": 302
         },
         {
-          "ms": 6,
+          "ms": 7,
           "ok": true,
           "path": "/web.config",
           "status": 404
         },
         {
-          "ms": 2,
+          "ms": 3,
           "ok": true,
           "path": "/App_Data/",
           "status": 404
         },
         {
-          "ms": 2,
+          "ms": 3,
           "ok": true,
           "path": "/Global.asax.cs",
           "status": 404
         },
         {
-          "ms": 2,
+          "ms": 3,
           "ok": true,
           "path": "/obj/",
           "status": 404
         },
         {
-          "ms": 2,
+          "ms": 3,
           "ok": true,
           "path": "/packages.config",
           "status": 404
         },
         {
-          "ms": 2,
+          "ms": 3,
           "ok": true,
           "path": "/bin_dotnet/RabbitSite.dll",
           "status": 404
         },
         {
-          "ms": 2,
+          "ms": 3,
           "ok": true,
           "path": "/bin_dotnet/webforcore-host/webforcore-host.dll",
           "status": 404

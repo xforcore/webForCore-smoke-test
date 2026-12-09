@@ -2,64 +2,64 @@
   "id": "aspnetdocs-productsapp",
   "stages": {
     "build": {
-      "at": "2026-12-05T15:59:14+00:00",
+      "at": "2026-12-09T00:20:50+00:00",
       "error_count": 0,
       "errors": [],
       "log": "apps\\aspnetdocs-productsapp\\logs.windows\\build.log",
-      "seconds": 26,
+      "seconds": 24,
       "status": "pass",
       "summary": null,
-      "webforcore": "packages 0.10.6"
+      "webforcore": "packages 0.10.7"
     },
     "fetch": {
-      "at": "2026-12-05T15:58:48+00:00",
+      "at": "2026-12-09T00:20:26+00:00",
       "commit": "546ffe728556a60591b93ab4fcbd4437f71e2449",
       "overlay": true,
       "status": "pass"
     },
     "smoke": {
-      "at": "2026-12-05T15:59:26+00:00",
+      "at": "2026-12-09T00:21:00+00:00",
       "checks": [
         {
-          "ms": 115,
+          "ms": 81,
           "ok": true,
           "path": "/api/products",
           "status": 200
         },
         {
-          "ms": 17,
+          "ms": 12,
           "ok": true,
           "path": "/api/products/2",
           "status": 200
         },
         {
-          "ms": 9,
+          "ms": 6,
           "ok": true,
           "path": "/api/products?category=Hardware",
           "status": 200
         },
         {
-          "ms": 5,
+          "ms": 3,
           "ok": true,
           "path": "/api/products/99",
           "status": 404
         },
         {
           "method": "POST",
-          "ms": 53,
+          "ms": 36,
           "ok": true,
           "path": "/api/products",
           "status": 201
         },
         {
-          "ms": 6,
+          "ms": 4,
           "ok": true,
           "path": "/api/products/{product}",
           "status": 200
         },
         {
           "method": "PUT",
-          "ms": 6,
+          "ms": 4,
           "ok": true,
           "path": "/api/products/{product}",
           "status": 204
@@ -78,7 +78,7 @@
         },
         {
           "method": "DELETE",
-          "ms": 3,
+          "ms": 2,
           "ok": true,
           "path": "/api/products/{product}",
           "status": 204
@@ -91,7 +91,7 @@
         },
         {
           "method": "POST",
-          "ms": 15,
+          "ms": 11,
           "ok": true,
           "path": "/api/products",
           "status": 201
@@ -104,7 +104,7 @@
           "status": 404
         },
         {
-          "ms": 7,
+          "ms": 6,
           "ok": true,
           "path": "/web.config",
           "status": 404
@@ -116,19 +116,19 @@
           "status": 404
         },
         {
-          "ms": 2,
+          "ms": 1,
           "ok": true,
           "path": "/Global.asax.cs",
           "status": 404
         },
         {
-          "ms": 2,
+          "ms": 1,
           "ok": true,
           "path": "/obj/",
           "status": 404
         },
         {
-          "ms": 4,
+          "ms": 1,
           "ok": true,
           "path": "/packages.config",
           "status": 404
