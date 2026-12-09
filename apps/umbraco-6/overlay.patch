@@ -155,7 +155,7 @@ index 4113225994..275c310bc4 100644
 +
 +  <ItemGroup>
 +    <!-- webForCore 0.8.0 packages (GitHub release): "webForCore" is the "Always" set. -->
-+    <PackageReference Include="webForCore" Version="0.10.6" />
++    <PackageReference Include="webForCore" Version="0.10.7" />
 +  </ItemGroup>
 +
 +  <ItemGroup>
@@ -1463,9 +1463,9 @@ index 9a378698ac..0ded8b2fe9 100644
 +
 +  <ItemGroup>
 +    <!-- webForCore 0.8.0 packages (GitHub release): "webForCore" is the "Always" set. -->
-+    <PackageReference Include="webForCore" Version="0.10.6" />
-+    <PackageReference Include="webForCore.Web.Mvc" Version="0.10.6" />
-+    <PackageReference Include="webForCore.Web.WebPages.Deployment" Version="0.10.6" />
++    <PackageReference Include="webForCore" Version="0.10.7" />
++    <PackageReference Include="webForCore.Web.Mvc" Version="0.10.7" />
++    <PackageReference Include="webForCore.Web.WebPages.Deployment" Version="0.10.7" />
 +  </ItemGroup>
 +
 +  <ItemGroup>
@@ -5231,10 +5231,10 @@ index aab3c30fd1..5f32361102 100644
 +
 +  <ItemGroup>
 +    <!-- webForCore 0.8.0 packages (GitHub release): "webForCore" is the "Always" set. -->
-+    <PackageReference Include="webForCore" Version="0.10.6" />
-+    <PackageReference Include="webForCore.Web.Mvc" Version="0.10.6" />
-+    <PackageReference Include="webForCore.Web.Http.WebHost" Version="0.10.6" />
-+    <PackageReference Include="webForCore.Web.WebPages.Deployment" Version="0.10.6" />
++    <PackageReference Include="webForCore" Version="0.10.7" />
++    <PackageReference Include="webForCore.Web.Mvc" Version="0.10.7" />
++    <PackageReference Include="webForCore.Web.Http.WebHost" Version="0.10.7" />
++    <PackageReference Include="webForCore.Web.WebPages.Deployment" Version="0.10.7" />
 +  </ItemGroup>
 +
 +  <ItemGroup>
@@ -10207,10 +10207,10 @@ index f100e7401a..eac8affc41 100644
 +
 +  <ItemGroup>
 +    <!-- webForCore 0.8.0 packages (GitHub release): "webForCore" is the "Always" set. -->
-+    <PackageReference Include="webForCore" Version="0.10.6" />
-+    <PackageReference Include="webForCore.Web.Mvc" Version="0.10.6" />
-+    <PackageReference Include="webForCore.Web.Http.WebHost" Version="0.10.6" />
-+    <PackageReference Include="webForCore.Web.WebPages.Deployment" Version="0.10.6" />
++    <PackageReference Include="webForCore" Version="0.10.7" />
++    <PackageReference Include="webForCore.Web.Mvc" Version="0.10.7" />
++    <PackageReference Include="webForCore.Web.Http.WebHost" Version="0.10.7" />
++    <PackageReference Include="webForCore.Web.WebPages.Deployment" Version="0.10.7" />
 +  </ItemGroup>
 +
 +  <ItemGroup>
@@ -12638,7 +12638,7 @@ index 4a4438a356..2f2145a78d 100644
 +
 +  <ItemGroup>
 +    <!-- webForCore 0.8.0 packages (GitHub release): "webForCore" is the "Always" set. -->
-+    <PackageReference Include="webForCore" Version="0.10.6" />
++    <PackageReference Include="webForCore" Version="0.10.7" />
 +  </ItemGroup>
 +
 +  <ItemGroup>
@@ -13121,10 +13121,10 @@ index 78f932f2a1..092c320c9d 100644
 +
 +  <ItemGroup>
 +    <!-- webForCore 0.8.0 packages (GitHub release): "webForCore" is the "Always" set. -->
-+    <PackageReference Include="webForCore" Version="0.10.6" />
-+    <PackageReference Include="webForCore.Web.Mvc" Version="0.10.6" />
-+    <PackageReference Include="webForCore.Web.Http.WebHost" Version="0.10.6" />
-+    <PackageReference Include="webForCore.Web.WebPages.Deployment" Version="0.10.6" />
++    <PackageReference Include="webForCore" Version="0.10.7" />
++    <PackageReference Include="webForCore.Web.Mvc" Version="0.10.7" />
++    <PackageReference Include="webForCore.Web.Http.WebHost" Version="0.10.7" />
++    <PackageReference Include="webForCore.Web.WebPages.Deployment" Version="0.10.7" />
 +  </ItemGroup>
 +
 +  <ItemGroup>
@@ -13742,9 +13742,9 @@ index f087884a3c..4d7df1a170 100644
 +
 +  <ItemGroup>
 +    <!-- webForCore 0.8.0 packages (GitHub release): "webForCore" is the "Always" set. -->
-+    <PackageReference Include="webForCore" Version="0.10.6" />
-+    <PackageReference Include="webForCore.Web.Mvc" Version="0.10.6" />
-+    <PackageReference Include="webForCore.Web.WebPages.Deployment" Version="0.10.6" />
++    <PackageReference Include="webForCore" Version="0.10.7" />
++    <PackageReference Include="webForCore.Web.Mvc" Version="0.10.7" />
++    <PackageReference Include="webForCore.Web.WebPages.Deployment" Version="0.10.7" />
 +  </ItemGroup>
 +
 +  <ItemGroup>
@@ -14580,7 +14580,7 @@ index e21f0a8801..9866ee003d 100644
 +
 +  <ItemGroup>
 +    <!-- webForCore 0.8.0 packages (GitHub release): "webForCore" is the "Always" set. -->
-+    <PackageReference Include="webForCore" Version="0.10.6" />
++    <PackageReference Include="webForCore" Version="0.10.7" />
 +  </ItemGroup>
 +
 +  <ItemGroup>
@@ -15293,7 +15293,7 @@ index 3176f80cee..be2dca6076 100644
 +
 +  <ItemGroup>
 +    <!-- webForCore 0.8.0 packages (GitHub release): "webForCore" is the "Always" set. -->
-+    <PackageReference Include="webForCore" Version="0.10.6" />
++    <PackageReference Include="webForCore" Version="0.10.7" />
 +  </ItemGroup>
 +
 +  <ItemGroup>
@@ -15795,7 +15795,7 @@ index 6e5065cb38..9b56e420c8 100644
 +
 +  <ItemGroup>
 +    <!-- webForCore 0.8.0 packages (GitHub release): "webForCore" is the "Always" set. -->
-+    <PackageReference Include="webForCore" Version="0.10.6" />
++    <PackageReference Include="webForCore" Version="0.10.7" />
 +  </ItemGroup>
 +
 +  <ItemGroup>
@@ -16581,7 +16581,7 @@ index 25c6d10f62..22c7e34010 100644
 +
 +  <ItemGroup>
 +    <!-- webForCore 0.8.0 packages (GitHub release): "webForCore" is the "Always" set. -->
-+    <PackageReference Include="webForCore" Version="0.10.6" />
++    <PackageReference Include="webForCore" Version="0.10.7" />
 +  </ItemGroup>
 +
 +  <ItemGroup>
@@ -17340,7 +17340,7 @@ index 4af542ac21..89694e8815 100644
 +
 +  <ItemGroup>
 +    <!-- webForCore 0.8.0 packages (GitHub release): "webForCore" is the "Always" set. -->
-+    <PackageReference Include="webForCore" Version="0.10.6" />
++    <PackageReference Include="webForCore" Version="0.10.7" />
 +  </ItemGroup>
 +
 +</Project>
@@ -17819,7 +17819,7 @@ index ea7ece0490..8e4a24e43b 100644
 +
 +  <ItemGroup>
 +    <!-- webForCore 0.8.0 packages (GitHub release): "webForCore" is the "Always" set. -->
-+    <PackageReference Include="webForCore" Version="0.10.6" />
++    <PackageReference Include="webForCore" Version="0.10.7" />
 +  </ItemGroup>
 +
 +  <ItemGroup>
@@ -18247,7 +18247,7 @@ index b1e7bf48d7..0c37371db6 100644
 +
 +  <ItemGroup>
 +    <!-- webForCore 0.8.0 packages (GitHub release): "webForCore" is the "Always" set. -->
-+    <PackageReference Include="webForCore" Version="0.10.6" />
++    <PackageReference Include="webForCore" Version="0.10.7" />
 +  </ItemGroup>
 +
 +  <ItemGroup>

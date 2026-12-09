@@ -207,7 +207,7 @@ Repro sites are small enough to paste: a `Program.cs` as in
 | [F175](#f175) | `Assembly.LoadFile` of an assembly that is already loaded gives a second copy on .NET, whose types the loaded code doesn't take ("Object of type 'X' cannot be converted to type 'X'") | guide gap | aspxcommerce | [#264](https://github.com/xforcore/webForCore/issues/264) |
 | [F176](#f176) | An app that builds paths with `\` and expects `Directory.GetFiles` in name order works on Windows only | app/environment | aspxcommerce | - |
 | [F177](#f177) | The repository lacks the site's `bin`: third-party DLLs, and a class one page uses, aren't in it | app/environment | aspxcommerce | - |
-| [F178](#f178) | A site that clears `<compilation><assemblies>` loses System.dll's types at run time (`FileVersionInfo`, `System.Collections.Specialized`, ...) | webForCore bug | kudu | [#265](https://github.com/xforcore/webForCore/issues/265), fixed in [#266](https://github.com/xforcore/webForCore/pull/266) (not merged yet) |
+| [F178](#f178) | A site that clears `<compilation><assemblies>` loses System.dll's types at run time (`FileVersionInfo`, `System.Collections.Specialized`, ...) (fixed in 0.10.7) | webForCore bug | kudu | [#265](https://github.com/xforcore/webForCore/issues/265), fixed in [#266](https://github.com/xforcore/webForCore/pull/266) (released in 0.10.7) |
 | [F179](#f179) | Kudu's Linux mode expects App Service's Linux image: tools in `/usr/bin`, an executable `starter.sh`, `TMP` | app/environment | kudu | - |
 ---
 
@@ -2889,7 +2889,7 @@ does.** App/environment (Linux only). Found on 0.10.6.
 **A site whose web.config clears `<compilation><assemblies>` loses System.dll's types at run time: "CS0234: The type or
 namespace name 'FileVersionInfo' does not exist in the namespace 'System.Diagnostics'".** webForCore bug. Raised as
 [#265](https://github.com/xforcore/webForCore/issues/265), fixed in [#266](https://github.com/xforcore/webForCore/pull/266)
-(not merged yet). Found on 0.10.6, on Linux.
+(released in 0.10.7). Found on 0.10.6, on Linux.
 
 - **Apps:** kudu: its three Web Pages pages (the home page, the environment page, the debug console) don't compile:
   Kudu's web.config `<clear/>`s the list and adds a few of its own.

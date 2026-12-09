@@ -2,27 +2,27 @@
   "id": "jabbr",
   "stages": {
     "build": {
-      "at": "2026-12-05T16:03:03+00:00",
+      "at": "2026-12-09T00:21:12+00:00",
       "error_count": 0,
       "errors": [],
       "log": "apps\\jabbr\\logs.windows\\build.log",
-      "seconds": 46,
+      "seconds": 31,
       "status": "pass",
       "summary": null,
-      "webforcore": "packages 0.10.6"
+      "webforcore": "packages 0.10.7"
     },
     "fetch": {
-      "at": "2026-12-05T16:02:16+00:00",
+      "at": "2026-12-09T00:20:41+00:00",
       "commit": "eb5b4e2f1e5bdbb1ea91230f1884716170a6976d",
       "overlay": true,
       "status": "pass"
     },
     "smoke": {
-      "at": "2026-12-05T16:03:25+00:00",
+      "at": "2026-12-09T00:21:37+00:00",
       "checks": [
         {
           "expected_text": "JabbR",
-          "ms": 186,
+          "ms": 248,
           "ok": false,
           "path": "/",
           "stack": [
@@ -68,7 +68,7 @@
         },
         {
           "expected_text": "password",
-          "ms": 108,
+          "ms": 138,
           "ok": false,
           "path": "/account/login",
           "stack": [
@@ -114,7 +114,7 @@
         },
         {
           "expected_text": "$.hubConnection",
-          "ms": 122,
+          "ms": 131,
           "ok": false,
           "path": "/signalr/hubs",
           "stack": [
@@ -159,7 +159,7 @@
           "title": "Method not found: 'System.String System.AppDomainSetup.get_PrivateBinPathProbe()'."
         },
         {
-          "ms": 119,
+          "ms": 166,
           "ok": false,
           "path": "/Content/images/big-logo.png",
           "stack": [
@@ -205,7 +205,7 @@
         },
         {
           "method": "POST",
-          "ms": 101,
+          "ms": 138,
           "ok": false,
           "path": "/account/login",
           "stack": [
@@ -250,7 +250,7 @@
           "title": "Method not found: 'System.String System.AppDomainSetup.get_PrivateBinPathProbe()'."
         },
         {
-          "ms": 7,
+          "ms": 9,
           "ok": true,
           "path": "/web.config",
           "status": 404
@@ -274,7 +274,7 @@
           "status": 404
         },
         {
-          "ms": 1,
+          "ms": 2,
           "ok": true,
           "path": "/packages.config",
           "status": 404
@@ -286,7 +286,7 @@
           "status": 404
         },
         {
-          "ms": 7,
+          "ms": 2,
           "ok": true,
           "path": "/bin_dotnet/webforcore-host/webforcore-host.dll",
           "status": 404

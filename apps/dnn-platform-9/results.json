@@ -90,27 +90,27 @@
       ]
     },
     "build": {
-      "at": "2026-12-05T15:57:32+00:00",
+      "at": "2026-12-09T00:19:35+00:00",
       "error_count": 0,
       "errors": [],
       "log": "apps/dnn-platform-9/logs/build.log",
-      "seconds": 61,
+      "seconds": 87,
       "status": "pass",
       "summary": null,
-      "webforcore": "packages 0.10.6"
+      "webforcore": "packages 0.10.7"
     },
     "fetch": {
-      "at": "2026-12-05T15:56:31+00:00",
+      "at": "2026-12-09T00:18:07+00:00",
       "commit": "53cdf4750477293b4e6316b4d91e1d5e43610127",
       "overlay": true,
       "status": "pass"
     },
     "setup": {
-      "at": "2026-12-05T15:58:16+00:00",
+      "at": "2026-12-09T00:20:21+00:00",
       "created": [
         "dnn9"
       ],
-      "date": "2026-12-05",
+      "date": "2026-12-09",
       "status": "fail",
       "steps": [
         {
@@ -123,11 +123,11 @@
       "summary": "0/1 steps"
     },
     "smoke": {
-      "at": "2026-12-05T15:58:19+00:00",
+      "at": "2026-12-09T00:20:25+00:00",
       "checks": [
         {
           "expected_text": "Xcillion",
-          "ms": 10,
+          "ms": 13,
           "ok": false,
           "path": "/",
           "status": 302,
@@ -135,7 +135,7 @@
         },
         {
           "expected_text": "dnn_ctr_Login",
-          "ms": 4,
+          "ms": 6,
           "ok": false,
           "path": "/Login.aspx",
           "status": 302,
@@ -143,14 +143,14 @@
         },
         {
           "expected_text": "Canada",
-          "ms": 7,
+          "ms": 10,
           "ok": false,
           "path": "/API/InternalServices/CountryRegion/Countries",
           "status": 302,
           "title": "Object moved"
         },
         {
-          "ms": 52,
+          "ms": 84,
           "ok": true,
           "path": "/js/dnn.js",
           "status": 200
@@ -162,7 +162,7 @@
           "status": 404
         },
         {
-          "ms": 2,
+          "ms": 4,
           "ok": true,
           "path": "/App_Data/",
           "status": 404

@@ -33,27 +33,27 @@
       ]
     },
     "build": {
-      "at": "2026-12-05T15:58:58+00:00",
+      "at": "2026-12-09T00:16:37+00:00",
       "error_count": 0,
       "errors": [],
       "log": "apps/aspxcommerce/logs/build.log",
-      "seconds": 83,
+      "seconds": 112,
       "status": "pass",
       "summary": null,
-      "webforcore": "packages 0.10.6, webForCore-thirdparty 0.8.0"
+      "webforcore": "packages 0.10.7, webForCore-thirdparty 0.8.0"
     },
     "fetch": {
-      "at": "2026-12-05T15:57:35+00:00",
+      "at": "2026-12-09T00:14:45+00:00",
       "commit": "a31386825eddfae439fbf8df42dacb4743900b13",
       "overlay": true,
       "status": "pass"
     },
     "setup": {
-      "at": "2026-12-05T15:59:33+00:00",
+      "at": "2026-12-09T00:17:21+00:00",
       "created": [
         "AspxCommerce"
       ],
-      "date": "2026-12-05",
+      "date": "2026-12-09",
       "status": "pass",
       "steps": [
         {
@@ -95,117 +95,117 @@
       "summary": "7/7 steps"
     },
     "smoke": {
-      "at": "2026-12-05T15:59:46+00:00",
+      "at": "2026-12-09T00:17:38+00:00",
       "checks": [
         {
-          "ms": 82,
+          "ms": 107,
           "ok": true,
           "path": "/Default.aspx",
           "status": 200
         },
         {
-          "ms": 1009,
+          "ms": 1358,
           "ok": true,
           "path": "/Brands.aspx",
           "status": 200
         },
         {
-          "ms": 747,
+          "ms": 969,
           "ok": true,
           "path": "/brand/Dell.aspx",
           "status": 200
         },
         {
-          "ms": 53,
+          "ms": 71,
           "ok": true,
           "path": "/search/simplesearch.aspx?cid=0&q=Ray",
           "status": 200
         },
         {
-          "ms": 12,
+          "ms": 16,
           "ok": true,
           "path": "/js/json2.js",
           "status": 200
         },
         {
-          "ms": 548,
+          "ms": 731,
           "ok": true,
           "path": "/signalr/hubs",
           "status": 200
         },
         {
-          "ms": 2091,
+          "ms": 2727,
           "ok": true,
           "path": "/item/RBA.aspx",
           "status": 200
         },
         {
           "method": "POST",
-          "ms": 667,
+          "ms": 894,
           "ok": true,
           "path": "/Modules/AspxCommerce/AspxCommerceServices/AspxCommonHandler.ashx/AddItemstoCart",
           "status": 200
         },
         {
           "method": "POST",
-          "ms": 122,
+          "ms": 177,
           "ok": true,
           "path": "/Modules/AspxCommerce/AspxCommerceServices/AspxCoreHandler.ashx/GetCartDetails",
           "status": 200
         },
         {
           "method": "POST",
-          "ms": 17,
+          "ms": 26,
           "ok": true,
           "path": "/Modules/AspxCommerce/AspxCommerceServices/AspxCoreHandler.ashx/DeleteCartItem",
           "status": 200
         },
         {
           "method": "POST",
-          "ms": 5,
+          "ms": 7,
           "ok": true,
           "path": "/Modules/AspxCommerce/AspxCommerceServices/AspxCoreHandler.ashx/GetCartDetails",
           "status": 200
         },
         {
-          "ms": 848,
+          "ms": 1167,
           "ok": true,
           "path": "/Admin/Admin.aspx",
           "status": 302
         },
         {
-          "ms": 199,
+          "ms": 266,
           "ok": true,
           "path": "/sf/sfLogin.aspx",
           "status": 200
         },
         {
           "method": "POST",
-          "ms": 52,
+          "ms": 63,
           "ok": true,
           "path": "/sf/sfLogin.aspx",
           "status": 302
         },
         {
-          "ms": 1036,
+          "ms": 1346,
           "ok": true,
           "path": "/Admin/Admin.aspx",
           "status": 200
         },
         {
-          "ms": 1653,
+          "ms": 2211,
           "ok": true,
           "path": "/Admin/Users.aspx",
           "status": 200
         },
         {
-          "ms": 860,
+          "ms": 1445,
           "ok": true,
           "path": "/Admin/AspxCommerce/Administration/Store-Settings.aspx",
           "status": 200
         },
         {
-          "ms": 5,
+          "ms": 7,
           "ok": true,
           "path": "/web.config",
           "status": 404

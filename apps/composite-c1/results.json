@@ -70,7 +70,7 @@
       ]
     },
     "build": {
-      "at": "2026-12-05T16:02:16+00:00",
+      "at": "2026-12-09T00:20:31+00:00",
       "error_count": 41,
       "errors": [
         "error CS0103: The name 'AspNetCompatibilityRequirementsMode' does not exist in the current context ",
@@ -108,16 +108,16 @@
       "seconds": 10,
       "status": "fail",
       "summary": "41 distinct errors",
-      "webforcore": "packages 0.10.6"
+      "webforcore": "packages 0.10.7"
     },
     "fetch": {
-      "at": "2026-12-05T16:02:05+00:00",
+      "at": "2026-12-09T00:20:20+00:00",
       "commit": "98b7e87d03003e2dac1799f569da63789528dad8",
       "overlay": true,
       "status": "pass"
     },
     "smoke": {
-      "at": "2026-12-05T16:02:16+00:00",
+      "at": "2026-12-09T00:20:31+00:00",
       "status": "skip",
       "summary": "not built (apps/composite-c1/src/Website/bin_dotnet/Composite.Website.dll missing)"
     }

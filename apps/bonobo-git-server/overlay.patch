@@ -687,12 +687,12 @@ index ad78e85..88776cd 100644
 -      <SubType>Designer</SubType>
 -    </None>
 +    <!-- webForCore 0.4.0 packages (GitHub release): "webForCore" is the "Always" set. -->
-+    <PackageReference Include="webForCore" Version="0.10.6" />
-+    <PackageReference Include="webForCore.Web.Mvc" Version="0.10.6" />
-+    <PackageReference Include="webForCore.Web.WebPages.Deployment" Version="0.10.6" />
-+    <PackageReference Include="webForCore.Web.Optimization" Version="0.10.6" />
-+    <PackageReference Include="webForCore.Microsoft.Owin.Host.SystemWeb" Version="0.10.6" />
-+    <PackageReference Include="webForCore.Microsoft.Owin.Security.Cookies" Version="0.10.6" />
++    <PackageReference Include="webForCore" Version="0.10.7" />
++    <PackageReference Include="webForCore.Web.Mvc" Version="0.10.7" />
++    <PackageReference Include="webForCore.Web.WebPages.Deployment" Version="0.10.7" />
++    <PackageReference Include="webForCore.Web.Optimization" Version="0.10.7" />
++    <PackageReference Include="webForCore.Microsoft.Owin.Host.SystemWeb" Version="0.10.7" />
++    <PackageReference Include="webForCore.Microsoft.Owin.Security.Cookies" Version="0.10.7" />
    </ItemGroup>
 +
    <ItemGroup>

@@ -2,27 +2,27 @@
   "id": "funnelweb",
   "stages": {
     "build": {
-      "at": "2026-12-05T16:03:12+00:00",
+      "at": "2026-12-09T00:19:04+00:00",
       "error_count": 0,
       "errors": [],
       "log": "apps\\funnelweb\\logs.windows\\build.log",
-      "seconds": 33,
+      "seconds": 35,
       "status": "pass",
       "summary": null,
-      "webforcore": "packages 0.10.6"
+      "webforcore": "packages 0.10.7"
     },
     "fetch": {
-      "at": "2026-12-05T16:02:39+00:00",
+      "at": "2026-12-09T00:18:29+00:00",
       "commit": "32f561e9bf991c141edd485905a6212ba194bd91",
       "overlay": true,
       "status": "pass"
     },
     "setup": {
-      "at": "2026-12-05T16:03:23+00:00",
+      "at": "2026-12-09T00:19:14+00:00",
       "created": [
         "FunnelWeb"
       ],
-      "date": "2026-12-05",
+      "date": "2026-12-09",
       "status": "pass",
       "steps": [
         {
@@ -44,11 +44,11 @@
       "summary": "3/3 steps"
     },
     "smoke": {
-      "at": "2026-12-05T16:03:28+00:00",
+      "at": "2026-12-09T00:19:19+00:00",
       "checks": [
         {
           "expected_text": "My FunnelWeb Site",
-          "ms": 24,
+          "ms": 21,
           "ok": false,
           "path": "/",
           "stack": [
@@ -97,26 +97,26 @@
           "title": "The following types may not be used as proxies:<br>FunnelWeb.Model.Authentication.Role: method MemberwiseClone should be 'public/protected virtual' or 'protected internal virtual'<br>FunnelWeb.Model.Authentication.User: method MemberwiseClone should be 'public/protected virtual' or 'protected intern"
         },
         {
-          "ms": 1811,
+          "ms": 1750,
           "ok": true,
           "path": "/admin/login",
           "status": 200
         },
         {
-          "ms": 11,
+          "ms": 10,
           "ok": true,
           "path": "/admin/install",
           "status": 302
         },
         {
-          "ms": 15,
+          "ms": 13,
           "ok": true,
           "path": "/Content/Images/external.png",
           "status": 200
         },
         {
           "method": "POST",
-          "ms": 26,
+          "ms": 25,
           "ok": false,
           "path": "/admin/login",
           "stack": [
@@ -166,7 +166,7 @@
         },
         {
           "expected_text": "Your database is up to date. No install is necessary.",
-          "ms": 8,
+          "ms": 7,
           "ok": false,
           "path": "/admin/install",
           "status": 302,
@@ -218,7 +218,7 @@
           "status": 404
         },
         {
-          "ms": 1,
+          "ms": 4,
           "ok": true,
           "path": "/packages.config",
           "status": 404

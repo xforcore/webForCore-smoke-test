@@ -2,33 +2,33 @@
   "id": "aspnet-mvc5-starter",
   "stages": {
     "build": {
-      "at": "2026-12-05T16:00:00+00:00",
+      "at": "2026-12-09T00:16:44+00:00",
       "error_count": 0,
       "errors": [],
       "log": "apps\\aspnet-mvc5-starter\\logs.windows\\build.log",
-      "seconds": 64,
+      "seconds": 66,
       "status": "pass",
       "summary": null,
-      "webforcore": "packages 0.10.6"
+      "webforcore": "packages 0.10.7"
     },
     "fetch": {
-      "at": "2026-12-05T15:58:55+00:00",
+      "at": "2026-12-09T00:15:37+00:00",
       "commit": "885be06e42b575e6532204ce51ee63242f207708",
       "overlay": true,
       "status": "pass"
     },
     "setup": {
-      "at": "2026-12-05T16:00:01+00:00",
+      "at": "2026-12-09T00:16:45+00:00",
       "created": [
         "starterTemplateMVC5"
       ],
-      "date": "2026-12-05",
+      "date": "2026-12-09",
       "status": "pass",
       "steps": [],
       "summary": "created starterTemplateMVC5"
     },
     "smoke": {
-      "at": "2026-12-05T16:00:17+00:00",
+      "at": "2026-12-09T00:16:58+00:00",
       "checks": [
         {
           "ms": 15,
@@ -37,25 +37,25 @@
           "status": 200
         },
         {
-          "ms": 11,
+          "ms": 10,
           "ok": true,
           "path": "/features/",
           "status": 302
         },
         {
-          "ms": 194,
+          "ms": 164,
           "ok": true,
           "path": "/features/overview/",
           "status": 200
         },
         {
-          "ms": 234,
+          "ms": 245,
           "ok": true,
           "path": "/users/account/login/",
           "status": 200
         },
         {
-          "ms": 15,
+          "ms": 16,
           "ok": true,
           "path": "/users/account/signup/",
           "status": 200
@@ -67,7 +67,7 @@
           "status": 302
         },
         {
-          "ms": 27,
+          "ms": 22,
           "ok": true,
           "path": "/Assets/vendor/bootstrap/css/bootstrap.min.css",
           "status": 200
@@ -79,20 +79,27 @@
           "status": 200
         },
         {
-          "ms": 23,
+          "ms": 18,
           "ok": true,
           "path": "/signalr/hubs",
           "status": 200
         },
         {
-          "ms": 401,
+          "ms": 309,
           "ok": true,
           "path": "/features/forms-and-validation/",
           "status": 200
         },
         {
           "method": "POST",
-          "ms": 50,
+          "ms": 39,
+          "ok": true,
+          "path": "/features/forms-and-validation/",
+          "status": 200
+        },
+        {
+          "method": "POST",
+          "ms": 13,
           "ok": true,
           "path": "/features/forms-and-validation/",
           "status": 200
@@ -100,65 +107,45 @@
         {
           "method": "POST",
           "ms": 17,
-          "ok": true,
-          "path": "/features/forms-and-validation/",
-          "status": 200
-        },
-        {
-          "method": "POST",
-          "ms": 21,
           "ok": true,
           "path": "/features/forms-and-validation/redeem-code",
           "status": 200
         },
         {
-          "ms": 6,
+          "ms": 4,
           "ok": true,
           "path": "/users/account/login/",
           "status": 200
         },
         {
           "method": "POST",
-          "ms": 153,
+          "ms": 120,
           "ok": true,
           "path": "/users/account/login/",
           "status": 200
         },
         {
           "method": "POST",
-          "ms": 57,
+          "ms": 59,
           "ok": true,
           "path": "/users/account/login/",
           "status": 302
         },
         {
-          "ms": 554,
+          "ms": 462,
           "ok": true,
           "path": "/management/users/",
           "status": 200
         },
         {
-          "ms": 485,
+          "ms": 415,
           "ok": true,
           "path": "/users/profile/edit",
           "status": 200
         },
         {
           "method": "POST",
-          "ms": 28,
-          "ok": true,
-          "path": "/users/profile/edit",
-          "status": 302
-        },
-        {
-          "ms": 20,
-          "ok": true,
-          "path": "/users/profile/edit",
-          "status": 200
-        },
-        {
-          "method": "POST",
-          "ms": 15,
+          "ms": 24,
           "ok": true,
           "path": "/users/profile/edit",
           "status": 302
@@ -170,7 +157,20 @@
           "status": 200
         },
         {
-          "ms": 35,
+          "method": "POST",
+          "ms": 16,
+          "ok": true,
+          "path": "/users/profile/edit",
+          "status": 302
+        },
+        {
+          "ms": 16,
+          "ok": true,
+          "path": "/users/profile/edit",
+          "status": 200
+        },
+        {
+          "ms": 28,
           "ok": true,
           "path": "/signalr/negotiate?clientProtocol=2.1&connectionData=%5B%7B%22name%22%3A%22databus%22%7D%5D",
           "status": 200
@@ -212,7 +212,7 @@
           "status": 404
         },
         {
-          "ms": 2,
+          "ms": 1,
           "ok": true,
           "path": "/packages.config",
           "status": 404
@@ -224,7 +224,7 @@
           "status": 404
         },
         {
-          "ms": 2,
+          "ms": 1,
           "ok": true,
           "path": "/bin_dotnet/webforcore-host/webforcore-host.dll",
           "status": 404

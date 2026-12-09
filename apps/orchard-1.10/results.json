@@ -86,27 +86,27 @@
       ]
     },
     "build": {
-      "at": "2026-12-05T16:10:21+00:00",
+      "at": "2026-12-09T00:25:56+00:00",
       "error_count": 0,
       "errors": [],
       "log": "apps/orchard-1.10/logs/build.log",
-      "seconds": 124,
+      "seconds": 127,
       "status": "pass",
       "summary": null,
-      "webforcore": "packages 0.10.6"
+      "webforcore": "packages 0.10.7"
     },
     "fetch": {
-      "at": "2026-12-05T16:08:16+00:00",
+      "at": "2026-12-09T00:23:49+00:00",
       "commit": "78ee4efb4f37b3ce75abd65692f64a7ea17e72e6",
       "overlay": true,
       "status": "pass"
     },
     "setup": {
-      "at": "2026-12-05T16:13:36+00:00",
+      "at": "2026-12-09T00:29:12+00:00",
       "created": [
         "orchard110"
       ],
-      "date": "2026-12-05",
+      "date": "2026-12-09",
       "status": "fail",
       "steps": [
         {
@@ -132,11 +132,11 @@
       "summary": "1/3 steps, 1 allowed to fail"
     },
     "smoke": {
-      "at": "2026-12-05T16:15:39+00:00",
+      "at": "2026-12-09T00:31:15+00:00",
       "checks": [
         {
           "expected_text": "Welcome to Orchard!",
-          "ms": 6,
+          "ms": 5,
           "ok": false,
           "path": "/",
           "status": 503,

@@ -347,16 +347,16 @@ index 8704b9ba..eb1e64ea 100644
 -      <DependentUpon>Web.config</DependentUpon>
 -    </None>
 +    <!-- webForCore 0.8.0 packages (GitHub release): "webForCore" is the "Always" set. -->
-+    <PackageReference Include="webForCore" Version="0.10.6" />
-+    <PackageReference Include="webForCore.Web.Optimization" Version="0.10.6" />
-+    <PackageReference Include="webForCore.Web.Optimization.WebForms" Version="0.10.6" />
-+    <PackageReference Include="webForCore.Microsoft.Owin.Host.SystemWeb" Version="0.10.6" />
-+    <PackageReference Include="webForCore.Microsoft.Owin.Security.Cookies" Version="0.10.6" />
-+    <PackageReference Include="webForCore.Microsoft.Owin.Security.OAuth" Version="0.10.6" />
-+    <PackageReference Include="webForCore.Microsoft.AspNet.Identity.Owin" Version="0.10.6" />
-+    <PackageReference Include="webForCore.Microsoft.AspNet.Identity.EntityFramework" Version="0.10.6" />
-+    <PackageReference Include="webForCore.Microsoft.AspNet.Identity.Core" Version="0.10.6" />
-+    <PackageReference Include="webForCore.WebGrease" Version="0.10.6" />
++    <PackageReference Include="webForCore" Version="0.10.7" />
++    <PackageReference Include="webForCore.Web.Optimization" Version="0.10.7" />
++    <PackageReference Include="webForCore.Web.Optimization.WebForms" Version="0.10.7" />
++    <PackageReference Include="webForCore.Microsoft.Owin.Host.SystemWeb" Version="0.10.7" />
++    <PackageReference Include="webForCore.Microsoft.Owin.Security.Cookies" Version="0.10.7" />
++    <PackageReference Include="webForCore.Microsoft.Owin.Security.OAuth" Version="0.10.7" />
++    <PackageReference Include="webForCore.Microsoft.AspNet.Identity.Owin" Version="0.10.7" />
++    <PackageReference Include="webForCore.Microsoft.AspNet.Identity.EntityFramework" Version="0.10.7" />
++    <PackageReference Include="webForCore.Microsoft.AspNet.Identity.Core" Version="0.10.7" />
++    <PackageReference Include="webForCore.WebGrease" Version="0.10.7" />
    </ItemGroup>
 +
    <ItemGroup>

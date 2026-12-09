@@ -2,25 +2,25 @@
   "id": "open-order-framework",
   "stages": {
     "build": {
-      "at": "2026-12-05T16:08:04+00:00",
+      "at": "2026-12-09T00:30:52+00:00",
       "error_count": 0,
       "errors": [],
       "log": "apps\\open-order-framework\\logs.windows\\build.log",
-      "seconds": 25,
+      "seconds": 29,
       "status": "pass",
       "summary": null,
-      "webforcore": "packages 0.10.6"
+      "webforcore": "packages 0.10.7"
     },
     "fetch": {
-      "at": "2026-12-05T16:07:39+00:00",
+      "at": "2026-12-09T00:30:22+00:00",
       "commit": "a6e2573643507b83db3c4b5921153737229b0200",
       "overlay": true,
       "status": "pass"
     },
     "setup": {
-      "at": "2026-12-05T16:13:16+00:00",
+      "at": "2026-12-09T00:36:04+00:00",
       "created": [],
-      "date": "2026-12-05",
+      "date": "2026-12-09",
       "status": "pass",
       "steps": [
         {
@@ -47,111 +47,111 @@
       "summary": "3/4 steps, 1 allowed to fail"
     },
     "smoke": {
-      "at": "2026-12-05T16:13:26+00:00",
+      "at": "2026-12-09T00:36:14+00:00",
       "checks": [
         {
-          "ms": 18,
+          "ms": 19,
           "ok": true,
           "path": "/",
           "status": 200
         },
         {
-          "ms": 832,
+          "ms": 879,
           "ok": true,
           "path": "/Store",
           "status": 200
         },
         {
-          "ms": 91,
+          "ms": 90,
           "ok": true,
           "path": "/ShoppingCart",
           "status": 200
         },
         {
-          "ms": 1121,
+          "ms": 1163,
           "ok": true,
           "path": "/Account/Login",
           "status": 200
         },
         {
-          "ms": 20,
+          "ms": 22,
           "ok": true,
           "path": "/Account/Register",
           "status": 200
         },
         {
-          "ms": 24,
+          "ms": 27,
           "ok": true,
           "path": "/Content/Site.css",
           "status": 200
         },
         {
-          "ms": 11,
+          "ms": 12,
           "ok": true,
           "path": "/Account/Login",
           "status": 200
         },
         {
           "method": "POST",
-          "ms": 261,
+          "ms": 286,
           "ok": true,
           "path": "/Account/Login",
           "status": 200
         },
         {
           "method": "POST",
-          "ms": 70,
+          "ms": 77,
           "ok": true,
           "path": "/Account/Login",
           "status": 302
         },
         {
-          "ms": 415,
+          "ms": 455,
           "ok": true,
           "path": "/Manage/ChangePassword",
           "status": 200
         },
         {
           "method": "POST",
-          "ms": 188,
+          "ms": 194,
           "ok": true,
           "path": "/Manage/ChangePassword",
           "status": 302
         },
         {
-          "ms": 28,
+          "ms": 32,
           "ok": true,
           "path": "/Manage?Message=ChangePasswordSuccess",
           "status": 200
         },
         {
           "method": "POST",
-          "ms": 19,
+          "ms": 25,
           "ok": true,
           "path": "/Manage/ChangePassword",
           "status": 302
         },
         {
-          "ms": 435,
+          "ms": 348,
           "ok": true,
           "path": "/Checkout/AddressAndPayment",
           "status": 200
         },
         {
           "method": "POST",
-          "ms": 8,
+          "ms": 7,
           "ok": true,
           "path": "/Account/LogOff",
           "status": 302
         },
         {
-          "ms": 14,
+          "ms": 13,
           "ok": true,
           "path": "/Checkout/AddressAndPayment",
           "status": 302
         },
         {
-          "ms": 6,
+          "ms": 7,
           "ok": true,
           "path": "/web.config",
           "status": 404
